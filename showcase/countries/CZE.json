@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "CZE",
   "name": "Czechia",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T05:20:39Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -131,7 +131,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Reversal of an operational Huawei RAN at CETIN. No public reason found; coded geopolitical because it followed the 2018 NÚKIB warning and the tender scored security, but commercial is arguable. Completion not confirmed this run."
+      "analyst_inference": "Reversal of an operational Huawei RAN at CETIN. No public reason found; coded geopolitical because it followed the 2018 NÚKIB warning and the tender scored security, but commercial is arguable. Completion not confirmed this run. Audit 2026-11-01: Lupa (10 Jul 2024): the swap was nearing completion, not complete."
     },
     {
       "id": "CZE-004",
@@ -186,7 +186,7 @@
       "base_model": null,
       "base_model_pole": null,
       "scale": "national",
-      "instrument_tier": 5,
+      "instrument_tier": 3,
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
@@ -214,8 +214,8 @@
         }
       ],
       "corroborated": false,
-      "confidence": "medium",
-      "analyst_inference": "Both opened sources are S1 releases by contract parties, so not counted as independent corroboration. The working title EURO_IT4I is taken to be the Karolina system that Lupa (2025) calls existing; tier 5 rests on that inference. Value EUR ~15m (about US$17.6m) not converted into the field."
+      "confidence": "low",
+      "analyst_inference": "Both opened sources are S1 releases by contract parties, so not counted as independent corroboration. The working title EURO_IT4I is taken to be the Karolina system that Lupa (2025) calls existing; tier 5 rests on that inference. Value EUR ~15m (about US$17.6m) not converted into the field. Audit 2026-11-01: Tier 5 -> 3: the cited evidence (e-INFRA CZ, 14 Oct 2020) is the signed contract; operation of Karolina needs its own dated finding. Confidence low because uncorroborated with two S1 sources (literal SPEC reading; see rule problem in the audit)."
     },
     {
       "id": "CZE-006",
@@ -257,7 +257,7 @@
       ],
       "corroborated": false,
       "confidence": "medium",
-      "analyst_inference": "Tier 2 because Czech co-funding was unapproved in October 2025 and no hardware tender had been awarded by May 2026. The GPU vendor is not chosen, so no silicon finding. Both sources are Lupa.cz."
+      "analyst_inference": "Tier 2 because Czech co-funding was unapproved in October 2025 and no hardware tender had been awarded by May 2026. The GPU vendor is not chosen, so no silicon finding. Both sources are Lupa.cz. Audit 2026-11-01: EuroHPC tender was expected end-Aug 2026; no confirmation it was issued."
     },
     {
       "id": "CZE-007",
@@ -276,7 +276,7 @@
       "reversal_reason": null,
       "date": "2025-09-10",
       "still_current": null,
-      "summary": "Construction began on CRA's 26 MW Prague Gateway data centre at Zbraslav (about CZK 2 billion, operation targeted end-2027); CRA also filed it with IT4Innovations as a candidate EU AI gigafactory expandable to 100 MW.",
+      "summary": "Construction began on CRA's 26 MW Prague Gateway data centre at Zbraslav (about CZK 2 billion, operation targeted end-2027); CRA filed it as coordinator of a candidate EU AI gigafactory expandable to 100 MW.",
       "announced_value_usd": null,
       "verified_value_usd": null,
       "sources": [
@@ -307,7 +307,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Pole null: CRA is a Czech company, but Lupa says it is owned by Cordiant Digital Infrastructure without giving that owner's jurisdiction, so the ultimate controller's pole was not confirmed. The gigafactory filing (June 2025) is tier 1; the EU decision was not checked. Value ~CZK 2bn not converted."
+      "analyst_inference": "Pole null: CRA is a Czech company, but Lupa says it is owned by Cordiant Digital Infrastructure without giving that owner's jurisdiction, so the ultimate controller's pole was not confirmed. The gigafactory filing (June 2025) is tier 1; the EU decision was not checked. Value ~CZK 2bn not converted. Audit 2026-11-01: Summary corrected: neither Lupa nor CRA says the gigafactory filing was joint with IT4Innovations."
     },
     {
       "id": "CZE-008",
@@ -409,7 +409,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Camera vendor treated as controller because it supplies firmware. An industry source in the article puts Chinese makers at 60-70% of the Czech security-camera market (estimate, not measured). NÚKIB published a document on Chinese IP camera systems in September 2025 (not opened); any removals since were not checked."
+      "analyst_inference": "Camera vendor treated as controller because it supplies firmware. An industry source in the article puts Chinese makers at 60-70% of the Czech security-camera market (estimate, not measured). NÚKIB published a document on Chinese IP camera systems in September 2025 (not opened); any removals since were not checked. Audit 2026-11-01: Tier 5 rests on the article's general assertion; no specific procurements listed."
     },
     {
       "id": "CZE-011",
@@ -467,7 +467,20 @@
       "null_reason": "no AI-specific power plant surfaced; data-centre sources only mention grid substations"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "CZE-005",
+        "CZE-007",
+        "CZE-003",
+        "CZE-006",
+        "CZE-010"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: CZE-005, CZE-007, CZE-003, CZE-006, CZE-010"
+    }
+  ],
   "research_gaps": [
     "Has the government adopted the supply-chain regulation under Act 264/2025 (in force 1 Nov 2025) and restricted any named high-risk vendor (Huawei, ZTE, Hikvision)?",
     "Did CETIN finish its Huawei RAN swap in 2024, and how much Huawei RAN remains at T-Mobile CZ and Vodafone CZ in 2026? Who supplies their 5G cores?",

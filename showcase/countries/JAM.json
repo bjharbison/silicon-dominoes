@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "JAM",
   "name": "Jamaica",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T17:15:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -192,7 +192,14 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [],
+      "note": "Audited; no changes required."
+    }
+  ],
   "research_gaps": [
     "Who supplies Flow Jamaica's (Liberty Latin America) 5G RAN/core launched June 2026, and Digicel Jamaica's current LTE/5G RAN and core? Is Huawei still a supplier to either?",
     "Which operators and network domains does the PM's 2022 credit to Huawei (UMTS, LTE) refer to?",

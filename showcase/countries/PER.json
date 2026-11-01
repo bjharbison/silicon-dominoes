@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "PER",
   "name": "Peru",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T13:19:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -53,9 +53,9 @@
           "opened": false
         }
       ],
-      "corroborated": true,
-      "confidence": "medium",
-      "analyst_inference": "Both opened sources relay a ZTE announcement; Gestion links ZTE only to 4G upgrades, DPL News also to 5G. Tier 3 as a vendor supply relationship with equipment already deployed; value and site count undisclosed. Bitel is owned by Vietnam's Viettel (operator, not controller under the equipment rule). Core network vendor not stated. The Mobile World Live piece could not be fetched and may be sponsored content."
+      "corroborated": false,
+      "confidence": "low",
+      "analyst_inference": "Both opened sources relay a ZTE announcement; Gestion links ZTE only to 4G upgrades, DPL News also to 5G. Tier 3 as a vendor supply relationship with equipment already deployed; value and site count undisclosed. Bitel is owned by Vietnam's Viettel (operator, not controller under the equipment rule). Core network vendor not stated. The Mobile World Live piece could not be fetched and may be sponsored content. Audit 2026-11-01: corroborated false and confidence low: both opened sources relay one ZTE announcement; tier 3 uncorroborated must be low (SPEC §3)."
     },
     {
       "id": "PER-002",
@@ -115,7 +115,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2025-01",
-      "still_current": null,
+      "still_current": true,
       "summary": "Chancay port, operated by COSCO Shipping, runs an automated terminal: ZPMC automated cranes, Chinese driverless trucks, OCR camera recognition, AI yard management and a COSCO terminal operating system over 5G.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -140,7 +140,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Controller is COSCO Shipping as operator of the terminal operating system and automation (PRC state-owned). Tier 5 inferred from the port opening and the January 2025 report of systems in operation, which relays Xinhua (S4); Gestion (June 2024) describes planned deployment. Vendors: ZPMC cranes (Gestion), Yutopilot/SAIC driverless trucks (Xinhua relay); Gestion names Pilot Technology for vehicles. Not corroborated by an opened S1/S2 source."
+      "analyst_inference": "Controller is COSCO Shipping as operator of the terminal operating system and automation (PRC state-owned). Tier 5 inferred from the port opening and the January 2025 report of systems in operation, which relays Xinhua (S4); Gestion (June 2024) describes planned deployment. Vendors: ZPMC cranes (Gestion), Yutopilot/SAIC driverless trucks (Xinhua relay); Gestion names Pilot Technology for vehicles. Not corroborated by an opened S1/S2 source. Audit 2026-11-01: Operating terminal confirmed with automated cranes, autonomous vehicles and 5G (Meganoticias, 13 Jun 2026); OCR, AI yard management and ZPMC not confirmed as operational."
     },
     {
       "id": "PER-004",
@@ -158,7 +158,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2024-10-04",
-      "still_current": null,
+      "still_current": true,
       "summary": "Chilean telecom firm Gtd inaugurated a data centre in Lurin, Lima, planned at 20 MW and 960 racks across four phases, described as the largest in Peru.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -249,7 +249,18 @@
       "null_reason": "no AI/data-centre-specific power project surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "PER-001",
+        "PER-003",
+        "PER-004"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: PER-001, PER-003, PER-004"
+    }
+  ],
   "research_gaps": [
     "Who supplies Claro, Movistar/Integratel and Entel Peru RAN and core (Huawei, ZTE, Ericsson, Nokia) for the 3.5GHz 5G networks launched December 2025?",
     "Confirm Huawei is the equipment vendor of the Chancay port 5G network and that it is in service.",

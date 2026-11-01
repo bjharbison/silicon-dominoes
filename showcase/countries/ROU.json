@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "ROU",
   "name": "Romania",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T09:24:54Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -71,7 +71,7 @@
       ],
       "corroborated": true,
       "confidence": "high",
-      "analyst_inference": "Coded as reversal of operational (tier 5) Huawei network equipment: Developing Telecoms (2021) reports Digi, Orange, Telekom Romania and Vodafone all used Huawei/ZTE alongside Nokia/Ericsson. Reason geopolitical (national-security assessment by CSAT). Huawei sued CSAT, the digitisation ministry and the PM in 2024; outcome not established in sources opened, so still_current null. A Romania-US 5G memorandum is mentioned by Romania Insider (2023) as context but was not separately coded because no dated primary source was opened."
+      "analyst_inference": "Coded as reversal of operational (tier 5) Huawei network equipment: Developing Telecoms (2021) reports Digi, Orange, Telekom Romania and Vodafone all used Huawei/ZTE alongside Nokia/Ericsson. Reason geopolitical (national-security assessment by CSAT). Huawei sued CSAT, the digitisation ministry and the PM in 2024; outcome not established in sources opened, so still_current null. A Romania-US 5G memorandum is mentioned by Romania Insider (2023) as context but was not separately coded because no dated primary source was opened. Audit 2026-11-01: Removal deadlines run from the law's publication (June 2021): core ~2026, RAN ~2028; compliance not checked."
     },
     {
       "id": "ROU-002",
@@ -298,7 +298,16 @@
       "null_reason": "no AI-specific plant surfaced beyond ClusterPower's onsite gas generation and substation, recorded in ROU-003"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "ROU-001"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: ROU-001"
+    }
+  ],
   "research_gaps": [
     "Status of Huawei's lawsuit against CSAT/government over the 2024 5G authorisation denial, including any Constitutional Court (CCR) referral and a court order to disclose classified documents (RFE/RL page could not be opened).",
     "Date, text and current status of the Romania-US 5G security memorandum (reported as 2019).",

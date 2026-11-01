@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "RWA",
   "name": "Rwanda",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T17:15:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -119,11 +119,19 @@
           "date": "2024-11-06",
           "retrieved_at": "2026-10-24T17:15:00Z",
           "opened": true
+        },
+        {
+          "url": "https://www.ericsson.com/en/press-releases/1/2024/ericsson-and-mtn-rwanda-modernize-and-expand-network-in-kigali",
+          "publisher": "Ericsson",
+          "source_tier": "S1",
+          "date": "2024-11-05",
+          "retrieved_at": "2026-11-01T12:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Ericsson is Swedish, so third pole. Tier 5 because the source describes the radios as deployed; site count and value not given. Scale subnational (Kigali). MTN Rwanda's vendors outside Kigali and for its core were not established."
+      "analyst_inference": "Ericsson is Swedish, so third pole. Tier 5 because the source describes the radios as deployed; site count and value not given. Scale subnational (Kigali). MTN Rwanda's vendors outside Kigali and for its core were not established. Audit 2026-11-01: Ericsson release (5 Nov 2024) added; Developing Telecoms relays it, so not upgraded."
     },
     {
       "id": "RWA-004",
@@ -173,7 +181,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Pole third (Korean) on the basis that KT, as majority owner and operator, controls the network; the RAN/core equipment vendor was not identified in any opened source, so under the v0.2 equipment-vendor rule the pole could differ. Date is year of JV only. US$140m is an expected investment, recorded as announced."
+      "analyst_inference": "Pole third (Korean) on the basis that KT, as majority owner and operator, controls the network; the RAN/core equipment vendor was not identified in any opened source, so under the v0.2 equipment-vendor rule the pole could differ. Date is year of JV only. US$140m is an expected investment, recorded as announced. Audit 2026-11-01: KTRN structure (KT 51%, government 49%) confirmed by Light Reading (27 Oct 2026); the US$140m figure was not verified. Exclusivity ended July 2023 (RWA-005)."
     },
     {
       "id": "RWA-005",
@@ -191,7 +199,7 @@
       "reversal_of": "KTRN's 25-year exclusive wholesale 4G licence",
       "reversal_reason": "regulatory",
       "date": "2023-02",
-      "still_current": null,
+      "still_current": true,
       "summary": "RURA moved to end KTRN's 25-year exclusive right to wholesale 4G, to remove regulatory barriers under the national broadband policy and open 4G to rival operators; compensation was negotiated and a Korean firm later filed an arbitration claim.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -227,11 +235,19 @@
           "date": "2026-04-02",
           "retrieved_at": "2026-10-24T17:15:00Z",
           "opened": true
+        },
+        {
+          "url": "https://lightreading.com/regulatory-politics/kt-to-fight-386m-countersuit-over-rwandan-4g-network",
+          "publisher": "Light Reading",
+          "source_tier": "S2",
+          "date": "2026-10-27",
+          "retrieved_at": "2026-11-01T12:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Reversal of exclusivity only: KTRN may keep selling wholesale 4G non-exclusively. Coded regulatory (market liberalisation), not geopolitical, so it should not move the map. The GAR article does not name the claimant in its text (tagged KT) or the forum; outcome unknown."
+      "analyst_inference": "Reversal of exclusivity only: KTRN may keep selling wholesale 4G non-exclusively. Coded regulatory (market liberalisation), not geopolitical, so it should not move the map. The GAR article does not name the claimant in its text (tagged KT) or the forum; outcome unknown. Audit 2026-11-01: Light Reading (27 Oct 2026): exclusivity formally ended July 2023; KT seeks ~US$152m (put option) at the PCA and Rwanda counterclaims US$386m."
     },
     {
       "id": "RWA-006",
@@ -333,7 +349,18 @@
       "null_reason": "no AI- or data-centre-specific power evidence surfaced in other searches"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "RWA-003",
+        "RWA-005",
+        "RWA-004"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: RWA-003, RWA-005, RWA-004"
+    }
+  ],
   "research_gaps": [
     "Which vendor supplied KTRN's 4G LTE RAN and core, and what is the outcome of the 2026 Korean arbitration claim over the revoked exclusivity?",
     "Huawei's actual installed footprint in Rwanda (e.g. a reported 2008 US$35m Rwandatel deal, MTN/Airtel legacy RAN or core, national fibre backbone) — only headlines or company-supplied material surfaced.",

@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "PRT",
   "name": "Portugal",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T05:20:40Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -63,7 +63,7 @@
       ],
       "corroborated": true,
       "confidence": "high",
-      "analyst_inference": "Coded as a reversal of operational (tier 5) Huawei equipment in operators' 4G/5G radio networks; Strand Consult (cited by Light Reading) estimated 34% of 5G RAN had Chinese elements. The deliberation names no vendor. Reason geopolitical (security assessment). Huawei's 2023 court case appears unresolved in sources seen. In April 2026 MEO sued the state for about EUR 82m compensation (Observador). still_current true because 2024 and October 2026 reporting show the exclusion still in force."
+      "analyst_inference": "Coded as a reversal of operational (tier 5) Huawei equipment in operators' 4G/5G radio networks; Strand Consult (cited by Light Reading) estimated 34% of 5G RAN had Chinese elements. The deliberation names no vendor. Reason geopolitical (security assessment). Huawei's 2023 court case appears unresolved in sources seen. In April 2026 MEO sued the state for about EUR 82m compensation (Observador). still_current true because 2024 and October 2026 reporting show the exclusion still in force. Audit 2026-11-01: MEO sued the state for EUR 81.7m (filed 24 Apr 2026); the 2024 reaffirmation without compensation was not verified."
     },
     {
       "id": "PRT-002",
@@ -81,7 +81,7 @@
       "reversal_of": "Huawei WDM transport-network equipment at Portuguese operators",
       "reversal_reason": "geopolitical",
       "date": "2026-10-15",
-      "still_current": null,
+      "still_current": true,
       "summary": "The Security Assessment Commission decided operators must remove Huawei entirely from their WDM optical transport networks; Vodafone Portugal publicly contested the decision as disproportionate in October 2026.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -97,7 +97,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Reversal of operational (tier 5) Huawei transport equipment; extends the 2023 5G exclusion (PRT-001) beyond radio/core. The decision date and removal deadline were not given; date is the reporting date. Single opened S3 source, so confidence low."
+      "analyst_inference": "Reversal of operational (tier 5) Huawei transport equipment; extends the 2023 5G exclusion (PRT-001) beyond radio/core. The decision date and removal deadline were not given; date is the reporting date. Single opened S3 source, so confidence low. Audit 2026-11-01: The commission decision predates 15 Oct 2026 (date of Vodafone's statement); exact date not given."
     },
     {
       "id": "PRT-003",
@@ -115,7 +115,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2024",
-      "still_current": null,
+      "still_current": true,
       "summary": "Nokia has been MEO's 5G network supplier since 2024, following the exclusion of high-risk vendors; MEO's compensation claim covers replacing equipment and changing investment plans.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -200,7 +200,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2026-03",
-      "still_current": null,
+      "still_current": true,
       "summary": "Nscale selected Start Campus SIN01 for 12,600 Nvidia GB300 (Blackwell Ultra) GPUs serving Microsoft, targeted live by Q1 2026; Epoch AI reports the first deployment completed and operational for AI.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -232,7 +232,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Tier 5 rests on Epoch AI's report that the deployment was completed in Q1 2026; the release itself only gave a Q1 2026 target. Date is approximate (Q1 2026). Nscale is UK-based; GPU vendor sets the pole. No value disclosed for the GPU deployment.",
+      "analyst_inference": "Tier 5 rests on Epoch AI's report that the deployment was completed in Q1 2026; the release itself only gave a Q1 2026 target. Date is approximate (Q1 2026). Nscale is UK-based; GPU vendor sets the pole. No value disclosed for the GPU deployment. Audit 2026-11-01: Epoch AI: 12,600-GPU first deployment completed Q1 2026. DCD headline (not read) reports Nscale deploying 66,000 Rubin GPUs for Microsoft in Portugal.",
       "bundle_id": "PRT-B1"
     },
     {
@@ -342,7 +342,19 @@
       "null_reason": "no dedicated AI/DC power plant surfaced; Start Campus describes grid access for renewable supply"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "PRT-001",
+        "PRT-002",
+        "PRT-005",
+        "PRT-003"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: PRT-001, PRT-002, PRT-005, PRT-003"
+    }
+  ],
   "research_gaps": [
     "What is the status of Huawei Portugal's August 2023 administrative-court challenge to CSSC deliberation 1/2023, and what removal deadlines apply to 4G/5G RAN?",
     "When was the Security Assessment Commission's WDM transport-network Huawei removal decision issued, what is its deadline, and do NOS and MEO also carry Huawei transport gear?",

@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "ATG",
   "name": "Antigua and Barbuda",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T21:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -52,7 +52,7 @@
       "base_model": null,
       "base_model_pole": null,
       "scale": "national",
-      "instrument_tier": 4,
+      "instrument_tier": 1,
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
@@ -73,7 +73,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Domestic owner-operator (government). Tier 4 on the basis that the building exists, but fit-out and commissioning were not confirmed; could be argued as tier 2. Vendor, builder and financier not named."
+      "analyst_inference": "Domestic owner-operator (government). Tier 4 on the basis that the building exists, but fit-out and commissioning were not confirmed; could be argued as tier 2. Vendor, builder and financier not named. Audit 2026-11-01: Tier 4 -> 1: Antigua Observer (13 Dec 2024) reports a budget plan only; no fit-out start or financing close found."
     },
     {
       "id": "ATG-003",
@@ -115,7 +115,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Pole null: neither article names the camera vendor, donor or financier, and no AI or facial-recognition capability is mentioned. Not corroborated: both sources are one S3 publisher, no S1/S2. Tier 4 as installation had begun; completion not confirmed."
+      "analyst_inference": "Pole null: neither article names the camera vendor, donor or financier, and no AI or facial-recognition capability is mentioned. Not corroborated: both sources are one S3 publisher, no S1/S2. Tier 4 as installation had begun; completion not confirmed. Audit 2026-11-01: Completion was targeted for late August 2026 (Observer headline, not read). No vendor named."
     }
   ],
   "layers_searched": {
@@ -141,7 +141,17 @@
       "null_reason": "no AI- or data-centre-specific power evidence surfaced in other searches"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "ATG-002",
+        "ATG-003"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: ATG-002, ATG-003"
+    }
+  ],
   "research_gaps": [
     "Who supplies the RAN and core of APUA, Flow (Liberty Latin America) and Digicel in Antigua? Digicel's 2017 ZTE Uni-RAN deal covered its 26 Caribbean/Central American markets but did not name Antigua; APUA's 2021 FTTH and subsea upgrades named no vendor.",
     "Vendor, donor and financier of the 2026 island-wide CCTV system (over 200 cameras); does it have analytics or facial recognition?",

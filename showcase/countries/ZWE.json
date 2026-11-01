@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "ZWE",
   "name": "Zimbabwe",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T17:15:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -133,7 +133,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Single opened S2 source. Tier 3 on SPB approval; whether the contract was executed at the reduced value and the outcome of the court challenge were not established. Pre-2020; still_current null."
+      "analyst_inference": "Single opened S2 source. Tier 3 on SPB approval; whether the contract was executed at the reduced value and the outcome of the court challenge were not established. Pre-2020; still_current null. Audit 2026-11-01: ITWeb (25 Mar 2014): disputed ~US$200m award let through; China Exim to disburse US$218m; US$298.6m starting figure not confirmed."
     },
     {
       "id": "ZWE-004",
@@ -217,10 +217,11 @@
         {
           "url": "https://foreignpolicy.com/2018/07/24/beijings-big-brother-tech-needs-african-faces/",
           "publisher": "Foreign Policy",
-          "source_tier": "S3",
+          "source_tier": "S4",
           "date": "2018-07-24",
           "retrieved_at": "2026-10-24T17:15:00Z",
-          "opened": true
+          "opened": true,
+          "relays_prc_state_media": true
         },
         {
           "url": "https://techzim.co.zw/2018/04/mnangagwas-govt-getting-facial-recognition-tech-from-china",
@@ -231,9 +232,9 @@
           "opened": true
         }
       ],
-      "corroborated": true,
+      "corroborated": false,
       "confidence": "medium",
-      "analyst_inference": "Tier 2: cooperation agreement with no disclosed value or contract terms. Foreign Policy partly relays a PRC state outlet (Science and Technology Daily) on scope. Implementation after 2018 unconfirmed; Global Voices (2023) alleges CloudWalk holds voter-registration biometrics, not independently verified. still_current null."
+      "analyst_inference": "Tier 2: cooperation agreement with no disclosed value or contract terms. Foreign Policy partly relays a PRC state outlet (Science and Technology Daily) on scope. Implementation after 2018 unconfirmed; Global Voices (2023) alleges CloudWalk holds voter-registration biometrics, not independently verified. still_current null. Audit 2026-11-01: Foreign Policy marked relays_prc_state_media and S4 (hard rule 4) because it relays Science and Technology Daily on scope; corroborated therefore false."
     },
     {
       "id": "ZWE-006",
@@ -275,7 +276,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Only one opened source, itself secondary; ADF is US-military-affiliated (S4) and unopened. Contract counterparty and value unverified; tier 3 is provisional. Global Voices also reports Hikvision facial recognition at airports and border posts (not coded separately)."
+      "analyst_inference": "Only one opened source, itself secondary; ADF is US-military-affiliated (S4) and unopened. Contract counterparty and value unverified; tier 3 is provisional. Global Voices also reports Hikvision facial recognition at airports and border posts (not coded separately). Audit 2026-11-01: Single advocacy source (Global Voices); contract reported to run until 2025, no newer status found."
     },
     {
       "id": "ZWE-007",
@@ -410,7 +411,18 @@
       "null_reason": "no AI- or data-centre-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "ZWE-005",
+        "ZWE-003",
+        "ZWE-006"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: ZWE-005, ZWE-003, ZWE-006"
+    }
+  ],
   "research_gaps": [
     "Who supplies Econet Wireless's RAN and core (Econet launched 5G in 2022), and NetOne's 5G vendor?",
     "Was the 2013 Huawei-NetOne upgrade executed, at what value, and how did the Muguti court challenge end? Lender for the 2017 US$71m deal?",

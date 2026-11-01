@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "COL",
   "name": "Colombia",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T13:19:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -23,7 +23,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2024-06-26",
-      "still_current": null,
+      "still_current": true,
       "summary": "Nokia completed the first stage of Claro's Colombian 5G rollout, over 1,000 sites in six major cities, supplying AirScale radio, 5G Core, transport and security software; a further deal covers 400 more sites.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -89,7 +89,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Single opened S3 source relaying a consultancy report; article undated in the fetched text, so date null. Tier 5 reflects a claim of operational installed base, not a documented contract. Whether Huawei also supplies their 5G RAN/core (and the Tigo-Movistar shared 5G network) is not confirmed. No Colombian exclusion of Huawei was found; a 2019 El Espectador piece described existing infrastructure as Huawei-based without naming operators."
+      "analyst_inference": "Single opened S3 source relaying a consultancy report; article undated in the fetched text, so date null. Tier 5 reflects a claim of operational installed base, not a documented contract. Whether Huawei also supplies their 5G RAN/core (and the Tigo-Movistar shared 5G network) is not confirmed. No Colombian exclusion of Huawei was found; a 2019 El Espectador piece described existing infrastructure as Huawei-based without naming operators. Audit 2026-11-01: Single undated S3 source relaying a consultancy; Tigo-Movistar merger and WOM restructuring may have changed the networks."
     },
     {
       "id": "COL-003",
@@ -153,11 +153,19 @@
           "date": null,
           "retrieved_at": "2026-10-24T13:15:00Z",
           "opened": false
+        },
+        {
+          "url": "https://www.datacenterdynamics.com/en/news/odata-to-spend-13bn-building-two-data-centers-in-colombia",
+          "publisher": "DatacenterDynamics",
+          "source_tier": "S2",
+          "date": null,
+          "retrieved_at": "2026-11-01T12:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Snippet only (page redirected and was not read), so tier 1 as an announced plan and date null. Pole null: ODATA's current ownership was not verified in this pass (it is believed, unverified, to be part of US-based Aligned Data Centers, which would make it us). Value is the headline figure."
+      "analyst_inference": "Snippet only (page redirected and was not read), so tier 1 as an announced plan and date null. Pole null: ODATA's current ownership was not verified in this pass (it is believed, unverified, to be part of US-based Aligned Data Centers, which would make it us). Value is the headline figure. Audit 2026-11-01: Cited Capacity URL now redirects to an index. DCD confirms US$1.3bn for BG02 (Mosquera, 24 MW) and BG03 (Tenjo, up to 120 MW); construction under way, so tier 1 may understate the stage. ODATA is owned by Aligned Data Centers."
     },
     {
       "id": "COL-005",
@@ -175,7 +183,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2026-02",
-      "still_current": null,
+      "still_current": true,
       "summary": "MinTIC describes Colombia as co-leading, with Chile, the 15-country Latam GPT open model project; Colombian documents feed its training corpus. CENIA leads technically, with CAF and AWS as allies; the roughly 50bn-parameter model uses Llama 3 architecture.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -225,7 +233,19 @@
       "null_reason": "no AI-specific power project surfaced; DCD reporting notes data-centre growth needs more energy, without a dedicated plant"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "COL-004",
+        "COL-002",
+        "COL-001",
+        "COL-005"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: COL-004, COL-002, COL-001, COL-005"
+    }
+  ],
   "research_gaps": [
     "Who supplies 5G RAN/core for Movistar, Tigo and their shared network company, and for WOM? Is the Nearshore Americas claim that Tigo and WOM are all-Huawei current, and when was it published?",
     "Does Claro's or Movistar's legacy 3G/4G (about 50% Chinese per one report) include Huawei/ZTE core equipment?",

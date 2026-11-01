@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "IRL",
   "name": "Ireland",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T05:25:02Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -47,7 +47,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Tier 5 because Eir's 5G network was already live in 21 towns and cities using Huawei RAN. still_current is null: no post-2020 source in this pass confirmed whether Huawei remains Eir's RAN vendor or whether any relevant-vendor measure under the 2023 Act (IRL-004) has applied to Eir."
+      "analyst_inference": "Tier 5 because Eir's 5G network was already live in 21 towns and cities using Huawei RAN. still_current is null: no post-2020 source in this pass confirmed whether Huawei remains Eir's RAN vendor or whether any relevant-vendor measure under the 2023 Act (IRL-004) has applied to Eir. Audit 2026-11-01: The 2020 copy read confirms Eir staying with Huawei; \"delay of removal\" and EU vendor-risk guidance were not confirmed on pages read."
     },
     {
       "id": "IRL-002",
@@ -85,11 +85,19 @@
           "date": "2020-09-11",
           "retrieved_at": "2026-10-24T05:24:00Z",
           "opened": true
+        },
+        {
+          "url": "https://siliconrepublic.com/comms/huawei-eir",
+          "publisher": "Silicon Republic",
+          "source_tier": "S2",
+          "date": "2019-02-11",
+          "retrieved_at": "2026-11-01T12:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Ericsson is Swedish, so third pole. Eir's network is thus split: PRC radio, EU core. Value undisclosed; current status after 2020 not confirmed."
+      "analyst_inference": "Ericsson is Swedish, so third pole. Eir's network is thus split: PRC radio, EU core. Value undisclosed; current status after 2020 not confirmed. Audit 2026-11-01: Silicon Republic (11 Feb 2019) confirms Ericsson won the core and Huawei supplies RAN."
     },
     {
       "id": "IRL-003",
@@ -215,7 +223,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Coded as a regulatory pause (reversal of new grid connections for planned projects, tier 3 by analogy to projects with planning consent). Pole null because the rule is grid-wide, not aimed at any pole, though the affected controllers were largely US hyperscalers and colocation firms (IRL-006). still_current false: William Fry reports the moratorium ended with the December 2025 framework, though Dublin capacity remains tight and the policy faces an NGO legal challenge (hearing May 2027). DCD article date approximate (January 2022)."
+      "analyst_inference": "Coded as a regulatory pause (reversal of new grid connections for planned projects, tier 3 by analogy to projects with planning consent). Pole null because the rule is grid-wide, not aimed at any pole, though the affected controllers were largely US hyperscalers and colocation firms (IRL-006). still_current false: William Fry reports the moratorium ended with the December 2025 framework, though Dublin capacity remains tight and the policy faces an NGO legal challenge (hearing May 2027). DCD article date approximate (January 2022). Audit 2026-11-01: CRU Large Energy User Connection Policy (12 Dec 2025) replaces the de facto moratorium: 100% own dispatchable generation and 80% new Irish renewables within six years (William Fry)."
     },
     {
       "id": "IRL-006",
@@ -249,7 +257,7 @@
       ],
       "corroborated": false,
       "confidence": "medium",
-      "analyst_inference": "Tier 2 because the projects held planning permission but no grid connection or confirmed construction. Reason regulatory: the trigger was the grid-connection moratorium (IRL-005), not geopolitics. Several reports are attributed to 'reportedly'; whether any project later resumed was not checked."
+      "analyst_inference": "Tier 2 because the projects held planning permission but no grid connection or confirmed construction. Reason regulatory: the trigger was the grid-connection moratorium (IRL-005), not geopolitics. Several reports are attributed to 'reportedly'; whether any project later resumed was not checked. Audit 2026-11-01: Superseded by the 12 Dec 2025 CRU connection policy (see IRL-005)."
     },
     {
       "id": "IRL-007",
@@ -321,11 +329,19 @@
           "date": "2025-11-14",
           "retrieved_at": "2026-10-24T05:19:00Z",
           "opened": true
+        },
+        {
+          "url": "https://rte.ie/news/business/2025/1114/1543980-openais-new-irish-partnerships/",
+          "publisher": "RTÉ",
+          "source_tier": "S3",
+          "date": "2025-11-14",
+          "retrieved_at": "2026-11-01T12:00:00Z",
+          "opened": true
         }
       ],
-      "corroborated": false,
+      "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Tier 2 as a programme partnership; no MOU, contract value, government adoption of ChatGPT or data-centre component was stated. Model accessed only via OpenAI's service, so pole us; base model not specified, so base_model fields null. A company release is S1 for what the company announced, not independent confirmation of government commitment."
+      "analyst_inference": "Tier 2 as a programme partnership; no MOU, contract value, government adoption of ChatGPT or data-centre component was stated. Model accessed only via OpenAI's service, so pole us; base model not specified, so base_model fields null. A company release is S1 for what the company announced, not independent confirmation of government commitment. Audit 2026-11-01: RTÉ independently confirms the 2026 SME programme with the Department of Enterprise; corroborated with the OpenAI S1 page. RTÉ does not use the name \"OpenAI for Ireland\"."
     },
     {
       "id": "IRL-009",
@@ -392,7 +408,20 @@
       "null_reason": "CRU December 2025 policy requires large data centres to supply matching dispatchable generation (noted in IRL-005), but no specific dedicated plant for a named AI/DC campus was found"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "IRL-008",
+        "IRL-001",
+        "IRL-002",
+        "IRL-005",
+        "IRL-006"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: IRL-008, IRL-001, IRL-002, IRL-005, IRL-006"
+    }
+  ],
   "research_gaps": [
     "Does Huawei still supply Eir's RAN in 2026, and has the Minister made any relevant-vendor assessment or measure under Part 3 of the 2023 Act (commencement status unknown)?",
     "Three Ireland and Vodafone Ireland: confirm current RAN/core vendors and whether Three previously used Huawei RAN (which would make its Ericsson move a reversal).",

@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "IRQ",
   "name": "Iraq",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T09:19:05Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -74,7 +74,7 @@
       "reversal_reason": null,
       "date": "2021-01",
       "still_current": null,
-      "summary": "Zain Iraq launched nationwide 4G-LTE service in January 2021, naming Ericsson, Huawei and Nokia as its equipment vendors.",
+      "summary": "Zain Iraq launched nationwide 4G-LTE service in January 2021, naming Ericsson, Huawei and Nokia as technology partners.",
       "announced_value_usd": null,
       "verified_value_usd": null,
       "sources": [
@@ -97,7 +97,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Pole null because the 4G network is multi-vendor (Huawei PRC; Ericsson and Nokia third) and regional or RAN/core shares were not found. The US commercial guide says Iraqi mobile operators generally use Ericsson and Huawei for 4G LTE, which suggests Huawei presence is wider than Zain alone. Asiacell and Korek 4G vendors were not established."
+      "analyst_inference": "Pole null because the 4G network is multi-vendor (Huawei PRC; Ericsson and Nokia third) and regional or RAN/core shares were not found. The US commercial guide says Iraqi mobile operators generally use Ericsson and Huawei for 4G LTE, which suggests Huawei presence is wider than Zain alone. Asiacell and Korek 4G vendors were not established. Audit 2026-11-01: Summary narrowed: the Zain release names the three as technology partners without saying which supplied the 4G equipment."
     },
     {
       "id": "IRQ-003",
@@ -131,7 +131,7 @@
       ],
       "corroborated": false,
       "confidence": "medium",
-      "analyst_inference": "Transmission/backhaul equipment, so vendor Huawei sets the pole. Pre-2020; no source confirmed the equipment is still in service, so still_current null. Single opened S1 company release, so medium."
+      "analyst_inference": "Transmission/backhaul equipment, so vendor Huawei sets the pole. Pre-2020; no source confirmed the equipment is still in service, so still_current null. Single opened S1 company release, so medium. Audit 2026-11-01: Cited Zain Iraq page now returns \"page not found\"; date, US$46m value and completion could not be re-verified."
     },
     {
       "id": "IRQ-004",
@@ -185,7 +185,7 @@
       "date": "2025-03-19",
       "still_current": null,
       "summary": "Australian firm icetana AI won a roughly USD 1.7 million order for AI video-analytics software (facial and Arabic licence-plate recognition, loitering detection) for a new Baghdad Safe City camera system, via Iraqi partner High Tech Enterprise.",
-      "announced_value_usd": 1700000,
+      "announced_value_usd": null,
       "verified_value_usd": null,
       "sources": [
         {
@@ -195,11 +195,19 @@
           "date": "2025-03-19",
           "retrieved_at": "2026-10-24T09:10:00Z",
           "opened": true
+        },
+        {
+          "url": "https://investorpa.com/announcement/187493/",
+          "publisher": "icetana (ASX announcement via InvestorPA)",
+          "source_tier": "S1",
+          "date": "2025-09-11",
+          "retrieved_at": "2026-11-01T12:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "icetana is Australian, so the analytics software layer is coded third. Camera hardware and network vendors for Baghdad Safe City, and the prime contractor, were not named; Chinese hardware could sit underneath. Announced value is the order value reported (perpetual licence about USD 1.37m plus first-year maintenance); icetana's ASX announcement would be the S1 source."
+      "analyst_inference": "icetana is Australian, so the analytics software layer is coded third. Camera hardware and network vendors for Baghdad Safe City, and the prime contractor, were not named; Chinese hardware could sit underneath. Announced value is the order value reported (perpetual licence about USD 1.37m plus first-year maintenance); icetana's ASX announcement would be the S1 source. Audit 2026-11-01: The order is A$1.7m, not US$1.7m; announced_value_usd set null rather than converted (no rate read). ASX notice of 11 Sep 2025 flags material uncertainty: deployment delayed and the 20% downpayment from High Tech Enterprise not received."
     },
     {
       "id": "IRQ-006",
@@ -259,7 +267,18 @@
       "null_reason": "no AI- or data-centre-specific power project surfaced; Oct 2026 reporting cites chronic power shortages as a barrier to data centres"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "IRQ-005",
+        "IRQ-002",
+        "IRQ-003"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: IRQ-005, IRQ-002, IRQ-003"
+    }
+  ],
   "research_gaps": [
     "Which equipment vendor (Huawei, Nokia, Ericsson, ZTE) will supply the national 5G network operated by Vodafone, and has a binding operating contract been signed?",
     "Asiacell and Korek 4G RAN/core vendors and any 2024-25 licence renewal terms.",

@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "BWA",
   "name": "Botswana",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T17:15:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -18,7 +18,7 @@
       "base_model": null,
       "base_model_pole": null,
       "scale": "subnational",
-      "instrument_tier": 5,
+      "instrument_tier": 3,
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
@@ -48,7 +48,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Tier 5 rests on the operational report, which is a Xinhua republication (S4); ITWeb independently supports only a signed contract (tier 3) with Gaborone first and Francistown due by end-2019. Date is the contract date; operational report likely early 2020 (image-folder hint only). Value undisclosed; financing unknown. Current operation not confirmed."
+      "analyst_inference": "Tier 5 rests on the operational report, which is a Xinhua republication (S4); ITWeb independently supports only a signed contract (tier 3) with Gaborone first and Francistown due by end-2019. Date is the contract date; operational report likely early 2020 (image-folder hint only). Value undisclosed; financing unknown. Current operation not confirmed. Audit 2026-11-01: Tier 5 -> 3: ITWeb (2 Sep 2019, read by checker) supports the November 2017 contract only; the ~500 operational cameras rest on an S4 relay."
     },
     {
       "id": "BWA-002",
@@ -98,7 +98,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Owner-operator is the state, so domestic; the Chinese builder does not set the pole. DCD 2025 says the build had 'backing' from CJIC, which may or may not be financing, so financier left null. Zhong Gan is probably CJIC's short name (unverified). Tier 5 on inauguration; tenancy and load not reported. IT equipment vendor not named. Not AI-specific."
+      "analyst_inference": "Owner-operator is the state, so domestic; the Chinese builder does not set the pole. DCD 2025 says the build had 'backing' from CJIC, which may or may not be financing, so financier left null. Zhong Gan is probably CJIC's short name (unverified). Tier 5 on inauguration; tenancy and load not reported. IT equipment vendor not named. Not AI-specific. Audit 2026-11-01: DCD (3 Dec 2025): about two years late; Innovation Hub site and 25 Nov date not checked."
     },
     {
       "id": "BWA-003",
@@ -311,7 +311,17 @@
       "result": "coded"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "BWA-001",
+        "BWA-002"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: BWA-001, BWA-002"
+    }
+  ],
   "research_gaps": [
     "Which vendors supply RAN and core for Mascom (5G launched 2022), Orange Botswana (5G) and BTC (5G due October 2026)? No vendor named in any source found.",
     "Is the Huawei Safe City system still operating, was it extended beyond Gaborone and Francistown, and how was it financed (Chinese loan or budget)?",

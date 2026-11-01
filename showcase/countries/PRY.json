@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "PRY",
   "name": "Paraguay",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T13:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -109,11 +109,19 @@
           "date": "2026-07-10",
           "retrieved_at": "2026-10-24T13:20:00Z",
           "opened": true
+        },
+        {
+          "url": "https://www.telesemana.com/blog/2025/12/18/claro-enciende-la-primera-red-5g-de-paraguay-con-una-inversion-de-us-35-millones/",
+          "publisher": "TeleSemana",
+          "source_tier": "S2",
+          "date": "2025-12-18",
+          "retrieved_at": "2026-11-01T12:00:00Z",
+          "opened": true
         }
       ],
-      "corroborated": false,
-      "confidence": "low",
-      "analyst_inference": "Nokia (Finland) is third pole. Only DPL News names Nokia; TeleSemana confirms Claro's December 2025 5G switch-on but not the vendor, so the vendor claim is uncorroborated. Tier 4 not 5: commercial service is live but limited to 12 localities. Claro's 4G and core vendors not established."
+      "corroborated": true,
+      "confidence": "medium",
+      "analyst_inference": "Nokia (Finland) is third pole. Only DPL News names Nokia; TeleSemana confirms Claro's December 2025 5G switch-on but not the vendor, so the vendor claim is uncorroborated. Tier 4 not 5: commercial service is live but limited to 12 localities. Claro's 4G and core vendors not established. Audit 2026-11-01: TeleSemana (18 Dec 2025) independently confirms the Nokia AirScale launch and US$35m; corroborated with DPL."
     },
     {
       "id": "PRY-003",
@@ -151,11 +159,19 @@
           "date": "2021-07-14",
           "retrieved_at": "2026-10-24T13:20:00Z",
           "opened": false
+        },
+        {
+          "url": "https://www.ericsson.com/en/press-releases/2018/12/tigo-selects-ericsson-to-upgrade-its-network-in-paraguay-and-honduras",
+          "publisher": "Ericsson",
+          "source_tier": "S1",
+          "date": "2018-12-07",
+          "retrieved_at": "2026-11-01T12:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Ericsson (Sweden) is third pole. Pre-2020 contract; still_current not confirmed, though a 2021 headline (unopened) reports a further Millicom-Ericsson US$135m modernisation covering Paraguay, suggesting continuity. Split of the ~1,000 sites between Paraguay and Honduras not given. Core vendor and Personal's (Núcleo) vendors not established."
+      "analyst_inference": "Ericsson (Sweden) is third pole. Pre-2020 contract; still_current not confirmed, though a 2021 headline (unopened) reports a further Millicom-Ericsson US$135m modernisation covering Paraguay, suggesting continuity. Split of the ~1,000 sites between Paraguay and Honduras not given. Core vendor and Personal's (Núcleo) vendors not established. Audit 2026-11-01: Ericsson release (S1) added; Developing Telecoms relays it, so not counted as independent."
     },
     {
       "id": "PRY-004",
@@ -224,7 +240,7 @@
       "reversal_reason": null,
       "date": "2025-12",
       "still_current": null,
-      "summary": "Los Angeles-based start-up X8 Cloud signed an agreement with state utility ANDE to build an Itaipú-powered AI data centre in Paraguay; phase one reportedly about US$260m with over 4,000 Nvidia H100-class GPUs.",
+      "summary": "Los Angeles-based start-up X8 Cloud signed an agreement with state utility ANDE for an Itaipú-powered AI data centre (phase one 50 MW per DCD); DPL separately reported about US$260m and over 4,000 Nvidia H100-class GPUs.",
       "announced_value_usd": 260000000,
       "verified_value_usd": null,
       "sources": [
@@ -247,7 +263,7 @@
       ],
       "corroborated": true,
       "confidence": "low",
-      "analyst_inference": "Pole us on DCD's description of X8 as Los Angeles-based (CEO calls it multinational). Tier 2: the ANDE agreement's nature (power supply vs framework) is unclear and no construction is reported. Sources conflict on capacity (DCD 50MW rising to 500MW in 2027; DPL 6MW phase one, up to 250MW), so confidence low despite two sources. Phase-one target of early-2026 operations not confirmed. DCD article date not shown; dated to December 2025 from DPL.",
+      "analyst_inference": "Pole us on DCD's description of X8 as Los Angeles-based (CEO calls it multinational). Tier 2: the ANDE agreement's nature (power supply vs framework) is unclear and no construction is reported. Sources conflict on capacity (DCD 50MW rising to 500MW in 2027; DPL 6MW phase one, up to 250MW), so confidence low despite two sources. Phase-one target of early-2026 operations not confirmed. DCD article date not shown; dated to December 2025 from DPL. Audit 2026-11-01: Summary separated: DPL (8 Dec 2025) gives ~US$260m and 4,000+ GPUs for 6 MW without ANDE; DCD gives the ANDE agreement and 50 MW without a dollar figure.",
       "bundle_id": "PRY-B1"
     },
     {
@@ -321,11 +337,19 @@
           "date": null,
           "retrieved_at": "2026-10-24T13:20:00Z",
           "opened": false
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1720424/000106299325016315/exhibit99-1.htm",
+          "publisher": "HIVE Digital (SEC 6-K)",
+          "source_tier": "S1",
+          "date": "2025-10-21",
+          "retrieved_at": "2026-11-01T12:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Pole third assumes HIVE is Canadian-headquartered (not stated in the opened source, which lists operations in Paraguay, Canada and Sweden). Tier 5 for the completed 300MW; the operational load appears to be predominantly crypto-mining rather than AI, so its weight as AI stack evidence is limited. Phase 3 completion (target Q3 2026) not confirmed."
+      "analyst_inference": "Pole third assumes HIVE is Canadian-headquartered (not stated in the opened source, which lists operations in Paraguay, Canada and Sweden). Tier 5 for the completed 300MW; the operational load appears to be predominantly crypto-mining rather than AI, so its weight as AI stack evidence is limited. Phase 3 completion (target Q3 2026) not confirmed. Audit 2026-11-01: HIVE 6-K: phases 1-2 done (300 MW total), definitive agreement for ~100 MW phase 3 with commissioning targeted Q3 2026. Not counted as independent of the trade-press relay."
     },
     {
       "id": "PRY-008",
@@ -392,7 +416,19 @@
       "null_reason": "Itaipú/ANDE supply recorded within facility findings; no dedicated AI power plant surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "PRY-005",
+        "PRY-002",
+        "PRY-003",
+        "PRY-007"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: PRY-005, PRY-002, PRY-003, PRY-007"
+    }
+  ],
   "research_gaps": [
     "Which CONATEL resolution sets the 5G reciprocity rule, and does it apply to existing 4G networks or only new 5G RAN?",
     "Do Tigo or Personal (Núcleo) run Huawei/ZTE in their 4G RAN or core, and will the rule force any swap-out?",

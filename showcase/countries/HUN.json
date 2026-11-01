@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "HUN",
   "name": "Hungary",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T09:19:46Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -267,7 +267,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Coded as a facility with DKF (Hungarian state) as host-operator, so domestic; EuroHPC JU typically co-owns such systems pro rata (35% here), which would be third pole minority. Tier 3 for a signed hosting agreement with value; procurement of the system had not begun, so the GPU vendor is unknown. Announced value is DCD's US$49m conversion of EUR 42m."
+      "analyst_inference": "Coded as a facility with DKF (Hungarian state) as host-operator, so domestic; EuroHPC JU typically co-owns such systems pro rata (35% here), which would be third pole minority. Tier 3 for a signed hosting agreement with value; procurement of the system had not begun, so the GPU vendor is unknown. Announced value is DCD's US$49m conversion of EUR 42m. Audit 2026-11-01: announced_value_usd is a currency conversion, not a reported figure."
     },
     {
       "id": "HUN-008",
@@ -469,7 +469,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Coded as a reversal of a planned (not contracted) procurement, tier 2. Reason geopolitical (security risk). Originally reported by HVG, relayed by Átlátszó; HVG not opened. The veto came from a foreign partner, not the Hungarian state."
+      "analyst_inference": "Coded as a reversal of a planned (not contracted) procurement, tier 2. Reason geopolitical (security risk). Originally reported by HVG, relayed by Átlátszó; HVG not opened. The veto came from a foreign partner, not the Hungarian state. Audit 2026-11-01: July 2023 is the date of HVG's report, not of the veto."
     }
   ],
   "layers_searched": {
@@ -493,7 +493,17 @@
       "null_reason": "only AI-tied power evidence surfaced is the Paks solar/BESS component of the ParTec LOI, recorded in HUN-008"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "HUN-007",
+        "HUN-012"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: HUN-007, HUN-012"
+    }
+  ],
   "research_gaps": [
     "Current RAN and core vendors of One Hungary (ex-Vodafone, now 4iG/state), Yettel and Magyar Telekom; did Yettel's 5G tender go to Huawei?",
     "Has Hungary adopted any measure under the EU 5G Toolbox, or has the government formally declined to restrict Huawei/ZTE?",

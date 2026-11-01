@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "URY",
   "name": "Uruguay",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T13:21:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -99,7 +99,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2024-08-30",
-      "still_current": null,
+      "still_current": true,
       "summary": "Google said it would invest more than US$850 million in a data centre in Canelones, its second in Latin America; BNamericas reported construction had begun. The design was reworked to air cooling after earlier water-use objections.",
       "announced_value_usd": 850000000,
       "verified_value_usd": null,
@@ -183,7 +183,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2026-02-18",
-      "still_current": null,
+      "still_current": true,
       "summary": "Antel is spending US$8 million to add an AI-focused data centre with high-performance processors inside its Pando site; procurement had begun in February 2026, with operation targeted before end-2026.",
       "announced_value_usd": 8000000,
       "verified_value_usd": null,
@@ -366,8 +366,8 @@
         }
       ],
       "corroborated": false,
-      "confidence": "medium",
-      "analyst_inference": "Pole null because neither page names the camera or video-management vendor; the donor is the PRC state, and a Chinese vendor is likely but unconfirmed. If Hikvision, Dahua or Huawei is confirmed, recode prc. The 2018 page cites 1,000 cameras in a US$5m, 3,956-item package; the 2019 page 2,000 cameras; whether these are one donation or two phases is unclear. Both sources share the gub.uy host, so not corroborated. Pre-2020; still_current unchecked."
+      "confidence": "low",
+      "analyst_inference": "Pole null because neither page names the camera or video-management vendor; the donor is the PRC state, and a Chinese vendor is likely but unconfirmed. If Hikvision, Dahua or Huawei is confirmed, recode prc. The 2018 page cites 1,000 cameras in a US$5m, 3,956-item package; the 2019 page 2,000 cameras; whether these are one donation or two phases is unclear. Both sources share the gub.uy host, so not corroborated. Pre-2020; still_current unchecked. Audit 2026-11-01: Confidence set low (SPEC literal: two S1 pages on one host are not a \"single opened S1\"; see audit rule problem). AUCI: ~US$4.78m, 2,000 cameras; no vendor named."
     }
   ],
   "layers_searched": {
@@ -393,7 +393,18 @@
       "null_reason": "no AI- or data-centre-specific power project surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "URY-009",
+        "URY-003",
+        "URY-005"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: URY-009, URY-003, URY-005"
+    }
+  ],
   "research_gaps": [
     "Which vendor supplies Antel's commercial 3.5GHz 5G RAN and core (Nokia, Huawei, Ericsson or ZTE), and which layers do Huawei/ZTE still supply at Antel?",
     "RAN/core vendors at Claro Uruguay and Movistar Uruguay (now under Millicom ownership?) were not identified.",

@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "ARM",
   "name": "Armenia",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T21:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -71,7 +71,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Pole us: Firebird is described as US-based (founded by diaspora Armenians, Afeyan Foundation founding investor; Nvidia intends to invest; CoreWeave early backer) — a reviewer may judge it domestic given its Yerevan base and Armenian-government PPP. Tier 5 rests only on TNW for the opening; ARKA (June) and Armenpress (July) show construction then pre-commissioning. ARKA gives 18 MW for phase 1 vs TNW 15 MW. US$500m is phase-1 announced investment; US$4bn phase-2 total not recorded. Financier per DCD.",
+      "analyst_inference": "Pole us: Firebird is described as US-based (founded by diaspora Armenians, Afeyan Foundation founding investor; Nvidia intends to invest; CoreWeave early backer) — a reviewer may judge it domestic given its Yerevan base and Armenian-government PPP. Tier 5 rests only on TNW for the opening; ARKA (June) and Armenpress (July) show construction then pre-commissioning. ARKA gives 18 MW for phase 1 vs TNW 15 MW. US$500m is phase-1 announced investment; US$4bn phase-2 total not recorded. Financier per DCD. Audit 2026-11-01: US$500m is the phase-one figure, not the DC-1 cost; Perplexity is the first named customer.",
       "bundle_id": "ARM-B1"
     },
     {
@@ -138,7 +138,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Licence granted for a named Armenian project, so coded tier 4 (licence issued). Issuing agency not named in any opened source (BIS listed only as a supporter). Value is the project phase, not chip value; recorded as announced in ARM-001 only, so null here.",
+      "analyst_inference": "Licence granted for a named Armenian project, so coded tier 4 (licence issued). Issuing agency not named in any opened source (BIS listed only as a supporter). Value is the project phase, not chip value; recorded as announced in ARM-001 only, so null here. Audit 2026-11-01: Firebird release (20 Nov 2025) does not state which items the export authorisation covers; no quantities or conditions published.",
       "bundle_id": "ARM-B1"
     },
     {
@@ -177,11 +177,19 @@
           "date": "2026-08-08",
           "retrieved_at": "2026-10-24T21:20:00Z",
           "opened": true
+        },
+        {
+          "url": "https://theaiinsider.tech/2026/02/10/firebird-and-u-s-government-announce-phase-2-of-armenia-ai-megaproject-scaling-it-to-4b-and-50000-gpu-in-2026/",
+          "publisher": "The AI Insider",
+          "source_tier": "S3",
+          "date": "2026-02-10",
+          "retrieved_at": "2026-11-01T12:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Both sources agree on a February 2026 licence for 41,000 GB300 units; DCD says 50,000 GB300 procured in total. Exact licence date not given. Phase-2 GPUs not yet confirmed as delivered.",
+      "analyst_inference": "Both sources agree on a February 2026 licence for 41,000 GB300 units; DCD says 50,000 GB300 procured in total. Exact licence date not given. Phase-2 GPUs not yet confirmed as delivered. Audit 2026-11-01: Confirms licensing for 41,000 more GB300 GPUs and a ~US$4bn scale-up announced 10 Feb 2026.",
       "bundle_id": "ARM-B1"
     },
     {
@@ -451,7 +459,18 @@
       "null_reason": "no AI-specific power evidence surfaced; Firebird power supply arrangements not found in searches"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "ARM-003",
+        "ARM-002",
+        "ARM-001"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: ARM-003, ARM-002, ARM-001"
+    }
+  ],
   "research_gaps": [
     "Independent confirmation (S1/S2) that Firebird DC-1 is operational, and the actual equity split in Firebird (Afeyan Foundation, Nvidia, CoreWeave, Armenian government PPP).",
     "Which agency issued the Nov 2025 and Feb 2026 licences and any end-use conditions (e.g. Russia-diversion safeguards); Russian accusations of intelligence gathering were reported by JAMnews but not opened.",

@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "NAM",
   "name": "Namibia",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T17:15:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -43,11 +43,19 @@
           "date": "2024-06-17",
           "retrieved_at": "2026-10-24T17:15:00Z",
           "opened": true
+        },
+        {
+          "url": "https://developingtelecoms.com/telecom-technology/wireless-networks/16867-telecom-namibia-signs-five-year-ran-upgrade-deal-with-huawei.html",
+          "publisher": "Developing Telecoms",
+          "source_tier": "S2",
+          "date": "2024-06-18",
+          "retrieved_at": "2026-11-01T12:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Tier 3 on a stated equipment-purchase partnership; value and site count not disclosed, and no formal contract document seen. Core network not covered by this release (see NAM-002). The Brief largely relays the operator's release, so independence is limited."
+      "analyst_inference": "Tier 3 on a stated equipment-purchase partnership; value and site count not disclosed, and no formal contract document seen. Core network not covered by this release (see NAM-002). The Brief largely relays the operator's release, so independence is limited. Audit 2026-11-01: Telecom Namibia also signed a three-year RAN deal with a ZTE/Huafull JV on 26 Jun 2024, so RAN supply is split between two PRC vendors."
     },
     {
       "id": "NAM-002",
@@ -81,7 +89,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Signing year 2023 inferred from the article's 'last year' wording (article dated 2024-08-28). Value as reported in USD; no award notice seen."
+      "analyst_inference": "Signing year 2023 inferred from the article's 'last year' wording (article dated 2024-08-28). Value as reported in USD; no award notice seen. Audit 2026-11-01: N$100m is about US$5.2m per the checker, not US$5.3m; value left unchanged pending a dated rate. March 2024 tests and 2026 target not re-verified."
     },
     {
       "id": "NAM-003",
@@ -209,7 +217,17 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "NAM-001",
+        "NAM-002"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: NAM-001, NAM-002"
+    }
+  ],
   "research_gaps": [
     "Who imposed Namibia's 5G moratorium (c. 2020-2022), on what grounds (environmental, security, Huawei?), and when was it formally lifted?",
     "Is Huawei MTC's sole 5G RAN/core vendor, and which vendor supplies MTC's legacy 3G/4G network (S1/S2 confirmation)?",

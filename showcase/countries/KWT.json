@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "KWT",
   "name": "Kuwait",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T09:19:14Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -242,7 +242,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Deployment likely falls under Ooredoo Group's 2024 Nvidia Cloud Partner deal for thousands of GPUs across MENA (per Middle East AI News); Kuwait share unknown. Same single-announcement caveat as KWT-005.",
+      "analyst_inference": "Deployment likely falls under Ooredoo Group's 2024 Nvidia Cloud Partner deal for thousands of GPUs across MENA (per Middle East AI News); Kuwait share unknown. Same single-announcement caveat as KWT-005. Audit 2026-11-01: The \"thousands of GPUs\" figure refers to Ooredoo Group's wider 2024 deal, not this site.",
       "bundle_id": "KWT-B1"
     },
     {
@@ -352,7 +352,16 @@
       "null_reason": "no AI- or data-centre-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "KWT-006"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: KWT-006"
+    }
+  ],
   "research_gaps": [
     "Who supplies Zain Kuwait, Ooredoo Kuwait and stc Kuwait 4G/5G RAN and core today (Huawei share vs Nokia/Ericsson)? Operator filings or vendor awards needed.",
     "Ooredoo Kuwait AI data centre: GPU count, MW capacity, location and whether it is operational at scale.",

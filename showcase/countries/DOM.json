@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "DOM",
   "name": "Dominican Republic",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T13:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -181,7 +181,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Tier 5 because the donated cameras were operational in the national 911 system, but the size of the Chinese-donated share and the vendor (Hikvision/Dahua/Huawei?) are unknown. Pre-2020 and still_current not confirmed in this pass. The article says the system is also expanding with equipment from several suppliers."
+      "analyst_inference": "Tier 5 because the donated cameras were operational in the national 911 system, but the size of the Chinese-donated share and the vendor (Hikvision/Dahua/Huawei?) are unknown. Pre-2020 and still_current not confirmed in this pass. The article says the system is also expanding with equipment from several suppliers. Audit 2026-11-01: Diario Libre (14 Nov 2019) confirms PRC-donated cameras at 9-1-1; 2014 is when the camera system started, not when the donation arrived."
     },
     {
       "id": "DOM-005",
@@ -281,7 +281,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Tier 1: announcement and government priority decree; start of construction not confirmed in this pass. The $500m figure appears to cover hub and cable together. Location within the country not stated.",
+      "analyst_inference": "Tier 1: announcement and government priority decree; start of construction not confirmed in this pass. The $500m figure appears to cover hub and cable together. Location within the country not stated. Audit 2026-11-01: Works were due to start March 2026; tier may now be higher if begun.",
       "bundle_id": "DOM-B1"
     },
     {
@@ -408,7 +408,17 @@
       "null_reason": "no AI/data-centre-specific power project surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "DOM-004",
+        "DOM-006"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: DOM-004, DOM-006"
+    }
+  ],
   "research_gaps": [
     "Who supplies Claro (América Movil), Altice Dominicana and Viva 5G/4G radio and core networks? No vendor was named in any source found.",
     "What exactly was the Huawei connectivity/ICT project cancelled in November 2020 (agency, value, stage)? El Día is cited as the original report.",

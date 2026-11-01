@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "LKA",
   "name": "Sri Lanka",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T09:19:24Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -97,7 +97,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Sources describe SubCom as collaborating on the landing rather than explicitly as the system supplier; coded us on that basis. Tier 4 (cable landed/construction) rather than 5 because commercial operation by mid-2026 was not confirmed in this pass. Sri Lankan investment value not stated. Whether HMN Tech was ever in contention for this system was not checked."
+      "analyst_inference": "Sources describe SubCom as collaborating on the landing rather than explicitly as the system supplier; coded us on that basis. Tier 4 (cable landed/construction) rather than 5 because commercial operation by mid-2026 was not confirmed in this pass. Sri Lankan investment value not stated. Whether HMN Tech was ever in contention for this system was not checked. Audit 2026-11-01: Commercial operation was expected mid-2026; whether it went live was not checked."
     },
     {
       "id": "LKA-003",
@@ -150,7 +150,7 @@
       "reversal_reason": null,
       "date": "2026-08",
       "still_current": null,
-      "summary": "India is funding Sri Lanka's Unique Digital Identity system, built on the MOSIP open-source platform; bidding was restricted to Indian firms, with TCS, Infosys and Protean under final evaluation in August 2026 and no award yet reported.",
+      "summary": "India is funding Sri Lanka's Unique Digital Identity system on the MOSIP open-source platform; Indian firms TCS, Infosys and Protean were under final evaluation in August 2026 and no award was reported.",
       "announced_value_usd": null,
       "verified_value_usd": null,
       "sources": [
@@ -181,7 +181,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Coded third (India) because funding, the eligible vendor pool and the platform's origin are Indian; once live, the operator will be the Sri Lankan state and the pole could arguably become domestic (MOSIP is open source). Tier 2 pending a signed system-integrator award. Grant amounts differ across sources (Rs 10.4bn total grant in 2025 reporting; INR 3bn cited in August 2026); not coded as a value."
+      "analyst_inference": "Coded third (India) because funding, the eligible vendor pool and the platform's origin are Indian; once live, the operator will be the Sri Lankan state and the pole could arguably become domestic (MOSIP is open source). Tier 2 pending a signed system-integrator award. Grant amounts differ across sources (Rs 10.4bn total grant in 2025 reporting; INR 3bn cited in August 2026); not coded as a value. Audit 2026-11-01: Summary corrected: Biometric Update (17 Aug 2026) does not say bidding was restricted to Indian firms; bids exceeded the INR 3bn grant."
     },
     {
       "id": "LKA-005",
@@ -274,7 +274,17 @@
       "null_reason": "no AI/data-centre-specific power project surfaced; reporting mentions electricity concessions/subsidy proposals for data centres only"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "LKA-004",
+        "LKA-002"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: LKA-004, LKA-002"
+    }
+  ],
   "research_gaps": [
     "Who supplies SLT-Mobitel's commercial 5G RAN and core (ZTE, Huawei or other), and Hutch Sri Lanka's network vendors?",
     "Is Huawei an incumbent RAN/core vendor at Dialog that Ericsson is replacing or supplementing?",

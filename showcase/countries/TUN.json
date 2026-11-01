@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "TUN",
   "name": "Tunisia",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T09:19:23Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -192,7 +192,14 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [],
+      "note": "Audited; no changes required."
+    }
+  ],
   "research_gaps": [
     "Which vendors (Huawei, Ericsson, Nokia, ZTE) built the 5G RAN for Tunisie Telecom, Ooredoo Tunisie and Orange Tunisie at the February 2025 launch?",
     "Is the Ooredoo-Huawei 5G core upgrade a binding contract and has it been deployed in Tunisia?",

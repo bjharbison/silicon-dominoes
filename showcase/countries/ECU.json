@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "ECU",
   "name": "Ecuador",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T13:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -55,7 +55,7 @@
       ],
       "corroborated": true,
       "confidence": "high",
-      "analyst_inference": "IPVM reports a USD 240m Chinese loan (2012), 4,145 cameras and 16 centres, and 225 Huawei PTZ cameras bought in 2016; Vistazo (2024) reports CEIEC contracts of USD 171m (platform) and USD 38m (six centres), about 6,500-7,000 cameras, and that CEIEC (US-sanctioned 2020) never delivered planned upgrades. Values not coded because the loan and contract figures differ in kind. still_current true on the 2024 Vistazo report plus Feb 2025 Extra reporting describing ECU 911 technology as dating from 2011; no replacement vendor has been reported. Lender not named in sources (financier left null). Comptroller overcharging allegations against CEIEC/CAMC were not proven."
+      "analyst_inference": "IPVM reports a USD 240m Chinese loan (2012), 4,145 cameras and 16 centres, and 225 Huawei PTZ cameras bought in 2016; Vistazo (2024) reports CEIEC contracts of USD 171m (platform) and USD 38m (six centres), about 6,500-7,000 cameras, and that CEIEC (US-sanctioned 2020) never delivered planned upgrades. Values not coded because the loan and contract figures differ in kind. still_current true on the 2024 Vistazo report plus Feb 2025 Extra reporting describing ECU 911 technology as dating from 2011; no replacement vendor has been reported. Lender not named in sources (financier left null). Comptroller overcharging allegations against CEIEC/CAMC were not proven. Audit 2026-11-01: Vistazo (18 Feb 2024): CEIEC contracts ~US$171m (platform) and US$38m (centres) on tied Chinese loans from 2011; no \"2012 loan\"; ~1,100 of 6,500 cameras down in 2022."
     },
     {
       "id": "ECU-002",
@@ -143,11 +143,19 @@
           "date": "2021-03-09",
           "retrieved_at": "2026-10-24T13:20:00Z",
           "opened": false
+        },
+        {
+          "url": "https://dplnews.com/?p=82438",
+          "publisher": "DPL News",
+          "source_tier": "S2",
+          "date": null,
+          "retrieved_at": "2026-11-01T12:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Coded as a reversal of PRC vendor eligibility for 5G; tier 2 is the tier of the thing reversed (Huawei's 2019 5G trials with CNT, per Expreso; Huawei had also worked on CNT's 4G). The exclusion itself is a Tier-1-style pledge, and no Ecuador government primary text was opened. The DFC USD 3.5bn framework (mainly oil/refinery projects) is not an AI-stack finding and its value is not coded here. Whether the Clean Network commitment survived the 2021 change of government is unverified (still_current null)."
+      "analyst_inference": "Coded as a reversal of PRC vendor eligibility for 5G; tier 2 is the tier of the thing reversed (Huawei's 2019 5G trials with CNT, per Expreso; Huawei had also worked on CNT's 4G). The exclusion itself is a Tier-1-style pledge, and no Ecuador government primary text was opened. The DFC USD 3.5bn framework (mainly oil/refinery projects) is not an AI-stack finding and its value is not coded here. Whether the Clean Network commitment survived the 2021 change of government is unverified (still_current null). Audit 2026-11-01: DPL confirms Clean Network accession on 14 Nov 2020 and a DFC framework of up to US$3.5bn (14 Jan 2021); it does not say Clean Network itself bars Huawei, and the minister denied any country restriction. Not upgraded."
     },
     {
       "id": "ECU-004",
@@ -197,7 +205,7 @@
       ],
       "corroborated": true,
       "confidence": "high",
-      "analyst_inference": "Nokia is Finnish, so third pole. CNT core-network vendor not stated. Expreso framed the 2021 award as Nokia displacing Huawei (which had trialled 5G and worked on CNT 4G), but CNT gave no reason. Contract value undisclosed (Expreso Dec 2025 cites a USD 30m CNT 5G investment, not opened as a Nokia contract value). still_current true: August 2026 Expreso reporting describes CNT's 5G as live."
+      "analyst_inference": "Nokia is Finnish, so third pole. CNT core-network vendor not stated. Expreso framed the 2021 award as Nokia displacing Huawei (which had trialled 5G and worked on CNT 4G), but CNT gave no reason. Contract value undisclosed (Expreso Dec 2025 cites a USD 30m CNT 5G investment, not opened as a Nokia contract value). still_current true: August 2026 Expreso reporting describes CNT's 5G as live. Audit 2026-11-01: Mid-2026 nationwide target has passed; not verified whether met."
     },
     {
       "id": "ECU-005",
@@ -357,7 +365,18 @@
       "null_reason": "no AI/data-centre-specific power project surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "ECU-003",
+        "ECU-001",
+        "ECU-004"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: ECU-003, ECU-001, ECU-004"
+    }
+  ],
   "research_gaps": [
     "Who supplies Claro's and Tigo (ex-Movistar)'s 4G/5G RAN and core: Huawei, Ericsson, Nokia or ZTE?",
     "Does Ecuador's 2020 Clean Network commitment remain in force under the Lasso and Noboa governments, and was it ever written into a regulation or spectrum condition?",

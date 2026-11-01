@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "UKR",
   "name": "Ukraine",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T09:19:56Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -66,7 +66,7 @@
       "reversal_reason": null,
       "date": "2026-07-22",
       "still_current": null,
-      "summary": "Kyiv's 5G pilot launched July 2026: Vodafone Ukraine's roughly 150 sites use only Nokia equipment, lifecell uses Ericsson, and Kyivstar uses a mix of Ericsson and Huawei. Earlier pilots ran in Lviv.",
+      "summary": "Kyiv's 5G pilot launched in July 2026 with Vodafone Ukraine using Nokia equipment; reported vendors for lifecell (Ericsson) and Kyivstar (Ericsson and Huawei) are unverified. Earlier pilots ran in Lviv, Kharkiv and Borodyanka.",
       "announced_value_usd": null,
       "verified_value_usd": null,
       "sources": [
@@ -85,11 +85,19 @@
           "date": "2026-01-12",
           "retrieved_at": "2026-10-24T09:15:00Z",
           "opened": true
+        },
+        {
+          "url": "https://www.datacenterdynamics.com/en/news/ukrainian-telcos-launch-5g-pilot-in-kyiv/",
+          "publisher": "DatacenterDynamics",
+          "source_tier": "S2",
+          "date": "2026-07-23",
+          "retrieved_at": "2026-11-01T12:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": false,
       "confidence": "medium",
-      "analyst_inference": "Nokia (Finland) and Ericsson (Sweden) are third pole. Pilot, so tier 2. Light Reading's Lviv report confirms multi-operator pilots but Kyivstar declined to name vendors there, so the vendor split rests on dev.ua alone; corroborated false. Kyivstar's Huawei share is coded separately in UKR-003."
+      "analyst_inference": "Nokia (Finland) and Ericsson (Sweden) are third pole. Pilot, so tier 2. Light Reading's Lviv report confirms multi-operator pilots but Kyivstar declined to name vendors there, so the vendor split rests on dev.ua alone; corroborated false. Kyivstar's Huawei share is coded separately in UKR-003. Audit 2026-11-01: DCD (23 Jul 2026) confirms Vodafone-Nokia but not Nokia-only or ~150 sites (300+ sites across operators)."
     },
     {
       "id": "UKR-003",
@@ -181,7 +189,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Satellite layer controlled by SpaceX (US), so pole us. Coded tier 4 rather than 5: agreement signed December 2024 and service live, but limited to an SMS testing phase. A dev.ua headline (not opened) reports over 3 million users. Broader military/civil Starlink terminal dependence was not coded in this pass."
+      "analyst_inference": "Satellite layer controlled by SpaceX (US), so pole us. Coded tier 4 rather than 5: agreement signed December 2024 and service live, but limited to an SMS testing phase. A dev.ua headline (not opened) reports over 3 million users. Broader military/civil Starlink terminal dependence was not coded in this pass. Audit 2026-11-01: An SMS-only public service, not financing or construction; tier 4 arguable (left for Brian)."
     },
     {
       "id": "UKR-005",
@@ -199,7 +207,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2022-05",
-      "still_current": null,
+      "still_current": true,
       "summary": "After Ukraine amended its law barring cloud storage of public data, critical government data moved to Microsoft and Amazon clouds abroad within about ten weeks; Diia keeps a backup copy in AWS with daily backups.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -366,7 +374,18 @@
       "null_reason": "no AI-specific power evidence surfaced; wartime grid context only"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "UKR-002",
+        "UKR-004",
+        "UKR-005"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: UKR-002, UKR-004, UKR-005"
+    }
+  ],
   "research_gaps": [
     "Current per-operator RAN and core vendor shares (Huawei/ZTE vs Ericsson/Nokia) from a primary source; has any operator begun replacing Chinese core components?",
     "Does Ukraine's planned 5G auction impose any high-risk-vendor restriction (Nikkei Asia report seen only via aggregator)?",

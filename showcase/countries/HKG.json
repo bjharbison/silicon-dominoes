@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "HKG",
   "name": "Hong Kong",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T17:15:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -39,7 +39,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Tier 5 inferred from installed base described in general terms; network domains (RAN vs core, 4G vs 5G) and operator-by-operator vendor shares not established. Pre-2020 finding; current status not confirmed (still_current null). Mainland carriers' HK arms and Huawei both treated as prc per the controller rule (equipment vendor)."
+      "analyst_inference": "Tier 5 inferred from installed base described in general terms; network domains (RAN vs core, 4G vs 5G) and operator-by-operator vendor shares not established. Pre-2020 finding; current status not confirmed (still_current null). Mainland carriers' HK arms and Huawei both treated as prc per the controller rule (equipment vendor). Audit 2026-11-01: Asia Times names Huawei for HKT and Three; for the mainland carriers' arms it says only \"Chinese home-grown\" vendors."
     },
     {
       "id": "HKG-002",
@@ -133,7 +133,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2026-03",
-      "still_current": null,
+      "still_current": true,
       "summary": "A mainland data-centre group, sole bidder, won the 50-year Sandy Ridge data facility cluster site for HK$581m premium, planning HK$23.8bn investment and 180,000 PFLOPS by 2032; groundbreaking was held March 2026.",
       "announced_value_usd": 3000000000,
       "verified_value_usd": null,
@@ -215,7 +215,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Cyberport is wholly owned by the HK SAR Government, so domestic (HK-controlled). Capacity figures come from SCMP only; Cyberport's page confirms the December 2024 start and subsidy scheme. Whether the 1,700 PFLOPS second phase was delivered was not confirmed. SCMP date inferred from photo captions (September 2025)."
+      "analyst_inference": "Cyberport is wholly owned by the HK SAR Government, so domestic (HK-controlled). Capacity figures come from SCMP only; Cyberport's page confirms the December 2024 start and subsidy scheme. Whether the 1,700 PFLOPS second phase was delivered was not confirmed. SCMP date inferred from photo captions (September 2025). Audit 2026-11-01: HK$3bn subsidy not confirmed on pages read; 3,000 PF by end-2025 not verified."
     },
     {
       "id": "HKG-006",
@@ -417,7 +417,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Pole null: under the equipment-vendor rule the controller is the camera/analytics vendor, which no opened source names. Police operate it, so it is HK-controlled operationally. Tier 5 for the existing AI functions; the expansion and facial recognition are plans. Single opened S3 source."
+      "analyst_inference": "Pole null: under the equipment-vendor rule the controller is the camera/analytics vendor, which no opened source names. Police operate it, so it is HK-controlled operationally. Tier 5 for the existing AI functions; the expansion and facial recognition are plans. Single opened S3 source. Audit 2026-11-01: The \"SurveilHK\" name was not in The Standard article."
     }
   ],
   "layers_searched": {
@@ -441,7 +441,19 @@
       "null_reason": "no AI-specific power supply arrangement surfaced in facilities searches; not given a dedicated search"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "HKG-001",
+        "HKG-005",
+        "HKG-010",
+        "HKG-004"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: HKG-001, HKG-005, HKG-010, HKG-004"
+    }
+  ],
   "research_gaps": [
     "Current RAN/core vendors for HKT, CSL, China Mobile Hong Kong and 3HK 5G networks (S1/S2 confirmation; 2019 Asia Times picture is dated).",
     "US export-control enforcement involving Hong Kong (Entity List additions, chip-smuggling prosecutions using HK shell firms): searched once, not coded because enforcement is not adoption; a reviewer may want a pole-null note.",

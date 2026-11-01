@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "BHR",
   "name": "Bahrain",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T09:19:14Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -87,9 +87,9 @@
           "opened": true
         }
       ],
-      "corroborated": true,
+      "corroborated": false,
       "confidence": "medium",
-      "analyst_inference": "Coded tier 1: described as a strategic/partnership agreement with no value, counterparty obligations or binding procurement stated. Both sources derive from the companies' press release. Signals continued Huawei centrality at stc Bahrain."
+      "analyst_inference": "Coded tier 1: described as a strategic/partnership agreement with no value, counterparty obligations or binding procurement stated. Both sources derive from the companies' press release. Signals continued Huawei centrality at stc Bahrain. Audit 2026-11-01: corroborated set false: the record itself says both sources derive from one press release (SPEC §3 requires independent sources)."
     },
     {
       "id": "BHR-003",
@@ -139,7 +139,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Ericsson is Swedish, so third pole. Tier 5 rests on RCR's reference to an Ericsson-built commercial non-standalone 5G network in 2019. still_current null: the 2022 MoU implies continuity but current RAN vendor status was not confirmed. Arabian Business article is undated; 2019 inferred from its reference to March licensing."
+      "analyst_inference": "Ericsson is Swedish, so third pole. Tier 5 rests on RCR's reference to an Ericsson-built commercial non-standalone 5G network in 2019. still_current null: the 2022 MoU implies continuity but current RAN vendor status was not confirmed. Arabian Business article is undated; 2019 inferred from its reference to March licensing. Audit 2026-11-01: Gulf News/Reuters (cited) says Bahrain would also use Huawei for 5G, so Ericsson as sole controller may be incomplete."
     },
     {
       "id": "BHR-004",
@@ -258,7 +258,17 @@
       "null_reason": "no AI- or data-centre-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "BHR-002",
+        "BHR-003"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: BHR-002, BHR-003"
+    }
+  ],
   "research_gaps": [
     "Is Huawei still stc Bahrain's 5G RAN and core vendor in 2026, and is any US pressure (Fifth Fleet at Mina Salman) driving a swap?",
     "Batelco/Beyon and Zain Bahrain current RAN vendors: confirm Ericsson remains sole supplier and whether any Huawei 4G legacy remains.",

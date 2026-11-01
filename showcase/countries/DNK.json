@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "DNK",
   "name": "Denmark",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T05:20:29Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -495,7 +495,14 @@
       "null_reason": "no AI-dedicated power plant surfaced; Gefion described as running in a renewable-powered colocation facility"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [],
+      "note": "Audited; no changes required."
+    }
+  ],
   "research_gaps": [
     "Which vendor supplies 3 Denmark's (Hi3G) RAN and core, and did it ever use Huawei?",
     "Did TDC fully remove Huawei LTE equipment, and was the Ericsson contract renewed beyond 2023?",

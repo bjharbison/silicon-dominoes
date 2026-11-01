@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "AFG",
   "name": "Afghanistan",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T21:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -139,7 +139,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Russia coded third pole (neither US nor PRC). Both sources relay the same Vedomosti report, so not independent, and neither is S1/S2. Afghan operator not named (possibly state-owned Salaam/Afghan Telecom, unconfirmed). The Moscow Times URL path carries 2026/08/03 but the page reads as published 5 June 2025; reviewer should check. 10 million is a projected capacity, not usage."
+      "analyst_inference": "Russia coded third pole (neither US nor PRC). Both sources relay the same Vedomosti report, so not independent, and neither is S1/S2. Afghan operator not named (possibly state-owned Salaam/Afghan Telecom, unconfirmed). The Moscow Times URL path carries 2026/08/03 but the page reads as published 5 June 2025; reviewer should check. 10 million is a projected capacity, not usage. Audit 2026-11-01: The article read is at a Moscow Times URL dated 2025/06/05; the cited URL path (2026/08/03) does not match its stated date."
     },
     {
       "id": "AFG-004",
@@ -231,7 +231,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Pole null: under the equipment-vendor rule the controller is whoever supplies the cable's transmission equipment, which no source names (the 2017 article notes the minister met ZTE and Huawei leaders but does not link them to the link). US$50m is the Afghan financing request, recorded as announced. Chinese financing approval and completion not confirmed; a Feb 2025 Afghanistan International report on Wakhan design work does not mention fibre. Pre-2020."
+      "analyst_inference": "Pole null: under the equipment-vendor rule the controller is whoever supplies the cable's transmission equipment, which no source names (the 2017 article notes the minister met ZTE and Huawei leaders but does not link them to the link). US$50m is the Afghan financing request, recorded as announced. Chinese financing approval and completion not confirmed; a Feb 2025 Afghanistan International report on Wakhan design work does not mention fibre. Pre-2020. Audit 2026-11-01: Agreement of 20 Apr 2017 confirmed (Pajhwok); US$50m Chinese financing not confirmed (2018 page paywalled). Status after August 2021 unknown."
     }
   ],
   "layers_searched": {
@@ -258,7 +258,17 @@
       "null_reason": "no AI- or data-centre-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "AFG-003",
+        "AFG-005"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: AFG-003, AFG-005"
+    }
+  ],
   "research_gaps": [
     "Who supplied Kabul's existing ~62,000-camera CCTV network and central control room, and did any Huawei (or Hikvision/Dahua) contract follow the August 2023 meeting?",
     "Current radio/core vendors of AWCC, Roshan, Etisalat Afghanistan, ATOMA (ex-MTN) and Salaam since 2021; did Roshan add ZTE after 2012?",

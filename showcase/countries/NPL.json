@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "NPL",
   "name": "Nepal",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T13:19:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -105,7 +105,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Tier 5 on reported nationwide launch in October 2019. ZTE's core quote was Rs1.56bn; total project Rs19bn (not converted). CCSI is a China Communications Services subsidiary, so the RAN side is also PRC-linked. still_current not confirmed in this pass for the ZTE core specifically. Not corroborated: no opened S1/S2 source."
+      "analyst_inference": "Tier 5 on reported nationwide launch in October 2019. ZTE's core quote was Rs1.56bn; total project Rs19bn (not converted). CCSI is a China Communications Services subsidiary, so the RAN side is also PRC-linked. still_current not confirmed in this pass for the ZTE core specifically. Not corroborated: no opened S1/S2 source. Audit 2026-11-01: Kathmandu Post (4 Feb 2019) confirms ZTE (core) and CCSI (RAN) agreements; not upgraded (no S1/S2 source). CIAA probes into the 4G rollout reported."
     },
     {
       "id": "NPL-003",
@@ -124,7 +124,7 @@
       "reversal_reason": "regulatory",
       "date": "2023-10",
       "still_current": null,
-      "summary": "Nepal Telecom's 5G trials with Huawei and ZTE equipment, held in Kathmandu, Pokhara and Birgunj, were called off after it could not obtain a permit to import Chinese equipment; US and Indian officials reportedly objected to non-competitive vendor selection.",
+      "summary": "Nepal Telecom's 5G trials with Huawei and ZTE equipment ran in Kathmandu, Pokhara and Birgunj, but planned tests in four more provinces were halted for lack of an import permit; US and Indian officials reportedly objected.",
       "announced_value_usd": null,
       "verified_value_usd": null,
       "sources": [
@@ -139,7 +139,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Coded regulatory because the stated proximate cause is an unresolved import permit between operator and regulator; the geopolitical explanation (US/Indian embassy concerns) is reported as attributed or speculative. A reviewer may reclassify as geopolitical. Scale subnational because trials covered selected cities."
+      "analyst_inference": "Coded regulatory because the stated proximate cause is an unresolved import permit between operator and regulator; the geopolitical explanation (US/Indian embassy concerns) is reported as attributed or speculative. A reviewer may reclassify as geopolitical. Scale subnational because trials covered selected cities. Audit 2026-11-01: Summary narrowed: Kathmandu Post (4 Oct 2023) reports the extension halted, not the trials called off outright."
     },
     {
       "id": "NPL-004",
@@ -239,7 +239,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Tier 2 because the reversed item was a tender at technical evaluation with no award. reversal_reason geopolitical rests on Republica's unnamed sources and its report of US Embassy concerns; Kantipur and Nepali Times give no reason, and the minister cited controversy. The incumbent billing system is from Chinese firm AsiaInfo, so the stack stays PRC-supplied for now. Not corroborated: no opened S1/S2."
+      "analyst_inference": "Tier 2 because the reversed item was a tender at technical evaluation with no award. reversal_reason geopolitical rests on Republica's unnamed sources and its report of US Embassy concerns; Kantipur and Nepali Times give no reason, and the minister cited controversy. The incumbent billing system is from Chinese firm AsiaInfo, so the stack stays PRC-supplied for now. Not corroborated: no opened S1/S2. Audit 2026-11-01: Kathmandu Post (19 Jan 2026) gives ~Rs5bn and a management decision on 16 Jan 2026."
     },
     {
       "id": "NPL-006",
@@ -281,7 +281,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Pole domestic under the owner-operator rule (state-owned Nepal Telecom); Huawei is recorded as builder. If Huawei also supplies the IT equipment, a separate PRC equipment finding would apply. Value USD 3.5m as reported by DCD (converted by the source). Tier 1 (LOI only); whether a contract followed was not checked."
+      "analyst_inference": "Pole domestic under the owner-operator rule (state-owned Nepal Telecom); Huawei is recorded as builder. If Huawei also supplies the IT equipment, a separate PRC equipment finding would apply. Value USD 3.5m as reported by DCD (converted by the source). Tier 1 (LOI only); whether a contract followed was not checked. Audit 2026-11-01: A later headline (not read) suggests Huawei won the Rs484m project; contract not confirmed."
     },
     {
       "id": "NPL-007",
@@ -323,7 +323,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Pole null: ownership split and day-to-day operator of the JV are not stated, so control could be third (India) or domestic. Tier 2 (JV formed, no financing close or construction start confirmed). Investment described only as multi-million dollar. The 24-month target (about April 2026) has passed; completion not checked."
+      "analyst_inference": "Pole null: ownership split and day-to-day operator of the JV are not stated, so control could be third (India) or domestic. Tier 2 (JV formed, no financing close or construction start confirmed). Investment described only as multi-million dollar. The 24-month target (about April 2026) has passed; completion not checked. Audit 2026-11-01: Himal Press reports Rs3.5bn investment; completion (due ~Apr 2026) not checked."
     }
   ],
   "layers_searched": {
@@ -349,7 +349,20 @@
       "null_reason": "no AI-specific power evidence surfaced; AI policy mentions cold-climate data-centre siting only"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "NPL-003",
+        "NPL-002",
+        "NPL-005",
+        "NPL-006",
+        "NPL-007"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: NPL-003, NPL-002, NPL-005, NPL-006, NPL-007"
+    }
+  ],
   "research_gaps": [
     "Who supplies Ncell's RAN and core network? Only pre-2016 reports of Huawei work for Ncell surfaced.",
     "Has Nepal Telecom issued or awarded a standalone 5G tender since December 2025, and to which vendor?",

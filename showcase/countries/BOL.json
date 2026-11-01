@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "BOL",
   "name": "Bolivia",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T13:22:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -71,7 +71,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "AidData (research database, treated S2) names CEIEC as contractor and China Eximbank as lender (two RMB 350m loans, 2016 and 2018) and records both phases complete on 2019-08-20; eju.tv/La Razon confirm 'a Chinese firm' built it. Announced total ~US$105m (US$50m phase 1 + US$55m phase 2) per Bolivian press. Coded prc on the equipment/integrator rule; camera brand not identified. Pre-2020 and still_current unconfirmed: no source checked whether CEIEC still maintains the system or whether the Paz government (from Nov 2025) has reviewed it."
+      "analyst_inference": "AidData (research database, treated S2) names CEIEC as contractor and China Eximbank as lender (two RMB 350m loans, 2016 and 2018) and records both phases complete on 2019-08-20; eju.tv/La Razon confirm 'a Chinese firm' built it. Announced total ~US$105m (US$50m phase 1 + US$55m phase 2) per Bolivian press. Coded prc on the equipment/integrator rule; camera brand not identified. Pre-2020 and still_current unconfirmed: no source checked whether CEIEC still maintains the system or whether the Paz government (from Nov 2025) has reviewed it. Audit 2026-11-01: AidData: two RMB 350m China Exim loans (Dec 2016 and 19 Jun 2018), CEIEC contractor, both phases completed 20 Aug 2019; US$105m total and facial recognition not confirmed."
     },
     {
       "id": "BOL-002",
@@ -155,7 +155,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Coded networks/prc on the equipment-vendor rule (Chinese builder supplies satellite firmware); ABE is the operator. NASASpaceFlight names CAST and CDB; DPL News (2024) confirms China launch, ABE operation and ~US$302m investment, revenue still flowing in 2024. ASP (think tank, S4) says CGWIC was prime contractor, CDB lent ~85% over 16 years, ground stations were CGWIC-built and the satellite retires ~2028; it also relays expert claims of persistent Beijing access, unverified. Value figures conflict (US$290m vs US$302m) so not coded. still_current null: operation in 2026 not confirmed in this pass."
+      "analyst_inference": "Coded networks/prc on the equipment-vendor rule (Chinese builder supplies satellite firmware); ABE is the operator. NASASpaceFlight names CAST and CDB; DPL News (2024) confirms China launch, ABE operation and ~US$302m investment, revenue still flowing in 2024. ASP (think tank, S4) says CGWIC was prime contractor, CDB lent ~85% over 16 years, ground stations were CGWIC-built and the satellite retires ~2028; it also relays expert claims of persistent Beijing access, unverified. Value figures conflict (US$290m vs US$302m) so not coded. still_current null: operation in 2026 not confirmed in this pass. Audit 2026-11-01: Commercial operation began March 2014 (not April); CDB lent US$251m of ~US$300m."
     },
     {
       "id": "BOL-004",
@@ -316,7 +316,7 @@
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
-      "date": "2025-12-29",
+      "date": "2025-12-23",
       "still_current": null,
       "summary": "Supreme Decree 5509, promulgated under President Paz, authorised Starlink, OneWeb and Amazon's Kuiper to operate satellite internet in Bolivia.",
       "announced_value_usd": null,
@@ -329,11 +329,19 @@
           "date": "2025-12-29",
           "retrieved_at": "2026-10-24T13:15:00Z",
           "opened": true
+        },
+        {
+          "url": "https://www.lostiempos.com/actualidad/pais/20251223/rodrigo-paz-promulga-decreto-supremo-5509-abre-bolivia-nueva-era-servicios",
+          "publisher": "Los Tiempos",
+          "source_tier": "S3",
+          "date": "2025-12-23",
+          "retrieved_at": "2026-11-01T12:00:00Z",
+          "opened": true
         }
       ],
-      "corroborated": false,
-      "confidence": "low",
-      "analyst_inference": "Coded tier 4 as an operating authorisation (licence-equivalent); actual service launch not confirmed. Mixed pole: Starlink and Kuiper are US, OneWeb third (UK/France); coded us as dominant. Analyst inference: opening to US LEO providers sits alongside the PRC-built Tupac Katari (BOL-003) but is not a reversal of it."
+      "corroborated": true,
+      "confidence": "medium",
+      "analyst_inference": "Coded tier 4 as an operating authorisation (licence-equivalent); actual service launch not confirmed. Mixed pole: Starlink and Kuiper are US, OneWeb third (UK/France); coded us as dominant. Analyst inference: opening to US LEO providers sits alongside the PRC-built Tupac Katari (BOL-003) but is not a reversal of it. Audit 2026-11-01: Date corrected to 23 Dec 2025 (DS 5509 presented that day, per Los Tiempos); Los Tiempos independently confirms, so corroborated with DPL (S2)."
     }
   ],
   "layers_searched": {
@@ -359,7 +367,18 @@
       "null_reason": "no AI/data-centre-specific power project surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "BOL-008",
+        "BOL-001",
+        "BOL-003"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: BOL-008, BOL-001, BOL-003"
+    }
+  ],
   "research_gaps": [
     "Who supplies Entel's commercial 5G RAN/core (2025 rollout) and its 4G network: Huawei, ZTE or other? Same for Viva (NuevaTel).",
     "Is BOL-110 still operating and maintained by CEIEC in 2026, and has the Paz government reviewed it? Which brand are the cameras?",

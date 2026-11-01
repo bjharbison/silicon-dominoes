@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "UGA",
   "name": "Uganda",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T17:15:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -55,7 +55,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Tier 5: Techpoint (2019) reports about 2,500 of 3,200 planned Kampala cameras installed; Nation (undated, c. late 2022) reports about 5,000 cameras and 11 monitoring centres. $126m is the police-reported figure. Financier: Eagle Online cites a $104m Standard Chartered loan for phases I-II (single source). Phase III ($62m sought in 2025) status unknown."
+      "analyst_inference": "Tier 5: Techpoint (2019) reports about 2,500 of 3,200 planned Kampala cameras installed; Nation (undated, c. late 2022) reports about 5,000 cameras and 11 monitoring centres. $126m is the police-reported figure. Financier: Eagle Online cites a $104m Standard Chartered loan for phases I-II (single source). Phase III ($62m sought in 2025) status unknown. Audit 2026-11-01: Biometric Update (16 Aug 2019): US$126m, 3,200 cameras planned, ~2,500 installed; 2018 contract year not stated."
     },
     {
       "id": "UGA-002",
@@ -73,7 +73,7 @@
       "reversal_of": "Huawei's maintenance of the Uganda Police safe-city CCTV system",
       "reversal_reason": "sanctions",
       "date": null,
-      "still_current": null,
+      "still_current": true,
       "summary": "After Huawei came under 2019 sanctions, the Ministry of Internal Affairs moved maintenance of the police CCTV network from Huawei to Ugandan firm Dealan Associates; a 2026 bribery probe over maintenance payments led Museveni to suspend senior officials.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -97,7 +97,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Coded as a partial reversal (maintenance/service role only, not removal of Huawei hardware); the handover date is not given. Both sources attribute it to 'US and EU sanctions in 2019'; the EU did not sanction Huawei, so the stated cause is imprecise (sanctions = US Entity List, analyst inference). Whether Huawei still supplies firmware updates is unknown. The 2026 suspensions concern corruption, not the vendor."
+      "analyst_inference": "Coded as a partial reversal (maintenance/service role only, not removal of Huawei hardware); the handover date is not given. Both sources attribute it to 'US and EU sanctions in 2019'; the EU did not sanction Huawei, so the stated cause is imprecise (sanctions = US Entity List, analyst inference). Whether Huawei still supplies firmware updates is unknown. The 2026 suspensions concern corruption, not the vendor. Audit 2026-11-01: Handover date not given; the probe directive was 23 May 2026."
     },
     {
       "id": "UGA-003",
@@ -197,7 +197,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Controller Huawei rests only on UG Business saying Huawei was the NBI project contractor; NITA does not name a vendor for phase V, so the pole is less certain than the financing. Loan sought after the World Bank paused new lending in 2023; phases 1-3 (from 2006/07) were also Exim-financed. Announced value is UG Business's conversion of CNY 1bn (about $146.7m); The African Mirror says $150m."
+      "analyst_inference": "Controller Huawei rests only on UG Business saying Huawei was the NBI project contractor; NITA does not name a vendor for phase V, so the pole is less certain than the financing. Loan sought after the World Bank paused new lending in 2023; phases 1-3 (from 2006/07) were also Exim-financed. Announced value is UG Business's conversion of CNY 1bn (about $146.7m); The African Mirror says $150m. Audit 2026-11-01: NITA-U (4 Dec 2024) confirms the Exim-funded launch but names neither Huawei nor the US$146.7m value."
     },
     {
       "id": "UGA-005",
@@ -315,7 +315,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Domestic: Sunbird AI is a Ugandan organisation publishing its own weights. Base model pole prc (Alibaba Qwen). A 32B variant and a Gemma-based variant appeared in search results but were not opened. Tier 2: a ministry launch and partnership, not a documented procurement or government-wide deployment."
+      "analyst_inference": "Domestic: Sunbird AI is a Ugandan organisation publishing its own weights. Base model pole prc (Alibaba Qwen). A 32B variant and a Gemma-based variant appeared in search results but were not opened. Tier 2: a ministry launch and partnership, not a documented procurement or government-wide deployment. Audit 2026-11-01: arXiv (8 Oct 2025) confirms Sunflower 14B/32B on Qwen 3; ministry unveiling and Apache 2.0 licence not verified."
     }
   ],
   "layers_searched": {
@@ -340,7 +340,19 @@
       "null_reason": "no AI-specific power evidence surfaced beyond a 100MW renewable claim in the Synectics announcement"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "UGA-001",
+        "UGA-002",
+        "UGA-004",
+        "UGA-007"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: UGA-001, UGA-002, UGA-004, UGA-007"
+    }
+  ],
   "research_gaps": [
     "Who supplies MTN Uganda's 5G RAN and Airtel Uganda's RAN and core?",
     "Confirm the NBI phase V equipment vendor/EPC contractor from NITA-U or the Exim loan agreement, and the loan amount approved by Parliament.",

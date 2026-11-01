@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "JOR",
   "name": "Jordan",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T09:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -173,7 +173,7 @@
       ],
       "corroborated": true,
       "confidence": "high",
-      "analyst_inference": "Coded domestic: the operator is a Jordanian company led by chairman/CEO Eyad Abu Khorma; shareholders were not stated in sources opened (a search snippet mentioned funding from Jordan's JCIF fund, not verified). No IT-equipment vendors named. 'AI-ready' is a claim, not evidence of AI workloads."
+      "analyst_inference": "Coded domestic: the operator is a Jordanian company led by chairman/CEO Eyad Abu Khorma; shareholders were not stated in sources opened (a search snippet mentioned funding from Jordan's JCIF fund, not verified). No IT-equipment vendors named. 'AI-ready' is a claim, not evidence of AI workloads. Audit 2026-11-01: Jordan Times independently confirms (date given only as \"Tuesday\")."
     },
     {
       "id": "JOR-005",
@@ -211,11 +211,19 @@
           "date": "2026-05-11",
           "retrieved_at": "2026-10-24T09:12:00Z",
           "opened": true
+        },
+        {
+          "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-and-eu-support-growth-of-aqaba-digital-hub-in-jordan.html",
+          "publisher": "EBRD",
+          "source_tier": "S1",
+          "date": null,
+          "retrieved_at": "2026-11-01T12:00:00Z",
+          "opened": true
         }
       ],
-      "corroborated": false,
-      "confidence": "low",
-      "analyst_inference": "Owner-operator domestic; EBRD (multilateral, EU-supported) is financier and does not set the pole. Tier 4 assumes the loan is committed; disbursement/financial close not confirmed. Sources conflict on size: SolarQuarter gives JOD 10m (about US$14.1m, its own conversion), MEA Tech Watch says US$145.2m; announced value left null pending the EBRD project page. Two S3 sources, no S1/S2, so not corroborated."
+      "corroborated": true,
+      "confidence": "medium",
+      "analyst_inference": "Owner-operator domestic; EBRD (multilateral, EU-supported) is financier and does not set the pole. Tier 4 assumes the loan is committed; disbursement/financial close not confirmed. Sources conflict on size: SolarQuarter gives JOD 10m (about US$14.1m, its own conversion), MEA Tech Watch says US$145.2m; announced value left null pending the EBRD project page. Two S3 sources, no S1/S2, so not corroborated. Audit 2026-11-01: EBRD release (S1) confirms the JOD 10m (US$14.1m) loan with Capital Bank as parallel lender and an EFSD+ guarantee; the MEA Tech Watch \"$145.2 million\" headline appears wrong."
     },
     {
       "id": "JOR-006",
@@ -324,7 +332,17 @@
       "null_reason": "no AI- or data-centre-specific power evidence surfaced in other searches"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "JOR-005",
+        "JOR-004"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: JOR-005, JOR-004"
+    }
+  ],
   "research_gaps": [
     "Who supplied Zain Jordan's and Orange Jordan's RAN before Nokia, and was Huawei swapped out? Who supplies each operator's 5G core?",
     "Has Umniah's Ericsson 5G network launched commercially (would raise JOR-003 to tier 5)?",

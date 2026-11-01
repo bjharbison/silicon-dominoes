@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "AND",
   "name": "Andorra",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T21:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -47,7 +47,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Pole prc under the equipment-vendor rule (Huawei supplies OLT firmware). Tier 3 as a sole-vendor award with named counterparty but no value. Not corroborated: the Broadband Communities piece appears to rewrite the same Huawei release, so the sources are not independent. Pre-2020; whether Huawei OLTs remain in service (Andorra Telecom later advertised 10 Gbps fibre) was not confirmed."
+      "analyst_inference": "Pole prc under the equipment-vendor rule (Huawei supplies OLT firmware). Tier 3 as a sole-vendor award with named counterparty but no value. Not corroborated: the Broadband Communities piece appears to rewrite the same Huawei release, so the sources are not independent. Pre-2020; whether Huawei OLTs remain in service (Andorra Telecom later advertised 10 Gbps fibre) was not confirmed. Audit 2026-11-01: A 2019 Lightwave case study (headline only) suggests the GPON deployment was completed; tier 5 possible if confirmed."
     },
     {
       "id": "AND-002",
@@ -157,7 +157,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Pole domestic: Andorra Telecom is understood to be state-owned (analyst inference, not stated in the source). Tier 5 because the award recognises the sites' current operations, hence still_current true as of May 2025. Not an AI campus; general-purpose telco/hosting facilities of unknown MW."
+      "analyst_inference": "Pole domestic: Andorra Telecom is understood to be state-owned (analyst inference, not stated in the source). Tier 5 because the award recognises the sites' current operations, hence still_current true as of May 2025. Not an AI campus; general-purpose telco/hosting facilities of unknown MW. Audit 2026-11-01: DCD page appeared in search with a matching title but could not be loaded; details unverified this audit."
     }
   ],
   "layers_searched": {
@@ -184,7 +184,17 @@
       "null_reason": "no AI- or data-centre-specific power evidence surfaced in other searches"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "AND-004",
+        "AND-001"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: AND-004, AND-001"
+    }
+  ],
   "research_gaps": [
     "Which vendor supplies Andorra Telecom's 5G RAN and core (44 sites, 3.5 GHz, 91% coverage by Dec 2025)? No search named Ericsson, Nokia, Huawei or ZTE.",
     "Are Huawei OLTs from the 2017 FTTH swap still in service after the later 10 Gbps fibre upgrade, and who supplied that upgrade?",

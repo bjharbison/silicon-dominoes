@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "MAC",
   "name": "Macao",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T21:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -63,7 +63,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Huawei-as-vendor rests on two undated (c. 2019) Macau Business articles plus CTM's own 2020 note of a long-term Huawei partnership in 'infrastructure, internet and mobile equipment'; no contract, value or RAN/core split found. Tier 5: network operational territory-wide. MOP206m is CTM's own investment plan, not a contract value, so not recorded. CTM's ownership chain was not checked in this run; pole is set by the equipment vendor regardless. Convention (as HKG): Macao-controlled entities are domestic; mainland-PRC controllers are prc."
+      "analyst_inference": "Huawei-as-vendor rests on two undated (c. 2019) Macau Business articles plus CTM's own 2020 note of a long-term Huawei partnership in 'infrastructure, internet and mobile equipment'; no contract, value or RAN/core split found. Tier 5: network operational territory-wide. MOP206m is CTM's own investment plan, not a contract value, so not recorded. CTM's ownership chain was not checked in this run; pole is set by the equipment vendor regardless. Convention (as HKG): Macao-controlled entities are domestic; mainland-PRC controllers are prc. Audit 2026-11-01: CTM claims full coverage in 2021, not 2020."
     },
     {
       "id": "MAC-002",
@@ -309,7 +309,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Pole null: camera/analytics vendor not named in any opened source, and under the equipment rule the vendor is the controller. Tier 5 for earlier operational phases; government target was 4,200 cameras by 2028. Convention (as HKG): Macao-controlled entities are domestic; mainland-PRC controllers are prc."
+      "analyst_inference": "Pole null: camera/analytics vendor not named in any opened source, and under the equipment rule the vendor is the controller. Tier 5 for earlier operational phases; government target was 4,200 cameras by 2028. Convention (as HKG): Macao-controlled entities are domestic; mainland-PRC controllers are prc. Audit 2026-11-01: Macau Business confirms a 100-camera recognition trial but gives 2,400 cameras by 2023; facial recognition reportedly expanded by 2021."
     }
   ],
   "layers_searched": {
@@ -334,7 +334,17 @@
       "null_reason": "no AI- or data-centre-specific power evidence surfaced in other searches"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "MAC-001",
+        "MAC-007"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: MAC-001, MAC-007"
+    }
+  ],
   "research_gaps": [
     "Which vendor(s) supply the 'Sky Eye' cameras and facial-recognition analytics (Hikvision, Dahua, Huawei or others)? Check Boletim Oficial procurement notices.",
     "Base model(s) of SAFP's locally deployed government LLMs and whether they run in the Alibaba-built government cloud centre.",

@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "ALB",
   "name": "Albania",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T21:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -165,7 +165,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Used through Microsoft's hosted Azure OpenAI service, so us pole; base model presumably an OpenAI GPT model, version unnamed. Tier 5 as an operational national e-government service, but uncorroborated (no S1/S2 opened), so low confidence. The Register attributes the Azure claim to local reports only. Agency attribution (AKSHI) is analyst inference. Actual procurement-decision role of Diella not verified."
+      "analyst_inference": "Used through Microsoft's hosted Azure OpenAI service, so us pole; base model presumably an OpenAI GPT model, version unnamed. Tier 5 as an operational national e-government service, but uncorroborated (no S1/S2 opened), so low confidence. The Register attributes the Azure claim to local reports only. Agency attribution (AKSHI) is analyst inference. Actual procurement-decision role of Diella not verified. Audit 2026-11-01: Diella was named Minister of State for AI in Sept 2025."
     },
     {
       "id": "ALB-005",
@@ -223,7 +223,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Presight operates the platform, so controller and pole follow it: third (UAE/G42). Tier 1: letter of engagement plus a ministry MoU signed in Abu Dhabi (undated on page). US$118.5m is a reported total cost financed by an Abu Dhabi Fund for Development loan (Albanian media via Tirana Times); parliamentary ratification not confirmed. Camera hardware vendors not named."
+      "analyst_inference": "Presight operates the platform, so controller and pole follow it: third (UAE/G42). Tier 1: letter of engagement plus a ministry MoU signed in Abu Dhabi (undated on page). US$118.5m is a reported total cost financed by an Abu Dhabi Fund for Development loan (Albanian media via Tirana Times); parliamentary ratification not confirmed. Camera hardware vendors not named. Audit 2026-11-01: Albanian media describe a contract awarded without competition and an Abu Dhabi Fund loan; currency of the US$118.5m figure is inconsistent across BalkanWeb headline and body."
     },
     {
       "id": "ALB-006",
@@ -324,7 +324,17 @@
       "null_reason": "no dedicated search; only a utility-built substation for the ADC data centre surfaced (ALB-007)"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "ALB-005",
+        "ALB-004"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: ALB-005, ALB-004"
+    }
+  ],
   "research_gaps": [
     "Radio/core vendors of Vodafone Albania and ALBtelecom (now part of One/4iG?) and any legacy Huawei RAN or core in Albania; any Albanian law or AKEP rule excluding high-risk 5G vendors.",
     "Primary (AKSHI/government or Microsoft) confirmation that Diella runs on Azure OpenAI, the model version, data hosting location, and whether Diella actually takes procurement decisions.",

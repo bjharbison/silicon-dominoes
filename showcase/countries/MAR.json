@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "MAR",
   "name": "Morocco",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T09:19:54Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -105,7 +105,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Coded tier 3 as an existing supply relationship; the share claim is hedged ('reportedly') and unquantified by layer, so tier 5 was not coded. TelQuel (July 2025) says the Maroc Telecom/inwi consortium had not announced its 5G equipment winner. Only S3 sources, so not corroborated."
+      "analyst_inference": "Coded tier 3 as an existing supply relationship; the share claim is hedged ('reportedly') and unquantified by layer, so tier 5 was not coded. TelQuel (July 2025) says the Maroc Telecom/inwi consortium had not announced its 5G equipment winner. Only S3 sources, so not corroborated. Audit 2026-11-01: Le360 says Huawei partners with all three operators; no specific Huawei contract cited, so tier 3 is weakly evidenced."
     },
     {
       "id": "MAR-003",
@@ -123,7 +123,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2026-07",
-      "still_current": null,
+      "still_current": true,
       "summary": "A 500 MW AI data hub led by Nexus Core Systems, operated on Naver Cloud's platform with renewable power from TAQA Morocco, valued at US$1.2bn; sited at Nouaceur, permits obtained, design and procurement underway, first 40 MW phase delayed.",
       "announced_value_usd": 1200000000,
       "verified_value_usd": null,
@@ -163,7 +163,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Pole null: nationality of Nexus Core Systems and Lloyds Capital not stated in sources opened; Naver Cloud (Korean, third) operates the platform but ownership is unclear. Tier 2 because permits and procurement are reported but not construction or closed financing (works expected 2027-28 per BMI via Le360). The Q1 2026 phase-1 slip is a delay, not coded as a reversal. Nouaceur site attributed to Africa Intelligence via Hespress.",
+      "analyst_inference": "Pole null: nationality of Nexus Core Systems and Lloyds Capital not stated in sources opened; Naver Cloud (Korean, third) operates the platform but ownership is unclear. Tier 2 because permits and procurement are reported but not construction or closed financing (works expected 2027-28 per BMI via Le360). The Q1 2026 phase-1 slip is a delay, not coded as a reversal. Nouaceur site attributed to Africa Intelligence via Hespress. Audit 2026-11-01: Le360 (9 Jul 2026): authorisations obtained, design and procurement under way, works 2027-28.",
       "bundle_id": "MAR-B1"
     },
     {
@@ -257,7 +257,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Tier 1: an announcement made during a government roadshow; no contract, financing or construction start found in sources opened. Pole us from the owner's reported US domicile (North Africa Post); Le360 does not state nationality."
+      "analyst_inference": "Tier 1: an announcement made during a government roadshow; no contract, financing or construction start found in sources opened. Pole us from the owner's reported US domicile (North Africa Post); Le360 does not state nationality. Audit 2026-11-01: A Hespress FR piece (not read) questions whether the project will proceed; H2 2026 commissioning unconfirmed."
     },
     {
       "id": "MAR-006",
@@ -407,7 +407,18 @@
       "null_reason": "TAQA Morocco renewable supply for the AI hub surfaced only as part of MAR-003; no dedicated AI power plant searched"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-01",
+      "audit": "AUDIT-2026-11-01.md",
+      "ids": [
+        "MAR-002",
+        "MAR-003",
+        "MAR-005"
+      ],
+      "note": "Source-verified corrections, SPEC-required recoding and audit notes: MAR-002, MAR-003, MAR-005"
+    }
+  ],
   "research_gaps": [
     "Which vendor won the Maroc Telecom/inwi joint 5G equipment contract, and who supplies their RAN and core?",
     "Is the 'over half of infrastructure on Huawei' claim documented by any S1/S2 source, by operator and layer?",
