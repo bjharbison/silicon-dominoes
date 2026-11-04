@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "BIH",
   "name": "Bosnia and Herzegovina",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T01:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -218,7 +218,14 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [],
+      "note": "Weekly audit: source verification and SPEC read-through; no changes needed."
+    }
+  ],
   "research_gaps": [
     "BH Telecom radio/core vendors and any 5G spectrum award or vendor selection (its 5G test was 'multi-vendor', unnamed).",
     "Does Huawei still supply m:tel (Telekom Srpske) 4G radio and core? The 2009 3G contract is the latest evidence found.",

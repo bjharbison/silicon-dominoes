@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "HND",
   "name": "Honduras",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T09:27:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -131,7 +131,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Tier 5 as installed operational equipment, but the 70% share appears to be Huawei's own claim relayed by press, so treat as weak. Operators not named; Tigo uses Ericsson (HND-001/002), so the Huawei share likely sits with Claro and/or Hondutel, unconfirmed. Pre-2020; a May 2026 review of Huawei telecom equipment (HND-005) suggests it remains in use, but not confirmed."
+      "analyst_inference": "Tier 5 as installed operational equipment, but the 70% share appears to be Huawei's own claim relayed by press, so treat as weak. Operators not named; Tigo uses Ericsson (HND-001/002), so the Huawei share likely sits with Claro and/or Hondutel, unconfirmed. Pre-2020; a May 2026 review of Huawei telecom equipment (HND-005) suggests it remains in use, but not confirmed. Audit 2026-11-04: The ~70% figure comes from Huawei's own Honduras manager: a vendor claim, weak support for a tier-5 installed-base event."
     },
     {
       "id": "HND-004",
@@ -309,7 +309,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2026-09-27",
-      "still_current": null,
+      "still_current": true,
       "summary": "IFX, described as Latin American-capital, announced US$22m for 2026-2027 to reinforce its two operating data centres in San Pedro Sula and Tegucigalpa, part of a US$400m+ regional plan, citing AI demand.",
       "announced_value_usd": 22000000,
       "verified_value_usd": null,
@@ -384,7 +384,17 @@
       "null_reason": "no AI-specific power evidence surfaced; Patuca dam (PRC-financed) not AI-tied"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [
+        "HND-003",
+        "HND-008"
+      ],
+      "note": "Weekly audit: source verification and SPEC read-through; 2 findings corrected or annotated."
+    }
+  ],
   "research_gaps": [
     "Radio/core vendors of Claro Honduras and Hondutel today; is Huawei's reported ~70% share (2019) still current?",
     "Did the Huawei-Hondutel MOU (2023) lead to a contract, and is it covered by Asfura's 2026 review of China agreements? Any outcome (suspension, Cisco contract)?",

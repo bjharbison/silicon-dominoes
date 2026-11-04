@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "FSM",
   "name": "Micronesia, Federated States of",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T05:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -81,7 +81,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2026-05-15",
-      "still_current": null,
+      "still_current": true,
       "summary": "After a re-run competitive tender, NEC won the East Micronesia Cable contract in June 2023; it finished construction linking Kosrae and Pohnpei to Nauru and Kiribati and handed the system to its three owners by May 2026.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -113,7 +113,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Pole third: equipment vendor NEC is Japanese. Tier 4 rather than 5 because sources confirm construction completion and handover but not commercial service at scale. DFAT gives an estimated AUD 135m overall project cost; not converted, value left null. Pohnpei lands at the existing HANTRU-1 landing point. In 2021 Reuters reported ~US$14m of US American Rescue Plan funds for a Kosrae–Pohnpei segment, apparently folded into this project."
+      "analyst_inference": "Pole third: equipment vendor NEC is Japanese. Tier 4 rather than 5 because sources confirm construction completion and handover but not commercial service at scale. DFAT gives an estimated AUD 135m overall project cost; not converted, value left null. Pohnpei lands at the existing HANTRU-1 landing point. In 2021 Reuters reported ~US$14m of US American Rescue Plan funds for a Kosrae–Pohnpei segment, apparently folded into this project. Audit 2026-11-04: NEC's release names the Nauru owner as Cenpac Corporation, not Nauru Fibre Cable Corporation (DFAT quotes an NFCC CEO; needs reconciling). DXN and the June 2023 contract date are not on the pages read."
     }
   ],
   "layers_searched": {
@@ -141,7 +141,16 @@
       "null_reason": "no AI- or data-centre-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [
+        "FSM-002"
+      ],
+      "note": "Weekly audit: source verification and SPEC read-through; 1 findings corrected or annotated."
+    }
+  ],
   "research_gaps": [
     "Radio/core network vendors for FSM Telecommunications Corporation's mobile network not established (only a 2002 interWAVE GSM contract surfaced).",
     "Is the East Micronesia Cable in commercial service in 2026, and who sells capacity over it in FSM?",

@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "BLZ",
   "name": "Belize",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T01:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -74,7 +74,7 @@
       "reversal_reason": null,
       "date": "2016-08-15",
       "still_current": null,
-      "summary": "BTL contracted Huawei Marine to build SEUL, a 24 km, eight-fibre-pair submarine cable linking the Belize mainland to San Pedro (Ambergris Caye), with completion targeted for Q3 2017.",
+      "summary": "BTL contracted Huawei Marine to build SEUL, a 24 km, eight-fibre-pair submarine cable linking the Belize mainland to San Pedro (Ambergris Caye), with completion targeted for Q2 2017.",
       "announced_value_usd": null,
       "verified_value_usd": null,
       "sources": [
@@ -93,11 +93,19 @@
           "date": "2016-08-24",
           "retrieved_at": "2026-10-25T01:19:18Z",
           "opened": false
+        },
+        {
+          "url": "https://www.lightwaveonline.com/network-design/high-speed-networks/article/16654155/huawei-and-belize-telemedia-team-to-deploy-belize-to-san-pedro-island-undersea-cable-system",
+          "publisher": "Lightwave",
+          "source_tier": "S2",
+          "date": "2016-08-18",
+          "retrieved_at": "2026-11-04T12:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Huawei Marine (now HMN Tech) is the cable vendor, so prc. Tier 3 as an announced vendor partnership; completion not confirmed. SubTel Forum item likely relays a Huawei release. Value undisclosed. Pre-2020, still_current unchecked."
+      "analyst_inference": "Huawei Marine (now HMN Tech) is the cable vendor, so prc. Tier 3 as an announced vendor partnership; completion not confirmed. SubTel Forum item likely relays a Huawei release. Value undisclosed. Pre-2020, still_current unchecked. Audit 2026-11-04: Lightwave gives the target as Q2 2017, not Q3. Unopened headlines report completion in July 2017; a tier-5 completion event may be codable. Not upgraded to corroborated: both trade items appear to derive from the vendor announcement."
     },
     {
       "id": "BLZ-003",
@@ -157,7 +165,7 @@
       "reversal_of": "Belize Police facial-recognition partnership with Biometrica",
       "reversal_reason": "regulatory",
       "date": "2024-10-01",
-      "still_current": null,
+      "still_current": false,
       "summary": "Police put a facial-recognition agreement with Nevada-based Biometrica on hold because the system might require sending criminal databases to the company; talks continued, with police saying they may seek another vendor.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -169,11 +177,19 @@
           "date": "2024-10-01",
           "retrieved_at": "2026-10-25T01:19:18Z",
           "opened": true
+        },
+        {
+          "url": "https://www.biometricupdate.com/202410/biometrica-public-security-project-paused-in-belize",
+          "publisher": "Biometric Update",
+          "source_tier": "S2",
+          "date": "2024-10-02",
+          "retrieved_at": "2026-11-04T12:00:00Z",
+          "opened": true
         }
       ],
-      "corroborated": false,
+      "corroborated": true,
       "confidence": "low",
-      "analyst_inference": "Pause, not cancellation. Tier 2 because whether a binding contract was signed is unclear. Reason coded regulatory (data-protection/law-enforcement data custody); could be read as data sovereignty or commercial. Not geopolitical, so it does not move the map. Outcome unknown."
+      "analyst_inference": "Pause, not cancellation. Tier 2 because whether a binding contract was signed is unclear. Reason coded regulatory (data-protection/law-enforcement data custody); could be read as data sovereignty or commercial. Not geopolitical, so it does not move the map. Outcome unknown. Audit 2026-11-04: Biometric Update (Oct 2024) corroborates the pause; its Jan 2025 report names Biometrica as the contracted provider again, so the pause appears to have ended. The stage of the paused agreement is not stated, so tier 2 is unverified."
     },
     {
       "id": "BLZ-005",
@@ -182,7 +198,7 @@
       "controller": null,
       "local_actor": "Belize Police Department",
       "builder": null,
-      "financier": null,
+      "financier": "CABEI (Belize Integral Security Program, per Biometric Update)",
       "base_model": null,
       "base_model_pole": null,
       "scale": "national",
@@ -192,7 +208,7 @@
       "reversal_reason": null,
       "date": "2025-01-28",
       "still_current": null,
-      "summary": "Police Commissioner announced 1,000 surveillance cameras nationwide, focused on Belize City, with facial recognition, licence-plate reading and motion detection, to be installed from March 2025; vendor, financier and value not disclosed.",
+      "summary": "Police Commissioner announced 1,000+ surveillance cameras nationwide, with facial recognition and motion detection, to be installed from March 2025; Biometric Update names US firm Biometrica as contracted provider, under the CABEI-financed security programme.",
       "announced_value_usd": null,
       "verified_value_usd": null,
       "sources": [
@@ -211,11 +227,19 @@
           "date": "2025-01-29",
           "retrieved_at": "2026-10-25T01:19:18Z",
           "opened": true
+        },
+        {
+          "url": "https://www.biometricupdate.com/202501/belize-to-install-1000-surveillance-cameras-with-facial-recognition-from-march",
+          "publisher": "Biometric Update",
+          "source_tier": "S2",
+          "date": "2025-01-29",
+          "retrieved_at": "2026-11-04T12:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Pole null: no vendor named. Tier 1 as an official statement of intent; installation not confirmed. Possibly linked to the paused Biometrica facial-recognition deal (BLZ-004), unconfirmed."
+      "analyst_inference": "Pole null: no vendor named. Tier 1 as an official statement of intent; installation not confirmed. Possibly linked to the paused Biometrica facial-recognition deal (BLZ-004), unconfirmed. Audit 2026-11-04: The earlier summary said vendor and financier were undisclosed; Biometric Update (Jan 2025) names both. Licence-plate reading is not mentioned. Pole left null: whether Biometrica controls the system is a judgment for Brian."
     }
   ],
   "layers_searched": {
@@ -242,7 +266,18 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [
+        "BLZ-002",
+        "BLZ-004",
+        "BLZ-005"
+      ],
+      "note": "Weekly audit: source verification and SPEC read-through; 3 findings corrected or annotated."
+    }
+  ],
   "research_gaps": [
     "Who supplied BTL/Digi's 2023 multi-band 2G-5G equipment order, and is the 2016 Huawei LTE network still in service? Radio/core vendor of private operator Smart (Speednet) not established.",
     "Was the Huawei Marine SEUL mainland-San Pedro cable completed (target Q3 2017) and is it in service?",

@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "CPV",
   "name": "Cabo Verde",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T01:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -23,7 +23,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2018-07-24",
-      "still_current": null,
+      "still_current": true,
       "summary": "Cidade Segura phase 1: Huawei built a police command centre in Achada Grande Frente and a 300-camera urban surveillance system with intelligent alerts and 112 emergency number in Praia, operating 24 hours since July 2018.",
       "announced_value_usd": 4500000,
       "verified_value_usd": null,
@@ -47,7 +47,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Pole prc: Huawei is the equipment vendor and installer. US$4.5m phase-1 cost is AidData's figure; AidData notes financing is unclear and may be co-funded by Cabo Verde government and Huawei. Lusa (2019) confirms operation a year after launch; current status in 2026 not confirmed."
+      "analyst_inference": "Pole prc: Huawei is the equipment vendor and installer. US$4.5m phase-1 cost is AidData's figure; AidData notes financing is unclear and may be co-funded by Cabo Verde government and Huawei. Lusa (2019) confirms operation a year after launch; current status in 2026 not confirmed. Audit 2026-11-04: AidData says the system is fully operational and maintained by the National Police. Financier unconfirmed in AidData. Cabo Verde reportedly signed a phase 3 Safe City financing agreement with China in Oct 2025 (possibly_stale; not coded)."
     },
     {
       "id": "CPV-002",
@@ -94,11 +94,19 @@
           "retrieved_at": "2026-10-25T01:19:31Z",
           "opened": false,
           "relays_prc_state_media": true
+        },
+        {
+          "url": "https://aman-alliance.org/Home/ContentDetail/92034",
+          "publisher": "Lusa (via AMAN Alliance)",
+          "source_tier": "S3",
+          "date": "2025-07-04",
+          "retrieved_at": "2026-11-04T12:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Completion date relies on AidData citing Eleven Technology; Lusa 2019 only confirms phase 2 was planned for São Vicente, Sal and Boa Vista. AidData's 2018 note on phase 1 cites an RMB 92.5m grant for phase 2; not converted, value left null. Scale national because it spans four islands. IPIM (Macao SAR government) not opened.",
+      "analyst_inference": "Completion date relies on AidData citing Eleven Technology; Lusa 2019 only confirms phase 2 was planned for São Vicente, Sal and Boa Vista. AidData's 2018 note on phase 1 cites an RMB 92.5m grant for phase 2; not converted, value left null. Scale national because it spans four islands. IPIM (Macao SAR government) not opened. Audit 2026-11-04: Lusa (Jul 2025) confirms the islands covered but not Huawei, the grant, the 250 poles or the June 2021 completion; the AidData page could not be opened by the checker.",
       "bundle_id": "CPV-B1"
     },
     {
@@ -133,7 +141,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Equipment vendor Huawei, so prc. Tier 4 not 5: AidData reports the phase complete but does not describe the LTE network's operational use. Single opened source.",
+      "analyst_inference": "Equipment vendor Huawei, so prc. Tier 4 not 5: AidData reports the phase complete but does not describe the LTE network's operational use. Single opened source. Audit 2026-11-04: Only source (AidData 88567) could not be opened by the checker; no other page mentions a police LTE network.",
       "bundle_id": "CPV-B1"
     },
     {
@@ -180,11 +188,19 @@
           "date": "2018-06-12",
           "retrieved_at": "2026-10-25T01:19:31Z",
           "opened": true
+        },
+        {
+          "url": "https://subtelforum.com/ellalink-goes-live-in-cape-verde/",
+          "publisher": "SubTel Forum",
+          "source_tier": "S2",
+          "date": "2022-06-09",
+          "retrieved_at": "2026-11-04T12:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Pole third: equipment vendor ASN is French (Nokia subsidiary at build time). Values conflict (DCD: CVT to invest US$25m; Ecofin: US$60m total with EIB US$25m), so left null. Supplier named only in the 2018 SubTel Forum piece."
+      "analyst_inference": "Pole third: equipment vendor ASN is French (Nokia subsidiary at build time). Values conflict (DCD: CVT to invest US$25m; Ecofin: US$60m total with EIB US$25m), so left null. Supplier named only in the 2018 SubTel Forum piece. Audit 2026-11-04: SubTel Forum confirms go-live 6 Jun 2022 in Praia with EIB support but does not name ASN."
     },
     {
       "id": "CPV-005",
@@ -226,7 +242,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Pole domestic assumed: government-launched public-private park, but no source names the owner-operator, builder or IT-equipment vendor. Tier 5 applies to the park and existing data centre; the second data centre is only planned. US$58.78m is Developing Telecoms' conversion of EUR 51.85m total park cost."
+      "analyst_inference": "Pole domestic assumed: government-launched public-private park, but no source names the owner-operator, builder or IT-equipment vendor. Tier 5 applies to the park and existing data centre; the second data centre is only planned. US$58.78m is Developing Telecoms' conversion of EUR 51.85m total park cost. Audit 2026-11-04: Developing Telecoms confirms AfDB EUR 45.5m, total EUR 51.85m, operations from 2023 and launch 7 May 2025; it does not place the data centre in Praia or the DR site in Sao Vicente."
     },
     {
       "id": "CPV-006",
@@ -285,7 +301,20 @@
       "null_reason": "no AI- or data-centre-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [
+        "CPV-001",
+        "CPV-002",
+        "CPV-003",
+        "CPV-004",
+        "CPV-005"
+      ],
+      "note": "Weekly audit: source verification and SPEC read-through; 5 findings corrected or annotated."
+    }
+  ],
   "research_gaps": [
     "Radio/core vendors for CV Telecom (Alou) and Unitel T+ mobile networks not established; one search named none.",
     "Who supplied IT equipment for the TechPark CV data centre and who owns/operates it under the PPP; who is contracted for the second Praia data centre and São Vicente DR site?",

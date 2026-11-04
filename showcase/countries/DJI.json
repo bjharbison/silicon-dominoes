@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "DJI",
   "name": "Djibouti",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T05:19:31Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -234,7 +234,7 @@
       "reversal_reason": null,
       "date": "2013-03-08",
       "still_current": null,
-      "summary": "Djibouti Data Center, a joint venture of Djibouti Télécom and a group of local and international investors, began commercial colocation and internet-exchange operations in 2013 beside Djibouti Télécom's cable landing station.",
+      "summary": "Djibouti Data Center, a joint venture of Djibouti Télécom and a group of local and international investors, began commercial colocation and internet-exchange operations in 2013 near Djibouti Télécom's new cable landing station.",
       "announced_value_usd": null,
       "verified_value_usd": null,
       "sources": [
@@ -257,7 +257,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Pole domestic assumed: state telco is a JV partner, but the SARL includes unnamed international investors and the equity split is unknown. DCD 2021 describes it as the only carrier-neutral facility then, so operating at least to 2021; still_current not confirmed for 2026. Both sources on one host, so not corroborated."
+      "analyst_inference": "Pole domestic assumed: state telco is a JV partner, but the SARL includes unnamed international investors and the equity split is unknown. DCD 2021 describes it as the only carrier-neutral facility then, so operating at least to 2021; still_current not confirmed for 2026. Both sources on one host, so not corroborated. Audit 2026-11-04: DCD page shows no date, so the day is unconfirmed; it says \"near\", not \"beside\", the landing station."
     }
   ],
   "layers_searched": {
@@ -284,7 +284,16 @@
       "null_reason": "no AI- or data-centre-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [
+        "DJI-006"
+      ],
+      "note": "Weekly audit: source verification and SPEC read-through; 1 findings corrected or annotated."
+    }
+  ],
   "research_gaps": [
     "Is PEACE cable's Djibouti landing in service, and at which landing station?",
     "Current radio and core vendors for Djibouti Télécom's 4G (2017/18 launch) network; is Huawei core equipment still in use, and has the Ericsson 5G deal moved to a contract?",

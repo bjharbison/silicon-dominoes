@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "EST",
   "name": "Estonia",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T05:21:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -219,11 +219,19 @@
           "date": "2026-07-30",
           "retrieved_at": "2026-10-25T05:19:00Z",
           "opened": true
+        },
+        {
+          "url": "https://www.caverion.com/newsroom/releases/2026/mcf-group-estonia-chooses-caverion-as-main-contractor-for-a-eur-50-million-project-the-largest-high-security-data-centre-in-the-baltics-is-expanding/",
+          "publisher": "Caverion",
+          "source_tier": "S4",
+          "date": "2026-07-31",
+          "retrieved_at": "2026-11-04T12:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Pole domestic: owner-operator Greenergy is owned by MCF Group Estonia, with Estonian private investors (IntelliNews). Tenant Nebius (Amsterdam-headquartered, Nasdaq-listed) would be pole third for its cloud/compute but is a tenant here. Tier 4 because a main contractor is appointed and investment committed; construction start not explicitly dated. US$58m is DCD's conversion of a locally reported EUR 50m expansion; IntelliNews reports total investment of nearly EUR 200m by end-2026. GPU type undisclosed."
+      "analyst_inference": "Pole domestic: owner-operator Greenergy is owned by MCF Group Estonia, with Estonian private investors (IntelliNews). Tenant Nebius (Amsterdam-headquartered, Nasdaq-listed) would be pole third for its cloud/compute but is a tenant here. Tier 4 because a main contractor is appointed and investment committed; construction start not explicitly dated. US$58m is DCD's conversion of a locally reported EUR 50m expansion; IntelliNews reports total investment of nearly EUR 200m by end-2026. GPU type undisclosed. Audit 2026-11-04: DCD page would not load, so Nebius and the late-2026 first phase are unconfirmed and the US$58m figure is not on any page read. Caverion (31 Jul 2026, S4) gives a EUR 50m main construction contract for 22 MW, bringing the site to 31.5 MW by autumn 2026."
     },
     {
       "id": "EST-006",
@@ -241,7 +249,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2026-08-31",
-      "still_current": null,
+      "still_current": true,
       "summary": "Estonia is one of six countries in the LUMI AI Factory consortium; EuroHPC signed a EUR 387.8m contract with Bull in August 2026 for the LUMI-AI supercomputer at CSC's Kajaani site in Finland, due 2027.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -283,7 +291,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2025-02-25",
-      "still_current": null,
+      "still_current": true,
       "summary": "Estonia's AI Leap (TI-Hüpe) programme gives upper-secondary students and teachers AI learning tools; announced February 2025 with OpenAI and Anthropic negotiations, its 2025–26 pilot covers 154 schools and 20,000 students using OpenAI and Google technology.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -315,7 +323,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Tier 2 (pilot). The ministry release and Euronews describe negotiations with OpenAI and Anthropic, with OpenAI saying it would bring ChatGPT Edu; the April 2026 state factsheet names only OpenAI and Google, not Anthropic, and describes an Estonian-language app built on their technology, so pole us via provider service. Anthropic's final role unconfirmed. Pilot budget EUR 4m, half ministry and half private (incl. Telia); not converted. Expansion to 38,000 more learners planned 2026–27."
+      "analyst_inference": "Tier 2 (pilot). The ministry release and Euronews describe negotiations with OpenAI and Anthropic, with OpenAI saying it would bring ChatGPT Edu; the April 2026 state factsheet names only OpenAI and Google, not Anthropic, and describes an Estonian-language app built on their technology, so pole us via provider service. Anthropic's final role unconfirmed. Pilot budget EUR 4m, half ministry and half private (incl. Telia); not converted. Expansion to 38,000 more learners planned 2026–27. Audit 2026-11-04: e-Estonia factsheet (Apr 2026) describes the pilot as running."
     },
     {
       "id": "EST-008",
@@ -333,7 +341,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": null,
-      "still_current": null,
+      "still_current": true,
       "summary": "RIA runs Bürokratt, a round-the-clock Estonian-language virtual assistant for public-service questions that hands users over to human staff, and is developing rules and tools for secure public-sector use of autonomous AI assistants.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -349,7 +357,7 @@
       ],
       "corroborated": false,
       "confidence": "medium",
-      "analyst_inference": "Pole domestic: RIA develops and operates the service. Underlying model or provider not stated on the page, so a foreign model dependency cannot be excluded. Tier 5 assumes the service described as existing runs nationally; launch date not given. Source date is the page's last update."
+      "analyst_inference": "Pole domestic: RIA develops and operates the service. Underlying model or provider not stated on the page, so a foreign model dependency cannot be excluded. Tier 5 assumes the service described as existing runs nationally; launch date not given. Source date is the page's last update. Audit 2026-11-04: RIA page (Jun 2026) describes Bürokratt as running."
     }
   ],
   "layers_searched": {
@@ -374,7 +382,19 @@
       "null_reason": "no AI- or data-centre-specific power evidence surfaced; Sunly AI data centre lead not followed"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [
+        "EST-005",
+        "EST-006",
+        "EST-007",
+        "EST-008"
+      ],
+      "note": "Weekly audit: source verification and SPEC read-through; 4 findings corrected or annotated."
+    }
+  ],
   "research_gaps": [
     "Did Elisa remove all Huawei 5G equipment by the 31 Dec 2025 deadline, and has the CJEU ruled in C-354/24?",
     "Do Telia Eesti or Tele2 Eesti still run any Huawei/ZTE equipment in 2G–4G layers?",

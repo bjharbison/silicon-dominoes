@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "GIN",
   "name": "Guinea",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T05:19:13Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -55,7 +55,7 @@
       ],
       "corroborated": true,
       "confidence": "high",
-      "analyst_inference": "Pole prc: Huawei is the equipment vendor and designer. Still current: Ecofin (May 2026) reports SOGEB raising backbone capacity to 400 Gb/s with Huawei technical support, target 600 Gb/s by end-2026. Length figures vary across sources (3,987 / 4,352 / 4,500 km). US$238m is total project cost per AidData and Financial Afrik.",
+      "analyst_inference": "Pole prc: Huawei is the equipment vendor and designer. Still current: Ecofin (May 2026) reports SOGEB raising backbone capacity to 400 Gb/s with Huawei technical support, target 600 Gb/s by end-2026. Length figures vary across sources (3,987 / 4,352 / 4,500 km). US$238m is total project cost per AidData and Financial Afrik. Audit 2026-11-04: GIN-001 and GIN-002 may describe the same AidData backbone project (possible double count).",
       "bundle_id": "GIN-B1"
     },
     {
@@ -90,7 +90,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Coded facilities as the buildings are owned by the state SPV SOGEB (pole domestic); Huawei is builder. IT equipment inside is presumably Huawei (prc) but not stated. Single opened source; number, size and current use of these data centres unknown.",
+      "analyst_inference": "Coded facilities as the buildings are owned by the state SPV SOGEB (pole domestic); Huawei is builder. IT equipment inside is presumably Huawei (prc) but not stated. Single opened source; number, size and current use of these data centres unknown. Audit 2026-11-04: See GIN-001: possible double count of one AidData backbone project.",
       "bundle_id": "GIN-B1"
     },
     {
@@ -104,7 +104,7 @@
       "base_model": null,
       "base_model_pole": null,
       "scale": "national",
-      "instrument_tier": 3,
+      "instrument_tier": 4,
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
@@ -125,7 +125,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Tier 3, not 5: AidData itself doubts the 4G upgrade became operational (no 4G network in early 2019). Pre-2020 commitment; still_current not established and SOTELGUI's present operating status was not checked in this run. Single opened source."
+      "analyst_inference": "Tier 3, not 5: AidData itself doubts the 4G upgrade became operational (no 4G network in early 2019). Pre-2020 commitment; still_current not established and SOTELGUI's present operating status was not checked in this run. Single opened source. Audit 2026-11-04: AidData records the 2013 China Eximbank US$50m buyer's credit agreement (financing closed), so tier 3 -> 4. \"Fibre\" is not on the page; completion date unknown."
     },
     {
       "id": "GIN-004",
@@ -144,7 +144,7 @@
       "reversal_reason": null,
       "date": "2025-03",
       "still_current": null,
-      "summary": "Guinea signed a China-financed agreement for a 'Guinea Safe City' video-surveillance network covering Conakry's 13 communes and other cities: 324 camera sites, eight command centres and a dedicated LTE network; the transitional parliament approved the loan in March 2026.",
+      "summary": "Guinea signed a China-financed agreement for a 'Guinea Safe City' video-surveillance network: 324 camera sites across eight cities, eight command centres and a dedicated LTE network; the transitional parliament approved the loan in March 2026.",
       "announced_value_usd": 56000000,
       "verified_value_usd": null,
       "sources": [
@@ -183,7 +183,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Huawei is named as vendor only by AllAfrica; WeAreTech (Apr 2024) shows Guinea asked Huawei to implement the Guinea Safe City programme. Ecofin and Guinéenews do not name a vendor, so the pole rests on that attribution. Value: AllAfrica/Guinéenews give EUR 50m; Ecofin gives 385.3m yuan, about US$56m (Ecofin's conversion). Tier 3 (signed, ratified financing agreement); no construction start confirmed. Guinéenews (May 2025) said deployment was under way, unverified.",
+      "analyst_inference": "Huawei is named as vendor only by AllAfrica; WeAreTech (Apr 2024) shows Guinea asked Huawei to implement the Guinea Safe City programme. Ecofin and Guinéenews do not name a vendor, so the pole rests on that attribution. Value: AllAfrica/Guinéenews give EUR 50m; Ecofin gives 385.3m yuan, about US$56m (Ecofin's conversion). Tier 3 (signed, ratified financing agreement); no construction start confirmed. Guinéenews (May 2025) said deployment was under way, unverified. Audit 2026-11-04: Ecofin gives 324 sites across eight cities (\"Conakry's 13 communes\" unsupported) and the loan as CNY 385.3m (~US$56m); AllAfrica gives EUR 50m. Ecofin does not name Huawei.",
       "bundle_id": "GIN-B2"
     },
     {
@@ -261,7 +261,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Tier 1 non-binding MOU spanning several layers; coded networks as its most concrete strand. CapMad (July 2026) says formal agreements and financing remain undefined. Corroboration not met: CapMad covers a later meeting, not the 2024 MOU."
+      "analyst_inference": "Tier 1 non-binding MOU spanning several layers; coded networks as its most concrete strand. CapMad (July 2026) says formal agreements and financing remain undefined. Corroboration not met: CapMad covers a later meeting, not the 2024 MOU. Audit 2026-11-04: The Aug 2024 MoU is supported; the Jul 2026 meeting could not be checked."
     },
     {
       "id": "GIN-007",
@@ -329,7 +329,20 @@
       "null_reason": "no AI- or data-centre-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [
+        "GIN-001",
+        "GIN-002",
+        "GIN-003",
+        "GIN-004",
+        "GIN-006"
+      ],
+      "note": "Weekly audit: source verification and SPEC read-through; 5 findings corrected or annotated."
+    }
+  ],
   "research_gaps": [
     "Radio/core vendors for Orange Guinée and the nationalised Areeba (ex-MTN Guinea, state takeover completed Dec 2025) not established in two searches.",
     "Which contractor holds the Guinea Safe City contract (Huawei per AllAfrica only), and has construction started after the March 2026 loan ratification?",

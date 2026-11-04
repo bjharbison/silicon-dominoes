@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "BRB",
   "name": "Barbados",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T01:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -151,7 +151,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Ericsson (Sweden) operates the network, so controller third under the operating-access rule; radio/core equipment vendor not stated. Pre-2020 three-year contract, likely expired or renewed; current status unconfirmed. Flow's 5G+ launch in Barbados (reported October 2025) named no vendor."
+      "analyst_inference": "Ericsson (Sweden) operates the network, so controller third under the operating-access rule; radio/core equipment vendor not stated. Pre-2020 three-year contract, likely expired or renewed; current status unconfirmed. Flow's 5G+ launch in Barbados (reported October 2025) named no vendor. Audit 2026-11-04: Not reached by the checker within the search budget."
     }
   ],
   "layers_searched": {
@@ -177,7 +177,16 @@
       "null_reason": "only mention of 'green electricity' at the Greenland data-centre site; no dedicated AI power project surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [
+        "BRB-004"
+      ],
+      "note": "Weekly audit: source verification and SPEC read-through; 1 findings corrected or annotated."
+    }
+  ],
   "research_gaps": [
     "Radio/core vendors for Flow (incl. its October 2025 5G+ rollout) and Digicel Barbados were not established; no Huawei ban or exclusion found either way.",
     "Who owns the Amini modular data centres deployed with MIST, what hardware they use, and is there a signed contract or value?",

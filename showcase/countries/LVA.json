@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "LVA",
   "name": "Latvia",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T13:25:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -131,7 +131,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Ericsson (Sweden) is the equipment vendor, so pole third. Tier 3 as a signed multi-year supply deal; value undisclosed. Developing Telecoms likely derives from the Ericsson release, limiting independence. Neither source says Ericsson replaced Huawei."
+      "analyst_inference": "Ericsson (Sweden) is the equipment vendor, so pole third. Tier 3 as a signed multi-year supply deal; value undisclosed. Developing Telecoms likely derives from the Ericsson release, limiting independence. Neither source says Ericsson replaced Huawei. Audit 2026-11-04: Developing Telecoms supports Ericsson RAN 2022-28 but does not mention core; \"sole supplier\" rests on the Ericsson release."
     },
     {
       "id": "LVA-004",
@@ -216,9 +216,9 @@
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
-      "date": "2025-07-09",
+      "date": "2025-07-02",
       "still_current": null,
-      "summary": "LMT chose Ericsson to modernise its core network for nationwide 5G standalone, replacing legacy HLR/HSS with Ericsson UDM, moving IMS to Ericsson Cloud IMS and deploying Ericsson NFVI.",
+      "summary": "LMT chose Ericsson to modernise its core for planned 5G standalone: NFVI, subscriber-data consolidation onto Ericsson UDM and an IMS upgrade.",
       "announced_value_usd": null,
       "verified_value_usd": null,
       "sources": [
@@ -237,11 +237,19 @@
           "date": "2025-07-09",
           "retrieved_at": "2026-10-25T13:19:04Z",
           "opened": true
+        },
+        {
+          "url": "https://developingtelecoms.com/telecom-technology/telecom-cloud-virtualization/18720-latvia-s-lmt-taps-ericsson-to-upgrade-backend-for-standalone-5g.html",
+          "publisher": "Developing Telecoms",
+          "source_tier": "S2",
+          "date": "2025-07-03",
+          "retrieved_at": "2026-11-04T12:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Pole third (Swedish vendor). Two opened S3 sources but no S1/S2, so not corroborated; both likely derive from an Ericsson release. Nasdaq page undated; date taken from Business News Today. Value undisclosed."
+      "analyst_inference": "Pole third (Swedish vendor). Two opened S3 sources but no S1/S2, so not corroborated; both likely derive from an Ericsson release. Nasdaq page undated; date taken from Business News Today. Value undisclosed. Audit 2026-11-04: Announced 2 Jul 2025, not 9 Jul. HLR/HSS, Cloud IMS by name and nationwide scope were not on the page read."
     },
     {
       "id": "LVA-007",
@@ -291,7 +299,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Pole is genuinely debatable: operator Delska is a Latvian-Lithuanian brand, but DEAC and DLC have belonged to the Swiss Quaero fund since 2020, so coded third on ultimate ownership. Reviewer call: domestic vs third. Tier 4: launched but no confirmed tenants. EUR value not converted."
+      "analyst_inference": "Pole is genuinely debatable: operator Delska is a Latvian-Lithuanian brand, but DEAC and DLC have belonged to the Swiss Quaero fund since 2020, so coded third on ultimate ownership. Reviewer call: domestic vs third. Tier 4: launched but no confirmed tenants. EUR value not converted. Audit 2026-11-04: \"Over EUR 30 million\" and Quaero ownership are not on the 2026 pages read."
     },
     {
       "id": "LVA-008",
@@ -308,7 +316,7 @@
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
-      "date": "2025",
+      "date": "2025-10-14",
       "still_current": null,
       "summary": "Latvia was selected to host an AI Factory Antenna (AIFA-LAT), led by Riga Technical University and linked to the Finland-led LUMI AI Factory, with an EUR 8.4 million 2026-2028 budget including EUR 3.98 million national co-funding.",
       "announced_value_usd": null,
@@ -443,7 +451,19 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [
+        "LVA-003",
+        "LVA-006",
+        "LVA-007",
+        "LVA-008"
+      ],
+      "note": "Weekly audit: source verification and SPEC read-through; 4 findings corrected or annotated."
+    }
+  ],
   "research_gaps": [
     "Three searches (English, Latvian) found no Latvian government-device ban or formal restriction on DeepSeek, unlike Lithuania; confirm with CERT.LV or the Data State Inspectorate.",
     "No Latvian law or regulator decision excluding Huawei/ZTE found; check the Electronic Communications Law amendments and any SPRK/NBS vendor-screening rules.",

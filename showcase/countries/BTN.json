@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "BTN",
   "name": "Bhutan",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T01:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -24,7 +24,7 @@
       "reversal_reason": null,
       "date": "2021-09-21",
       "still_current": null,
-      "summary": "Ericsson, Bhutan Telecom's mobile vendor since the first network in 2004 and supplier of its 2G, 3G and 4G, was contracted in 2021 for 5G non-standalone radio, spectrum sharing and packet-core, IMS and OSS/BSS upgrades.",
+      "summary": "Ericsson, Bhutan Telecom's mobile vendor since the first network in 2004 and supplier of its 2G, 3G and 4G, was contracted in 2021 for 5G non-standalone radio, spectrum sharing, packet-core and OSS/BSS upgrades.",
       "announced_value_usd": null,
       "verified_value_usd": null,
       "sources": [
@@ -63,7 +63,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Equipment vendor Ericsson (Sweden), so third. Tier 5 rests on Ericsson having deployed Bhutan Telecom's operating 2G/3G/4G networks; the 5G element itself is a contract (tier 3) and Daily Bhutan's report of 5G launch in December 2021 (by TashiCell) does not name a vendor. Trade-press pieces likely derive from the Ericsson release, so independence is weak. Ericsson release coded S1 as a company announcement; a reviewer may treat it as S4 corporate marketing. 2019 JICA-funded emergency core network also Ericsson. Vendor of the second operator, TashiCell, not established."
+      "analyst_inference": "Equipment vendor Ericsson (Sweden), so third. Tier 5 rests on Ericsson having deployed Bhutan Telecom's operating 2G/3G/4G networks; the 5G element itself is a contract (tier 3) and Daily Bhutan's report of 5G launch in December 2021 (by TashiCell) does not name a vendor. Trade-press pieces likely derive from the Ericsson release, so independence is weak. Ericsson release coded S1 as a company announcement; a reviewer may treat it as S4 corporate marketing. 2019 JICA-funded emergency core network also Ericsson. Vendor of the second operator, TashiCell, not established. Audit 2026-11-04: Ericsson's release does not mention IMS (removed). The checker read the 2021 5G contract as tier 3; tier 5 kept on the operating 2G-4G base (judgment call)."
     },
     {
       "id": "BTN-002",
@@ -113,7 +113,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Coded as a facility because it is the country's largest compute-hosting load, but it is bitcoin mining, not AI; neither source mentions AI/HPC conversion. Pole third: Bitdeer is Singapore-headquartered and Nasdaq-listed and operates the sites; DHI's equity share and control rights are not stated, so a reviewer could argue joint or domestic control. Up to USD 500m closed-end fund with DHI was still being raised in Dec 2024; not coded as a value. BBS is Bhutan's public broadcaster and was coded S3; if treated as state-affiliated S4, corroboration falls away (single S1 source, confidence medium stands)."
+      "analyst_inference": "Coded as a facility because it is the country's largest compute-hosting load, but it is bitcoin mining, not AI; neither source mentions AI/HPC conversion. Pole third: Bitdeer is Singapore-headquartered and Nasdaq-listed and operates the sites; DHI's equity share and control rights are not stated, so a reviewer could argue joint or domestic control. Up to USD 500m closed-end fund with DHI was still being raised in Dec 2024; not coded as a value. BBS is Bhutan's public broadcaster and was coded S3; if treated as state-affiliated S4, corroboration falls away (single S1 source, confidence medium stands). Audit 2026-11-04: The Sep 2025 operations update was read only via a broker relay of Bitdeer's release (S4), not the cited SEC exhibit; it supports 500 MW energized and Gedu online."
     },
     {
       "id": "BTN-003",
@@ -155,7 +155,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Tier 1: plan and investor pitch only; no partner, financier or feasibility result reported. Both sources are the same outlet, so not independent. Treating the June 2025 GovTech plan and the February 2026 DHI proposal as the same project is inference. Hyperscalers named only as hoped-for tenants; Nvidia financing mentioned as an option, no agreement."
+      "analyst_inference": "Tier 1: plan and investor pitch only; no partner, financier or feasibility result reported. Both sources are the same outlet, so not independent. Treating the June 2025 GovTech plan and the February 2026 DHI proposal as the same project is inference. Hyperscalers named only as hoped-for tenants; Nvidia financing mentioned as an option, no agreement. Audit 2026-11-04: The Bhutanese (Jun 2025) supports the plan; the Feb 2026 investor pitch could not be checked (verification screen)."
     },
     {
       "id": "BTN-004",
@@ -265,7 +265,18 @@
       "null_reason": "hydropower supply to Bitdeer and planned AI campuses comes from the existing grid via DHI; no dedicated AI plant found, power context recorded in facility findings"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [
+        "BTN-001",
+        "BTN-002",
+        "BTN-003"
+      ],
+      "note": "Weekly audit: source verification and SPEC read-through; 3 findings corrected or annotated."
+    }
+  ],
   "research_gaps": [
     "RAN/core vendor of TashiCell (Tashi InfoComm), the second mobile operator, not established in two searches.",
     "DHI's equity stake and control rights in the Bitdeer Gedu and Jigmeling sites; any plan to convert them to AI/HPC.",

@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "GNQ",
   "name": "Equatorial Guinea",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T09:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -147,7 +147,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "ZTE is co-owner and, presumably, network vendor, so prc; ZTE's role as equipment supplier is inferred from the joint venture, not stated. Tier 5 as an operating national operator. Loan face value unknown. Pre-2020; current status of GECOMSA/Muni and ZTE's stake not confirmed."
+      "analyst_inference": "ZTE is co-owner and, presumably, network vendor, so prc; ZTE's role as equipment supplier is inferred from the joint venture, not stated. Tier 5 as an operating national operator. Loan face value unknown. Pre-2020; current status of GECOMSA/Muni and ZTE's stake not confirmed. Audit 2026-11-04: Financial Afrik (Sep 2024) reports a government audit of GECOMSA and attributes the 49% stake to \"ICTE\" rather than ZTE; controller may need rechecking."
     },
     {
       "id": "GNQ-004",
@@ -216,7 +216,16 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [
+        "GNQ-003"
+      ],
+      "note": "Weekly audit: source verification and SPEC read-through; 1 findings corrected or annotated."
+    }
+  ],
   "research_gaps": [
     "Was the GETESA-Huawei July 2026 agreement a binding contract, what is its value and financing, and does it cover RAN, core or both?",
     "Radio/core vendor of GETESA's existing network and of GECOMSA (Muni); is GECOMSA still operating and does ZTE still hold 49%?",

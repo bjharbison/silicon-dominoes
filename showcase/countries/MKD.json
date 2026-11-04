@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "MKD",
   "name": "North Macedonia",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T17:19:50Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -180,8 +180,8 @@
         }
       ],
       "corroborated": false,
-      "confidence": "medium",
-      "analyst_inference": "Equipment vendor Ericsson sets pole third; operator owner 4iG is Hungarian. Világgazdaság and IntelliNews appear to restate the 4iG release, so not treated as independent corroboration; single opened S1 permits medium. EUR 100m is 4iG's country investment strategy, not the contract price, so values null. Follows a Sept 2025 LOI; spectrum licence awarded 23 Jan 2026."
+      "confidence": "low",
+      "analyst_inference": "Equipment vendor Ericsson sets pole third; operator owner 4iG is Hungarian. Világgazdaság and IntelliNews appear to restate the 4iG release, so not treated as independent corroboration; single opened S1 permits medium. EUR 100m is 4iG's country investment strategy, not the contract price, so values null. Follows a Sept 2025 LOI; spectrum licence awarded 23 Jan 2026. Audit 2026-11-04: Confidence -> low: tier >=3, not corroborated, more than one opened source, so the single-S1 exception in SPEC §3 does not apply literally (see rule problem in the audit report)."
     },
     {
       "id": "MKD-005",
@@ -250,7 +250,16 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [
+        "MKD-004"
+      ],
+      "note": "Weekly audit: source verification and SPEC read-through; 1 findings corrected or annotated."
+    }
+  ],
   "research_gaps": [
     "Which vendor (Huawei or ZTE) serves which operator's 4G RAN and core, and has Chinese equipment been fully removed from Makedonski Telekom and A1 Makedonija since 2023?",
     "CHOICE (Jan 2021) relays local reports that Huawei was top-ranked in a Makedonski Telekom 5G tender that was put on hold; was that tender cancelled for security reasons (a possible reversal)?",

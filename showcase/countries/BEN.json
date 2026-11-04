@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "BEN",
   "name": "Benin",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T21:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -126,7 +126,7 @@
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
-      "date": "2015-04-01",
+      "date": "2015-10-13",
       "still_current": null,
       "summary": "Benin was connected to the ACE submarine cable in April 2015 via a Cotonou (Fidjorossè) landing station; ASN was the equipment maker and the US$35m Benin component was funded by IDA, the state and local operators.",
       "announced_value_usd": 35000000,
@@ -143,7 +143,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "ASN is French, so third pole as equipment vendor. US$35m recorded as announced (funding figure for Benin's landing), not verified. Pre-2020; still in service not confirmed this run. Benin's older SAT-3 landing not coded."
+      "analyst_inference": "ASN is French, so third pole as equipment vendor. US$35m recorded as announced (funding figure for Benin's landing), not verified. Pre-2020; still in service not confirmed this run. Benin's older SAT-3 landing not coded. Audit 2026-11-04: Ecofin: cable reached Benin 1 Apr 2015, commissioned 13 Oct 2015 (date set to commissioning for a tier-5 event). US$35m is described as total project cost, not a Benin component."
     },
     {
       "id": "BEN-005",
@@ -235,7 +235,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Domestic owner-operator; TMI recorded as builder (fit-out). DCD names the operator 'SBIM', read as SBIN (state telco) - analyst inference. Equipment vendors unnamed in all sources, so IT-stack pole unknown. still_current true because DCD (2026) treats it as the operating primary site. A World Bank-funded (WARDIP) feasibility study for a secondary national data centre, possibly outside Benin, was tendered in March 2026."
+      "analyst_inference": "Domestic owner-operator; TMI recorded as builder (fit-out). DCD names the operator 'SBIM', read as SBIN (state telco) - analyst inference. Equipment vendors unnamed in all sources, so IT-stack pole unknown. still_current true because DCD (2026) treats it as the operating primary site. A World Bank-funded (WARDIP) feasibility study for a secondary national data centre, possibly outside Benin, was tendered in March 2026. Audit 2026-11-04: DCD spells the operator SBIM, not SBIN; the identification with the state telco remains inference."
     },
     {
       "id": "BEN-007",
@@ -303,7 +303,17 @@
       "null_reason": "no AI- or data-centre-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [
+        "BEN-004",
+        "BEN-006"
+      ],
+      "note": "Weekly audit: source verification and SPEC read-through; 2 findings corrected or annotated."
+    }
+  ],
   "research_gaps": [
     "Who is the contractor for national broadband phase 2 (China Eximbank 2022 loan) and has construction started? Is Huawei still maintaining the phase 1 backbone/core for SBIN?",
     "Confirm CNTIC's role in the 2026 CFA 41.6bn video-protection programme (award notice, decree) and identify the camera/platform vendor and any analytics/facial-recognition features.",

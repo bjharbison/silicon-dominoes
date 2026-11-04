@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "ISL",
   "name": "Iceland",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T09:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -115,7 +115,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "SubCom supplied and installed the system, so us under the equipment rule. Datacenter Forum confirms completion and RFS milestone but does not name the supplier, so corroboration of the vendor is not met. Farice ownership (understood to be Icelandic state) not confirmed in opened sources."
+      "analyst_inference": "SubCom supplied and installed the system, so us under the equipment rule. Datacenter Forum confirms completion and RFS milestone but does not name the supplier, so corroboration of the vendor is not met. Farice ownership (understood to be Icelandic state) not confirmed in opened sources. Audit 2026-11-04: Not reached by the checker within the search budget."
     },
     {
       "id": "ISL-004",
@@ -132,7 +132,7 @@
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
-      "date": "2025-08-26",
+      "date": "2025-08-25",
       "still_current": null,
       "summary": "atNorth agreed a further 24 MW for Crusoe Cloud at its ICE02 Keflavík campus, taking Crusoe's capacity there to 57 MW, building on a 33 MW deal from December 2023.",
       "announced_value_usd": null,
@@ -161,11 +161,19 @@
           "date": "2021-12-21",
           "retrieved_at": "2026-10-25T09:15:00Z",
           "opened": true
+        },
+        {
+          "url": "https://www.crusoe.ai/resources/newsroom/crusoe-expands-iceland-data-center-capacity",
+          "publisher": "Crusoe",
+          "source_tier": "S1",
+          "date": "2025-08-25",
+          "retrieved_at": "2026-11-04T12:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Owner-operator atNorth was acquired by Swiss-based Partners Group (announced December 2021), so third. US tenant Crusoe does not set the facility pole. Tier 3 for the signed expansion; operational status of the 24 MW tranche not confirmed. Converge Digest may relay the atNorth release.",
+      "analyst_inference": "Owner-operator atNorth was acquired by Swiss-based Partners Group (announced December 2021), so third. US tenant Crusoe does not set the facility pole. Tier 3 for the signed expansion; operational status of the 24 MW tranche not confirmed. Converge Digest may relay the atNorth release. Audit 2026-11-04: Crusoe release dated 25 Aug 2025; +24 MW at ICE02 confirmed. The 57 MW total and the 33 MW Dec 2023 deal were not on any page read.",
       "bundle_id": "ISL-B1"
     },
     {
@@ -344,7 +352,7 @@
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
-      "date": "2025-11",
+      "date": "2025-11-04",
       "still_current": null,
       "summary": "Anthropic and Iceland's Ministry of Education and Children launched a national pilot giving teachers nationwide access to Claude, with training and mentorship for hundreds of teachers.",
       "announced_value_usd": null,
@@ -357,11 +365,19 @@
           "date": "2025-11-04",
           "retrieved_at": "2026-10-25T09:14:00Z",
           "opened": true
+        },
+        {
+          "url": "https://www.euronews.com/2025/11/05/anthropic-to-bring-its-ai-to-hundreds-of-teachers-in-iceland-to-help-them-prepare-lessons",
+          "publisher": "Euronews",
+          "source_tier": "S3",
+          "date": "2025-11-05",
+          "retrieved_at": "2026-11-04T12:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "API/service model from a US provider, so us. Tier 2 as a pilot; duration, terms and value not disclosed."
+      "analyst_inference": "API/service model from a US provider, so us. Tier 2 as a pilot; duration, terms and value not disclosed. Audit 2026-11-04: Euronews frames scale as hundreds of teachers. Not upgraded: both sources are S3 with no S1/S2."
     },
     {
       "id": "ISL-010",
@@ -418,7 +434,18 @@
       "result": "coded"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [
+        "ISL-003",
+        "ISL-004",
+        "ISL-009"
+      ],
+      "note": "Weekly audit: source verification and SPEC read-through; 3 findings corrected or annotated."
+    }
+  ],
   "research_gaps": [
     "Is Nova's 5G RAN/core still Huawei, and did Sýn (Vodafone Iceland) adopt Huawei or another vendor after 2020 testing? Any swap-out since?",
     "Did Iceland adopt a 5G/electronic-communications security law (c. 2021) restricting high-risk vendors? One search found no Icelandic text.",

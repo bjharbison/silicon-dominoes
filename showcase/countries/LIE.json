@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "LIE",
   "name": "Liechtenstein",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T13:18:33Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -150,7 +150,14 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [],
+      "note": "Weekly audit: source verification and SPEC read-through; no changes needed."
+    }
+  ],
   "research_gaps": [
     "Which vendor and model power the government's Libot chatbot, and where is it hosted?",
     "Do Swisscom and Salt still run Huawei equipment in their Liechtenstein networks in 2026, and in which element (RAN, core, transport)?",

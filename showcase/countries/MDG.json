@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "MDG",
   "name": "Madagascar",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T17:19:02Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -22,7 +22,7 @@
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
-      "date": "2022-08",
+      "date": "2022-08-17",
       "still_current": null,
       "summary": "Huawei was technical partner for the Exim Bank of China-financed MRTM project (agreed Dec 2019, launched 2020), building government fibre and LTE networks, inter-ministry links and secure 4G radios; cabinet recorded completion in August 2022.",
       "announced_value_usd": 47200000,
@@ -63,7 +63,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Huawei as equipment vendor sets pole prc. OSIRIS 2022 is a republication of L'Express, not independent; Ecofin 2019 covers the China framework agreement but names no vendor; Midi 2023 names Huawei for the data centre only. No S1/S2 source opened, so not corroborated. USD 47.2m is the announced whole-project figure (L'Express also gives 179.5bn ariary, inconsistent); recorded once here as bundle anchor to avoid double counting.",
+      "analyst_inference": "Huawei as equipment vendor sets pole prc. OSIRIS 2022 is a republication of L'Express, not independent; Ecofin 2019 covers the China framework agreement but names no vendor; Midi 2023 names Huawei for the data centre only. No S1/S2 source opened, so not corroborated. USD 47.2m is the announced whole-project figure (L'Express also gives 179.5bn ariary, inconsistent); recorded once here as bundle anchor to avoid double counting. Audit 2026-11-04: Cabinet approved completion on 17 Aug 2022; the page gives two inconsistent values (US$47.2m and MGA 179.5bn).",
       "bundle_id": "MDG-B1"
     },
     {
@@ -165,7 +165,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Vendor attributed to Huawei because L'Express names Huawei as MRTM technical partner; the 2023 and 2025 pieces do not name a camera vendor, so camera brand (Huawei vs Hikvision/Dahua) is unconfirmed. still_current true: April 2025 reporting describes the cameras in active police use. Scale subnational (Antananarivo-centred). No S1/S2 source, so not corroborated.",
+      "analyst_inference": "Vendor attributed to Huawei because L'Express names Huawei as MRTM technical partner; the 2023 and 2025 pieces do not name a camera vendor, so camera brand (Huawei vs Hikvision/Dahua) is unconfirmed. still_current true: April 2025 reporting describes the cameras in active police use. Scale subnational (Antananarivo-centred). No S1/S2 source, so not corroborated. Audit 2026-11-04: OSIRIS (2025) cites 1,200 cameras installed in 2024; it does not mention a link to the government data centre, MRTM or Huawei.",
       "bundle_id": "MDG-B1"
     },
     {
@@ -216,7 +216,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Ericsson (Sweden) is the RAN and core vendor, so pole third. The two opened S2 reports cover successive contracts (2019, 2023) of one continuing vendor relationship; coded as one finding and treated as corroborating Ericsson's role. Contract values undisclosed. Ericsson 2020 5G launch release seen in search only. Whether any Huawei kit remains in Telma's network not established."
+      "analyst_inference": "Ericsson (Sweden) is the RAN and core vendor, so pole third. The two opened S2 reports cover successive contracts (2019, 2023) of one continuing vendor relationship; coded as one finding and treated as corroborating Ericsson's role. Contract values undisclosed. Ericsson 2020 5G launch release seen in search only. Whether any Huawei kit remains in Telma's network not established. Audit 2026-11-04: No value, term or signing date on the page read; the 2019 deal was not re-checked."
     },
     {
       "id": "MDG-005",
@@ -318,7 +318,18 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [
+        "MDG-001",
+        "MDG-003",
+        "MDG-004"
+      ],
+      "note": "Weekly audit: source verification and SPEC read-through; 3 findings corrected or annotated."
+    }
+  ],
   "research_gaps": [
     "Camera vendor for the Antananarivo police surveillance network (Huawei, Hikvision or Dahua) is not named in opened sources; check MRTM procurement records.",
     "Is the MRTM/central government data centre operational, who operates it, and does Huawei retain remote access? 2022 and 2023 reports conflict on status.",

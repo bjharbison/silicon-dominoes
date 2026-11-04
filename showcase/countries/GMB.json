@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "GMB",
   "name": "Gambia",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T05:19:18Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -66,7 +66,7 @@
       "reversal_reason": null,
       "date": "2023-10-25",
       "still_current": null,
-      "summary": "Gamtel signed a partnership with Huawei to modernise and extend its core network backbone, with Huawei deploying seven DWDM units and OLTs to raise capacity; no value or financing was disclosed.",
+      "summary": "Gamtel signed a partnership with Huawei to modernise and extend its core network backbone, with Huawei deploying DWDM and OLT equipment (seven units in total) to raise capacity; no value or financing was disclosed.",
       "announced_value_usd": null,
       "verified_value_usd": null,
       "sources": [
@@ -97,7 +97,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Tier 3 is a reviewer call: a signed agreement with named equipment scope but no value; could be tier 2 if it is a framework only. Deployment status not confirmed."
+      "analyst_inference": "Tier 3 is a reviewer call: a signed agreement with named equipment scope but no value; could be tier 2 if it is a framework only. Deployment status not confirmed. Audit 2026-11-04: Developing Telecoms gives \"seven DWDMs and OLTs\" as one combined figure."
     },
     {
       "id": "GMB-003",
@@ -139,7 +139,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Sources call Huawei QCell's technology partner/technical support rather than explicitly the RAN supplier; inferred vendor. Tier 4 not 5 because coverage was limited to a few Banjul-area sites at launch. QCell's parent QGroup describes Huawei as a 17-year partner (The Point, 2026)."
+      "analyst_inference": "Sources call Huawei QCell's technology partner/technical support rather than explicitly the RAN supplier; inferred vendor. Tier 4 not 5 because coverage was limited to a few Banjul-area sites at launch. QCell's parent QGroup describes Huawei as a 17-year partner (The Point, 2026). Audit 2026-11-04: QCell market share is 28% per Ecofin, about 24% per Connecting Africa."
     },
     {
       "id": "GMB-004",
@@ -173,7 +173,7 @@
       ],
       "corroborated": false,
       "confidence": "medium",
-      "analyst_inference": "Single opened S1 source; the statement is broad and does not distinguish radio, core or transmission equipment. Operator list taken from Ecofin's citation of regulator PURA market shares. Overlaps GMB-001 to GMB-003; read as evidence of Huawei incumbency across operators."
+      "analyst_inference": "Single opened S1 source; the statement is broad and does not distinguish radio, core or transmission equipment. Operator list taken from Ecofin's citation of regulator PURA market shares. Overlaps GMB-001 to GMB-003; read as evidence of Huawei incumbency across operators. Audit 2026-11-04: trade.gov guide last published Aug 2022; may be stale."
     },
     {
       "id": "GMB-005",
@@ -275,7 +275,18 @@
       "null_reason": "no AI- or data-centre-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [
+        "GMB-002",
+        "GMB-003",
+        "GMB-004"
+      ],
+      "note": "Weekly audit: source verification and SPEC read-through; 3 findings corrected or annotated."
+    }
+  ],
   "research_gaps": [
     "Second submarine cable (World Bank WARDIP, ~US$30-35m, Gambia–Guinea MoU April 2024): has a supplier been selected and on what terms (BOT)? Not coded because no vendor is named.",
     "Africell (about 63% share) radio/core vendor not established; trade.gov claim of Huawei across all four operators needs operator-level confirmation.",

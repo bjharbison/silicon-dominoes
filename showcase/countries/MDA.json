@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "MDA",
   "name": "Moldova",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T13:19:13Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -104,8 +104,8 @@
         }
       ],
       "corroborated": false,
-      "confidence": "medium",
-      "analyst_inference": "Both ZSE notices show publication '09/03/2016' (day/month order ambiguous), so date coded as 2016. Evertiq (2008) covers an earlier, smaller Ericsson deal with the same operator (about EUR 600k, AXE modernisation), showing a longer relationship but not corroborating the 2016 contract. HRK value not converted. Transnistria is outside Chisinau's control, hence subnational; vendor for the Moldovan-controlled operators Orange Moldova and Moldcell not established. Pre-2020; still_current unverified."
+      "confidence": "low",
+      "analyst_inference": "Both ZSE notices show publication '09/03/2016' (day/month order ambiguous), so date coded as 2016. Evertiq (2008) covers an earlier, smaller Ericsson deal with the same operator (about EUR 600k, AXE modernisation), showing a longer relationship but not corroborating the 2016 contract. HRK value not converted. Transnistria is outside Chisinau's control, hence subnational; vendor for the Moldovan-controlled operators Orange Moldova and Moldcell not established. Pre-2020; still_current unverified. Audit 2026-11-04: Confidence -> low: tier >=3, not corroborated, more than one opened source, so the single-S1 exception in SPEC §3 does not apply literally (see rule problem in the audit report)."
     },
     {
       "id": "MDA-003",
@@ -189,7 +189,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Coded S4 because RFE/RL is US-government funded (state-affiliated under SPEC); a reviewer may regrade to S3. Underlying data is the public procurement portal, not opened here. Tier 3 for procurement awards; many cameras are presumably operating but no system-level integration was documented. Finding date is the end of the procurement window; article date not captured. No removal decision found."
+      "analyst_inference": "Coded S4 because RFE/RL is US-government funded (state-affiliated under SPEC); a reviewer may regrade to S3. Underlying data is the public procurement portal, not opened here. Tier 3 for procurement awards; many cameras are presumably operating but no system-level integration was documented. Finding date is the end of the procurement window; article date not captured. No removal decision found. Audit 2026-11-04: Not checked: the cited RFE/RL page did not surface in the checker's searches."
     },
     {
       "id": "MDA-005",
@@ -230,8 +230,8 @@
         }
       ],
       "corroborated": false,
-      "confidence": "medium",
-      "analyst_inference": "Owner-operator is a Moldovan state body, so domestic. No foreign vendor, builder or financier named; underlying server/storage vendors unknown. Tier 4 chosen conservatively: platform is operating (consolidation under way since Decisions 414/2018 and 823/2020) but migration is incomplete. Both sources are government, so not corroborated; still_current true from the 2026 draft and a 2024 MCloud decommissioning entry."
+      "confidence": "low",
+      "analyst_inference": "Owner-operator is a Moldovan state body, so domestic. No foreign vendor, builder or financier named; underlying server/storage vendors unknown. Tier 4 chosen conservatively: platform is operating (consolidation under way since Decisions 414/2018 and 823/2020) but migration is incomplete. Both sources are government, so not corroborated; still_current true from the 2026 draft and a 2024 MCloud decommissioning entry. Audit 2026-11-04: Not reached by the checker within the search budget. Confidence -> low: tier >=3, not corroborated, more than one opened source, so the single-S1 exception in SPEC §3 does not apply literally (see rule problem in the audit report)."
     }
   ],
   "layers_searched": {
@@ -257,7 +257,18 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [
+        "MDA-002",
+        "MDA-004",
+        "MDA-005"
+      ],
+      "note": "Weekly audit: source verification and SPEC read-through; 3 findings corrected or annotated."
+    }
+  ],
   "research_gaps": [
     "Radio/core vendors of Orange Moldova and Moldcell (4G and the 2024-25 5G rollout after ANRCETI's October 2024 multiband auction) not found; does Moldtelecom still run Huawei kit?",
     "Does Moldova's new electronic communications law or 2023 cybersecurity law contain a high-risk-vendor (EU 5G Toolbox) mechanism, and has any Huawei/ZTE exclusion been applied? Not found in 4 network searches.",

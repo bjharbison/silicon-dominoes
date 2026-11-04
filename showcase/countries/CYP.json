@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "CYP",
   "name": "Cyprus",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T05:19:48Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -182,7 +182,7 @@
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
-      "date": "2025-12-12",
+      "date": "2025-10-17",
       "still_current": null,
       "summary": "Tenstorrent signed a strategic MoU with Cyprus's Research and Innovation Foundation to set up a national AI innovation hub, sovereign compute on open hardware, and skills and semiconductor programmes. No value or hardware quantities disclosed.",
       "announced_value_usd": null,
@@ -195,11 +195,19 @@
           "date": "2025-12-12",
           "retrieved_at": "2026-10-25T05:18:30Z",
           "opened": true
+        },
+        {
+          "url": "https://www.research.org.cy/en/the-research-and-innovation-foundation-signs-strategic-mou-with-ai-hardware-leader-tenstorrent/",
+          "publisher": "Research and Innovation Foundation (Cyprus)",
+          "source_tier": "S1",
+          "date": "2025-10-20",
+          "retrieved_at": "2026-11-04T12:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Pole null: Tenstorrent's controller jurisdiction (Canadian origin, substantial US presence) not established in this run; reviewer to set us or third. Single S4 corporate release; tier 1 MoU."
+      "analyst_inference": "Pole null: Tenstorrent's controller jurisdiction (Canadian origin, substantial US presence) not established in this run; reviewer to set us or third. Single S4 corporate release; tier 1 MoU. Audit 2026-11-04: RIF's own release says the MoU was signed 17 Oct 2025; 12 Dec 2025 is the date of the vendor newsroom post."
     },
     {
       "id": "CYP-006",
@@ -315,7 +323,16 @@
       "null_reason": "no AI- or data-centre-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [
+        "CYP-005"
+      ],
+      "note": "Weekly audit: source verification and SPEC read-through; 1 findings corrected or annotated."
+    }
+  ],
   "research_gaps": [
     "Radio/core vendors for Cyta (Cytamobile-Vodafone) and PrimeTel networks not established in three searches.",
     "Does Epic still use Huawei RAN/core in 2026, and has Cyprus adopted any national law or decision restricting high-risk 5G vendors (as distinct from the EU toolbox)?",

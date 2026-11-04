@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "BGR",
   "name": "Bulgaria",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T01:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -327,14 +327,35 @@
     }
   ],
   "layers_searched": {
-    "networks": {"result": "coded"},
-    "facilities": {"result": "coded"},
-    "silicon": {"result": "coded"},
-    "models": {"result": "coded"},
-    "applications": {"result": "null", "null_reason": "no dedicated search; no safe-city or surveillance procurement surfaced in network, AI-factory or model searches"},
-    "power": {"result": "not_searched", "null_reason": "only the 2020 US-Bulgaria civil nuclear MOU surfaced, which is not AI- or data-centre-specific"}
+    "networks": {
+      "result": "coded"
+    },
+    "facilities": {
+      "result": "coded"
+    },
+    "silicon": {
+      "result": "coded"
+    },
+    "models": {
+      "result": "coded"
+    },
+    "applications": {
+      "result": "null",
+      "null_reason": "no dedicated search; no safe-city or surveillance procurement surfaced in network, AI-factory or model searches"
+    },
+    "power": {
+      "result": "not_searched",
+      "null_reason": "only the 2020 US-Bulgaria civil nuclear MOU surfaced, which is not AI- or data-centre-specific"
+    }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [],
+      "note": "Weekly audit: source verification and SPEC read-through; no changes needed."
+    }
+  ],
   "research_gaps": [
     "Current RAN/core vendors of Yettel Bulgaria and Vivacom for 4G/5G: is Huawei still in Yettel's network after the 2014 Globul award?",
     "Who wins the Discoverer++ tender (closed 16 Oct 2026) and with which accelerators (NVIDIA vs other)?",

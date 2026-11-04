@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "HRV",
   "name": "Croatia",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T09:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -65,7 +65,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2024-01-23",
-      "still_current": null,
+      "still_current": true,
       "summary": "Hrvatski Telekom extended Ericsson Nikola Tesla's role as exclusive supplier of its mobile radio access network through end-2027, continuing deployment of Ericsson 5G radio products begun in 2018.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -81,7 +81,7 @@
       ],
       "corroborated": false,
       "confidence": "medium",
-      "analyst_inference": "Single opened S1 (operator press release), so medium. Ericsson is Swedish, so pole third. Value undisclosed. Core vendor separately reported as Ericsson dual-mode 5G Core (search snippet only, not opened, not coded)."
+      "analyst_inference": "Single opened S1 (operator press release), so medium. Ericsson is Swedish, so pole third. Value undisclosed. Core vendor separately reported as Ericsson dual-mode 5G Core (search snippet only, not opened, not coded). Audit 2026-11-04: Contract runs to end-2027."
     },
     {
       "id": "HRV-003",
@@ -241,7 +241,16 @@
       "null_reason": "only AI-tied power evidence is the solar and battery component of the Pantheon AI announcement (HRV-004), not coded separately"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [
+        "HRV-002"
+      ],
+      "note": "Weekly audit: source verification and SPEC read-through; 1 findings corrected or annotated."
+    }
+  ],
   "research_gaps": [
     "Radio and core vendor for Telemach Hrvatska (United Group) after its 2022 replacement of about 1,200 base stations; not named in opened sources.",
     "Did A1 Hrvatska renew its RAN deal with Ericsson Nikola Tesla after end-2023, or switch vendor?",

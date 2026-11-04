@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "BHS",
   "name": "Bahamas",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T01:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -24,7 +24,7 @@
       "reversal_reason": null,
       "date": "2019-01",
       "still_current": null,
-      "summary": "Government signed a US$1.9m phased contract with US-based ShotSpotter in January 2019 for gunshot-detection sensors and expanded police CCTV; by 2023 ShotSpotter sensors fed the RBPF Real-Time Crime Center in Nassau.",
+      "summary": "Government signed a US$1.9m phased contract with US-based ShotSpotter in January 2019 for gunshot-detection sensors and expanded police CCTV; by 2023 gunshot detection was integrated into the expanded Nassau system.",
       "announced_value_usd": 1900000,
       "verified_value_usd": null,
       "sources": [
@@ -55,7 +55,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Tier 5 because the 2023 trade article describes ShotSpotter sensors operating within the crime centre; an unopened Eyewitness News headline says the technology is being upgraded, suggesting it is still in use, but still_current left null. Scale subnational (New Providence/Nassau). The 2019 article does not say whether the US$1.9m covers the 508 additional cameras or only ShotSpotter."
+      "analyst_inference": "Tier 5 because the 2023 trade article describes ShotSpotter sensors operating within the crime centre; an unopened Eyewitness News headline says the technology is being upgraded, suggesting it is still in use, but still_current left null. Scale subnational (New Providence/Nassau). The 2019 article does not say whether the US$1.9m covers the 508 additional cameras or only ShotSpotter. Audit 2026-11-04: Eyewitness News gives no calendar date (January 2019 rests on a Tribune242 URL). The checker read the signing as tier 3; tier 5 kept on the 2023 operating evidence (judgment call in the audit report)."
     },
     {
       "id": "BHS-002",
@@ -85,11 +85,19 @@
           "date": "2023-07-12",
           "retrieved_at": "2026-10-25T01:19:10Z",
           "opened": true
+        },
+        {
+          "url": "https://www.ventasdeseguridad.com/en/2023102023729/articles/end-user/bahamas-enjoys-state-of-the-art-security.html",
+          "publisher": "Ventas de Seguridad",
+          "source_tier": "S2",
+          "date": "2023-10-20",
+          "retrieved_at": "2026-11-04T12:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Pole third is analyst inference: the article gives no vendor nationalities; Milestone (Denmark), Axis (Sweden) and BriefCam (Israel-founded) are understood to be Canon (Japan) group companies. Cisco fibre components (US) and Rasilient servers (US) are minor parts not separately coded. Single opened trade source, possibly vendor-supplied case study; no PRC vendor named."
+      "analyst_inference": "Pole third is analyst inference: the article gives no vendor nationalities; Milestone (Denmark), Axis (Sweden) and BriefCam (Israel-founded) are understood to be Canon (Japan) group companies. Cisco fibre components (US) and Rasilient servers (US) are minor parts not separately coded. Single opened trade source, possibly vendor-supplied case study; no PRC vendor named. Audit 2026-11-04: The cited page now shows a verification screen; Ventas de Seguridad carries the same article and supports every element (same origin, not independent)."
     },
     {
       "id": "BHS-003",
@@ -150,7 +158,17 @@
       "null_reason": "no AI- or data-centre-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [
+        "BHS-001",
+        "BHS-002"
+      ],
+      "note": "Weekly audit: source verification and SPEC read-through; 2 findings corrected or annotated."
+    }
+  ],
   "research_gaps": [
     "Radio and core network vendors of BTC (Liberty Latin America-controlled) and Aliv (Cable Bahamas) are not established; does the 2020 Ericsson LLA mobile-core deal cover BTC?",
     "What exactly was signed with IDCA/Aton Path/AEB/BTSL in July 2026, who would own and operate any data centre, and where? A Tribune headline reports the minister as cautious on large AI data centres (not opened).",

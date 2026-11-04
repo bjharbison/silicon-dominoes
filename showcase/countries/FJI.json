@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "FJI",
   "name": "Fiji",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T05:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -114,7 +114,7 @@
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
-      "date": "2025-01-28",
+      "date": "2025-01-27",
       "still_current": null,
       "summary": "Google's Bulikula and Tabua subsea cables, part of its South/Central Pacific Connect programme, landed at FINTEL's Vatuwaqa station in Suva in January 2025, with FINTEL providing landing facilities and cable management.",
       "announced_value_usd": null,
@@ -139,7 +139,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Pole us: Google owns the systems; the cable manufacturer is not named, so the equipment-vendor rule cannot be applied and owner control is used instead; reviewer call. Tier 4 (landed, not confirmed in service). DCD 2023 covers the Tabua announcement only."
+      "analyst_inference": "Pole us: Google owns the systems; the cable manufacturer is not named, so the equipment-vendor rule cannot be applied and owner control is used instead; reviewer call. Tier 4 (landed, not confirmed in service). DCD 2023 covers the Tabua announcement only. Audit 2026-11-04: Fiji Government gives the landing as 27 Jan 2025; programme named Pacific Connect."
     },
     {
       "id": "FJI-004",
@@ -159,7 +159,7 @@
       "date": "2024-08-20",
       "still_current": null,
       "summary": "Fiji's Deputy Prime Minister said Google would invest about US$200 million in a data centre in Fiji alongside new international cables; no location, specification or timeline was given.",
-      "announced_value_usd": 200000000,
+      "announced_value_usd": 89400000,
       "verified_value_usd": null,
       "sources": [
         {
@@ -169,11 +169,19 @@
           "date": "2024-08-20",
           "retrieved_at": "2026-10-25T05:19:20Z",
           "opened": true
+        },
+        {
+          "url": "https://datacenterdynamics.com/en/news/google-to-build-200-million-data-center-in-fiji",
+          "publisher": "DatacenterDynamics",
+          "source_tier": "S2",
+          "date": null,
+          "retrieved_at": "2026-11-04T12:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Tier 1: a ministerial statement relayed from a fijivillage interview, with no confirmation from Google in the sources seen. Pole us assumes Google would own and operate the facility."
+      "analyst_inference": "Tier 1: a ministerial statement relayed from a fijivillage interview, with no confirmation from Google in the sources seen. Pole us assumes Google would own and operate the facility. Audit 2026-11-04: DCD reports FJ$200m (about US$89.4m as converted by DCD), not US$200m; W.Media gives no currency. Google made no statement on the pages read."
     },
     {
       "id": "FJI-005",
@@ -220,12 +228,12 @@
       "base_model": null,
       "base_model_pole": null,
       "scale": "subnational",
-      "instrument_tier": 5,
+      "instrument_tier": 4,
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2025-05-21",
-      "still_current": null,
+      "still_current": true,
       "summary": "Under its Safe City Project, Fiji Police contracted Telecom Fiji for fibre and CCTV along the Suva–Nausori corridor, with feeds monitored at police command centres; by August 2026, 97 of 230 planned cameras were working, and facial recognition was planned.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -257,7 +265,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Pole null: no source names the camera, analytics or facial-recognition vendor. Telecom Fiji (state-linked, domestic) is the integrator and connectivity supplier, not documented as the equipment vendor. Tier 5 for the partial operation in Suva. Not corroborated because there is no S1/S2 source (Telecom Fiji's own release counted as S4)."
+      "analyst_inference": "Pole null: no source names the camera, analytics or facial-recognition vendor. Telecom Fiji (state-linked, domestic) is the integrator and connectivity supplier, not documented as the equipment vendor. Tier 5 for the partial operation in Suva. Not corroborated because there is no S1/S2 source (Telecom Fiji's own release counted as S4). Audit 2026-11-04: FBC (19 Aug 2026): 97 of 230 planned cameras working, a partial roll-out, so tier 5 -> 4."
     }
   ],
   "layers_searched": {
@@ -283,7 +291,18 @@
       "null_reason": "no AI- or data-centre-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [
+        "FJI-003",
+        "FJI-004",
+        "FJI-006"
+      ],
+      "note": "Weekly audit: source verification and SPEC read-through; 3 findings corrected or annotated."
+    }
+  ],
   "research_gaps": [
     "Radio and core vendors for Vodafone Fiji (ATH), which invested over US$100m in 5G; no source named a vendor.",
     "Has Digicel Fiji's Huawei 3G/4G kit been replaced by Nokia, and is any Huawei core still in place?",

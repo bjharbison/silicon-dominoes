@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "BFA",
   "name": "Burkina Faso",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T21:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -22,7 +22,7 @@
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
-      "date": "2021-07-08",
+      "date": "2025-04",
       "still_current": true,
       "summary": "Smart Burkina: Huawei and CITCC installed a city video-surveillance and security-radio system with over 900 cameras at 300+ sites in Ouagadougou and Bobo-Dioulasso, financed by a China Eximbank concessional loan; phase 1 ended April 2025.",
       "announced_value_usd": 94000000,
@@ -79,7 +79,7 @@
       ],
       "corroborated": true,
       "confidence": "high",
-      "analyst_inference": "Pole prc: Huawei is the equipment vendor. Launch date 2021-07-08; loan signed 2020-09-29 per AidData. Tier 5 because the January 2026 government note reports a 900+ camera network and phase 1 finished (88.71% physical execution at 30 April 2025); APA reports real-time surveillance operational from April 2025 but names no vendor, so linking it to Smart Burkina is inference. US$94m is Ecofin's conversion of CFA 52bn; AidData gives the contract as about US$80m. Phase 2 (AI predictive analytics, automated fines) is still under financing negotiation. AidData coded S2 as a specialist research dataset.",
+      "analyst_inference": "Pole prc: Huawei is the equipment vendor. Launch date 2021-07-08; loan signed 2020-09-29 per AidData. Tier 5 because the January 2026 government note reports a 900+ camera network and phase 1 finished (88.71% physical execution at 30 April 2025); APA reports real-time surveillance operational from April 2025 but names no vendor, so linking it to Smart Burkina is inference. US$94m is Ecofin's conversion of CFA 52bn; AidData gives the contract as about US$80m. Phase 2 (AI predictive analytics, automated fines) is still under financing negotiation. AidData coded S2 as a specialist research dataset. Audit 2026-11-04: Date moved from the 2021 launch to the April 2025 end of phase 1 (gov.bf, Jan 2026), the operational event coded at tier 5. Value differs by source: Ecofin US$94m, AidData ~US$90.6m.",
       "bundle_id": "BFA-B1"
     },
     {
@@ -151,7 +151,7 @@
       "date": "2017-12-10",
       "still_current": null,
       "summary": "Huawei began building phase one of Burkina Faso's 2,001 km national fibre backbone in December 2017, under French supervisor Tactis, funded by a 12-year Bank of China/BNP Paribas loan; phase one cost about CFA 50bn.",
-      "announced_value_usd": 180000000,
+      "announced_value_usd": 90000000,
       "verified_value_usd": null,
       "sources": [
         {
@@ -173,7 +173,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "US$180m is ITWeb's estimate for the full backbone (CFA 100bn); phase one about US$90m. Pre-2020; completion and current operation not confirmed. A 2014 CIO Mag piece described a larger 5,000 km Huawei backbone at CFA 120bn, so scope changed over time. Both sources may derive from one release."
+      "analyst_inference": "US$180m is ITWeb's estimate for the full backbone (CFA 100bn); phase one about US$90m. Pre-2020; completion and current operation not confirmed. A 2014 CIO Mag piece described a larger 5,000 km Huawei backbone at CFA 120bn, so scope changed over time. Both sources may derive from one release. Audit 2026-11-04: US$180m (FCFA 100bn) covers both phases; ITWeb gives phase one as FCFA 50bn, about US$90m, so the value for this phase-one event is set to US$90m as converted by the source."
     },
     {
       "id": "BFA-004",
@@ -224,7 +224,7 @@
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
-      "date": "2015-09-17",
+      "date": "2015-11-12",
       "still_current": null,
       "summary": "Works began in September 2015 on the G-Cloud government cloud: eight nodes in six localities with servers, storage and e-trust services, linked by 741 km of fibre, delivered by Alcatel-Lucent and partly Danish-financed; CFA 36bn, 27-month schedule.",
       "announced_value_usd": null,
@@ -245,11 +245,19 @@
           "date": "2014-10-09",
           "retrieved_at": "2026-10-24T21:20:00Z",
           "opened": true
+        },
+        {
+          "url": "https://burkina24.com/?p=98090",
+          "publisher": "Burkina24",
+          "source_tier": "S3",
+          "date": "2015-11-11",
+          "retrieved_at": "2026-11-04T12:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Equipment vendor Alcatel-Lucent (French, absorbed by Finnish Nokia in 2016), so third. Cost given as CFA 47bn in 2014 and CFA 36bn in 2015; not converted. Layer networks because fibre and network nodes dominate, though it is also a government cloud. Pre-2020; completion and current status not confirmed; the 2026 modular data centres are labelled 'Cloud gouvernemental' and may be its successor."
+      "analyst_inference": "Equipment vendor Alcatel-Lucent (French, absorbed by Finnish Nokia in 2016), so third. Cost given as CFA 47bn in 2014 and CFA 36bn in 2015; not converted. Layer networks because fibre and network nodes dominate, though it is also a government cloud. Pre-2020; completion and current status not confirmed; the 2026 modular data centres are labelled 'Cloud gouvernemental' and may be its successor. Audit 2026-11-04: Launch planned for 17 Sep 2015 was postponed by the coup and held on 12 Nov 2015 (Burkina24)."
     },
     {
       "id": "BFA-006",
@@ -267,7 +275,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2026-01-23",
-      "still_current": null,
+      "still_current": true,
       "summary": "The prime minister inaugurated two modular government-cloud data centres in Ouagadougou (3,000 TB storage, 28,800 CPU cores, 7,000+ VMs, about CFA 15bn) under a 'zero data abroad' repatriation policy; a larger national data centre is planned for 2028.",
       "announced_value_usd": 28600000,
       "verified_value_usd": null,
@@ -299,7 +307,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "State-owned and operated, so domestic. Equipment vendor, builder and financier not named in any source, so those stay null; under the equipment rule the IT-equipment vendor could warrant a separate finding. US$28.6m is Afrique IT News's own conversion. Afrique IT News coded S2 as specialist tech press; if a reviewer treats it as S3 this falls to uncorroborated/low."
+      "analyst_inference": "State-owned and operated, so domestic. Equipment vendor, builder and financier not named in any source, so those stay null; under the equipment rule the IT-equipment vendor could warrant a separate finding. US$28.6m is Afrique IT News's own conversion. Afrique IT News coded S2 as specialist tech press; if a reviewer treats it as S3 this falls to uncorroborated/low. Audit 2026-11-04: Inaugurated Jan 2026 and referred to as operating in 2026 coverage. The APA source would not load."
     }
   ],
   "layers_searched": {
@@ -325,7 +333,19 @@
       "null_reason": "Rosatom nuclear-plant agreements (2023 MOU, 2025 accord) surfaced but are not AI- or data-centre-specific"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [
+        "BFA-001",
+        "BFA-003",
+        "BFA-005",
+        "BFA-006"
+      ],
+      "note": "Weekly audit: source verification and SPEC read-through; 4 findings corrected or annotated."
+    }
+  ],
   "research_gaps": [
     "Radio/core vendors of Orange Burkina, Moov Africa Burkina (Maroc Telecom) and Telecel Faso were not established; one search and the Orange 4G launch article named none.",
     "Who supplied the IT equipment and built the two January 2026 modular government data centres, and who is contracted for the planned 2028 national data centre?",

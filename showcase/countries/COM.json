@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "COM",
   "name": "Comoros",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T01:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -64,7 +64,7 @@
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
-      "date": "2017-01-09",
+      "date": "2017-01-15",
       "still_current": null,
       "summary": "Phase 1 of the national fibre backbone, China Eximbank-financed from 2010, delivered the 260 km Avassa inter-island submarine cable and the FLY-LION3 Mayotte–Anjouan link, built by Huawei Marine and Hengtong for Comores Télécom; completed January 2017.",
       "announced_value_usd": 31760000,
@@ -89,7 +89,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Cable/equipment vendor Huawei Marine (now HMN Tech), so prc. Loan signed December 2010; US$31.76m is AidData's face-value conversion of RMB 215m. Pre-2020 by completion date; current operation not confirmed by this run, though nothing suggests decommissioning. Comores Télécom reportedly also owns other cables on the same route."
+      "analyst_inference": "Cable/equipment vendor Huawei Marine (now HMN Tech), so prc. Loan signed December 2010; US$31.76m is AidData's face-value conversion of RMB 215m. Pre-2020 by completion date; current operation not confirmed by this run, though nothing suggests decommissioning. Comores Télécom reportedly also owns other cables on the same route. Audit 2026-11-04: AidData gives delivery on 15 Jan 2017."
     },
     {
       "id": "COM-003",
@@ -184,7 +184,16 @@
       "null_reason": "no AI- or data-centre-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [
+        "COM-002"
+      ],
+      "note": "Weekly audit: source verification and SPEC read-through; 1 findings corrected or annotated."
+    }
+  ],
   "research_gaps": [
     "Radio/core and 5G vendor of Yas Comores (AXIAN; 5G launched Moroni 2025, IFC EUR 25m loan June 2025) not named in the operator release or Ecofin.",
     "Who will build, equip and operate (PPP) the AfDB-funded government data centre, and has construction started?",

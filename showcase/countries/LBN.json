@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "LBN",
   "name": "Lebanon",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T13:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -47,7 +47,7 @@
       ],
       "corroborated": false,
       "confidence": "medium",
-      "analyst_inference": "verified_value_usd is the sum of the two USD award amounts on the PPA award notice (8,336,441 + 1,393,935); the page's Arabic amount-in-words for lot 2 appears garbled, numeric figure used. Packet-core scope suggests Huawei supplies at least part of touch's core, not just RAN. Single opened S1 source, so medium. Tender titled 'Phase 1.2', implying earlier Huawei phases not reviewed."
+      "analyst_inference": "verified_value_usd is the sum of the two USD award amounts on the PPA award notice (8,336,441 + 1,393,935); the page's Arabic amount-in-words for lot 2 appears garbled, numeric figure used. Packet-core scope suggests Huawei supplies at least part of touch's core, not just RAN. Single opened S1 source, so medium. Tender titled 'Phase 1.2', implying earlier Huawei phases not reviewed. Audit 2026-11-04: PPA pages confirm a direct agreement for \"Huawei Phase 1.2 EOS Network Upgrades\" published 25 Jun 2025; the value is marked confidential there, and the split, July signing and Aug 2026 end date were not on pages read."
     },
     {
       "id": "LBN-002",
@@ -191,7 +191,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2025-09-11",
-      "still_current": null,
+      "still_current": true,
       "summary": "Lebanon's cabinet licensed Starlink Lebanon to provide satellite internet, initially for businesses, over lobbying by state providers; scope widened in March 2026, but the regulator said in mid-2026 service had not commercially launched.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -223,7 +223,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Tier 4 as licence issued; not tier 5 because no commercial launch as of mid-2026 per SMEX (advocacy NGO, coded S4). New Arab relays Lebanon's state agency NNA (not PRC media). Only one opened S1-S3 source, so low."
+      "analyst_inference": "Tier 4 as licence issued; not tier 5 because no commercial launch as of mid-2026 per SMEX (advocacy NGO, coded S4). New Arab relays Lebanon's state agency NNA (not PRC media). Only one opened S1-S3 source, so low. Audit 2026-11-04: SMEX (Aug 2026): 5 Mar 2026 decree widened eligibility; regulator says Starlink has not yet launched commercially."
     },
     {
       "id": "LBN-006",
@@ -284,7 +284,17 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [
+        "LBN-001",
+        "LBN-005"
+      ],
+      "note": "Weekly audit: source verification and SPEC read-through; 2 findings corrected or annotated."
+    }
+  ],
   "research_gaps": [
     "Who supplies Alfa's RAN and core today (2025 three-year 80% modernisation and 5G)? Ericsson/Nokia status since 2018 unconfirmed.",
     "Earlier phases of touch's Huawei 'EOS Network Upgrades' and whether Huawei supplies touch's full packet core; check further PPA notices.",

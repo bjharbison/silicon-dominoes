@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "LUX",
   "name": "Luxembourg",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T13:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -22,7 +22,7 @@
       "reversal": true,
       "reversal_of": "Huawei radio access network at Proximus Luxembourg",
       "reversal_reason": "commercial",
-      "date": "2020-12",
+      "date": "2020-12-15",
       "still_current": null,
       "summary": "Proximus Luxembourg, reported to run an all-Huawei radio access network, chose Nokia to replace its incumbent RAN vendor under a seven-year 5G deal announced December 2020, mirroring Proximus's Belgian swap.",
       "announced_value_usd": null,
@@ -199,7 +199,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Both opened sources relay The Record's reporting, so not independent; not corroborated. Evidences Huawei routing equipment operational in the national incumbent's network. still_current true: POST's CEO said (Paperjam, ~Sept 2026) it would not exclude a supplier without an explicit regulatory requirement. Which network segment the routers serve is not established."
+      "analyst_inference": "Both opened sources relay The Record's reporting, so not independent; not corroborated. Evidences Huawei routing equipment operational in the national incumbent's network. still_current true: POST's CEO said (Paperjam, ~Sept 2026) it would not exclude a supplier without an explicit regulatory requirement. Which network segment the routers serve is not established. Audit 2026-11-04: The \"zero-day\" label rests on anonymous sources; POST confirmed only a DoS attack exploiting undocumented behaviour."
     },
     {
       "id": "LUX-006",
@@ -249,7 +249,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Coded as a pause, not a cancellation: no source opened shows Google formally abandoning the project. Tier 3 = completed land purchase from a state-arranged sale; no construction. Reason coded commercial: the minister suspected Google's 'new strategic considerations' amid Belgian expansion; zoning and litigation also delayed it. EUR 1bn announced value not converted (no source-date rate). Status in 2025-26 not established, so still_current null."
+      "analyst_inference": "Coded as a pause, not a cancellation: no source opened shows Google formally abandoning the project. Tier 3 = completed land purchase from a state-arranged sale; no construction. Reason coded commercial: the minister suspected Google's 'new strategic considerations' amid Belgian expansion; zoning and litigation also delayed it. EUR 1bn announced value not converted (no source-date rate). Status in 2025-26 not established, so still_current null. Audit 2026-11-04: DCD (Dec 2022) supports the delay and missing permits; a Google VP told Paperjam the project is on standby, not cancelled. The 2017 land purchase and court challenge were not on pages read (an older DCD piece mentions rezoning)."
     },
     {
       "id": "LUX-007",
@@ -290,8 +290,8 @@
         }
       ],
       "corroborated": false,
-      "confidence": "medium",
-      "analyst_inference": "Accelerator vendor Nvidia sets pole us; integrator E4 (Italy) and Dell (US) noted. Luxinnovation (Dec 2024) cited 'more than 2,100' GPU accelerators at selection, versus 1,008 GPUs in the signed contract; the contract figure is used. Luxinnovation does not name the vendor, so it does not corroborate the Nvidia award; single opened S1 permits medium. EUR 80m is a budget, not a contract price; not converted."
+      "confidence": "low",
+      "analyst_inference": "Accelerator vendor Nvidia sets pole us; integrator E4 (Italy) and Dell (US) noted. Luxinnovation (Dec 2024) cited 'more than 2,100' GPU accelerators at selection, versus 1,008 GPUs in the signed contract; the contract figure is used. Luxinnovation does not name the vendor, so it does not corroborate the Nvidia award; single opened S1 permits medium. EUR 80m is a budget, not a contract price; not converted. Audit 2026-11-04: Installation sites are Bissen and Bettembourg. Earlier note calling this a single opened S1 is wrong: two S1 sources (see confidence change). Confidence -> low: tier >=3, not corroborated, more than one opened source, so the single-S1 exception in SPEC §3 does not apply literally (see rule problem in the audit report)."
     },
     {
       "id": "LUX-008",
@@ -444,7 +444,19 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [
+        "LUX-001",
+        "LUX-005",
+        "LUX-006",
+        "LUX-007"
+      ],
+      "note": "Weekly audit: source verification and SPEC read-through; 4 findings corrected or annotated."
+    }
+  ],
   "research_gaps": [
     "Has Google formally abandoned or sold back the Bissen land (state right of first refusal), and when? No 2025-26 status found.",
     "Which segment of POST Luxembourg's network uses Huawei routers, and did the ILR or government order any vendor review after the July 2025 outage?",

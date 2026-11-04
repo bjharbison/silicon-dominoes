@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "AZE",
   "name": "Azerbaijan",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T21:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -22,8 +22,8 @@
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
-      "date": "2025-12",
-      "still_current": null,
+      "date": "2025-12-08",
+      "still_current": true,
       "summary": "Deputy digital minister said AzInTelecom deployed AI infrastructure built on 32 Nvidia H200 GPUs; reporting says procurement of further GPUs to expand the centre is under way. No value disclosed.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -51,11 +51,19 @@
           "date": "2026-06-24",
           "retrieved_at": "2026-10-24T21:20:00Z",
           "opened": true
+        },
+        {
+          "url": "https://static.report.az/en/ict/nvidia-based-ai-infrastructure-launched-in-azerbaijan",
+          "publisher": "Report.az",
+          "source_tier": "S3",
+          "date": "2025-12-08",
+          "retrieved_at": "2026-11-04T12:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Pole us: Nvidia supplies the accelerators. JAMnews says Lenovo supplied the underlying server infrastructure; Lenovo's controller pole (Hong Kong/Beijing HQ) is ambiguous and not coded separately. All three opened sources are S3 (Report.az and Trend are Azerbaijani outlets generally seen as government-friendly), so no S1/S2 and not corroborated. Small (32-GPU) deployment, but it is the national AI compute facility."
+      "analyst_inference": "Pole us: Nvidia supplies the accelerators. JAMnews says Lenovo supplied the underlying server infrastructure; Lenovo's controller pole (Hong Kong/Beijing HQ) is ambiguous and not coded separately. All three opened sources are S3 (Report.az and Trend are Azerbaijani outlets generally seen as government-friendly), so no S1/S2 and not corroborated. Small (32-GPU) deployment, but it is the national AI compute facility. Audit 2026-11-04: Report.az dates the launch 8 Dec 2025; Trend (Apr 2026) reports the centre in active use. The \"further GPUs\" detail comes from Trend, not Report.az."
     },
     {
       "id": "AZE-002",
@@ -73,7 +81,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2025-12",
-      "still_current": null,
+      "still_current": true,
       "summary": "AzInTelecom set up Azerbaijan's first supercomputer centre for AI work by innovators, businesses and government projects, framed as letting state data be processed domestically under the 2025-2028 AI strategy.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -97,7 +105,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Owner-operator is state-linked AzInTelecom, so domestic. Building size, power and builder not reported. Pairs with AZE-001 (same site, silicon layer)."
+      "analyst_inference": "Owner-operator is state-linked AzInTelecom, so domestic. Building size, power and builder not reported. Pairs with AZE-001 (same site, silicon layer). Audit 2026-11-04: Trend (Apr 2026) reports active use and planned expansion."
     },
     {
       "id": "AZE-003",
@@ -274,7 +282,7 @@
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
-      "date": null,
+      "date": "2021-12-08",
       "still_current": null,
       "summary": "The digital ministry, ADA University and Huawei signed an MoU for a joint R&D centre for ICT products and Huawei-certified training of local specialists in 5G, GPON and IP technologies.",
       "announced_value_usd": null,
@@ -291,7 +299,7 @@
       ],
       "corroborated": false,
       "confidence": "medium",
-      "analyst_inference": "Signing date not stated on the page (date null). Mainly skills and R&D, not deployment; coded networks as the named technologies are network ones."
+      "analyst_inference": "Signing date not stated on the page (date null). Mainly skills and R&D, not deployment; coded networks as the named technologies are network ones. Audit 2026-11-04: Ministry page dated 8 Dec 2021; whether the R&D centre was set up is not shown."
     },
     {
       "id": "AZE-008",
@@ -342,8 +350,8 @@
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
-      "date": "2026-08",
-      "still_current": null,
+      "date": "2026-07",
+      "still_current": true,
       "summary": "Laying began on the 380 km, 400 Tbps Trans-Caspian subsea cable from Sumgait to Aktau, built by Azertelecom and Kazakhtelecom's CaspiLink JV under US-based Pioneer Consulting's supervision; commissioning targeted end-2026.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -363,11 +371,19 @@
           "date": "2025-08-06",
           "retrieved_at": "2026-10-24T21:20:00Z",
           "opened": true
+        },
+        {
+          "url": "https://subtelforum.com/trans-caspian-cable-deployment-begins/",
+          "publisher": "Submarine Telecoms Forum",
+          "source_tier": "S2",
+          "date": "2026-08-04",
+          "retrieved_at": "2026-11-04T12:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Pole null: under the v0.2 rule a cable's controller is its equipment vendor, and no source names the cable supplier or installer (no HMN Tech mention). Value and financier undisclosed. Part of the Digital Silk Way corridor; Developing Telecoms also links it to China's Digital Silk Road, which is a framing, not evidence of PRC control."
+      "analyst_inference": "Pole null: under the v0.2 rule a cable's controller is its equipment vendor, and no source names the cable supplier or installer (no HMN Tech mention). Value and financier undisclosed. Part of the Digital Silk Way corridor; Developing Telecoms also links it to China's Digital Silk Road, which is a framing, not evidence of PRC control. Audit 2026-11-04: Cable laying began late July 2026 (Trend, SubTel Forum); commissioning not yet reported."
     }
   ],
   "layers_searched": {
@@ -392,7 +408,19 @@
       "null_reason": "no AI- or data-centre-specific power evidence surfaced in other searches"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [
+        "AZE-001",
+        "AZE-002",
+        "AZE-007",
+        "AZE-009"
+      ],
+      "note": "Weekly audit: source verification and SPEC read-through; 4 findings corrected or annotated."
+    }
+  ],
   "research_gaps": [
     "Who supplied Azercell's and Bakcell's commercial 5G RAN and core (Ericsson, Nokia, Huawei, ZTE), and what does Nar (Azerfon) use?",
     "Vendor of Baku's public CCTV / 'safe city' system (Ministry of Internal Affairs) and whether it has facial recognition.",

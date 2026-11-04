@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "BDI",
   "name": "Burundi",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-24T21:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -39,7 +39,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Huawei as equipment vendor under the service contract, so prc. AidData is a research dataset compiled from official and press sources; coded S2. US$7.91m is the loan amount, not a verified contract figure. Whether Onatel's mobile network still runs this Huawei equipment was not checked; a 2017 report says it had not been upgraded since 2009-2010 (see BDI-004)."
+      "analyst_inference": "Huawei as equipment vendor under the service contract, so prc. AidData is a research dataset compiled from official and press sources; coded S2. US$7.91m is the loan amount, not a verified contract figure. Whether Onatel's mobile network still runs this Huawei equipment was not checked; a 2017 report says it had not been upgraded since 2009-2010 (see BDI-004). Audit 2026-11-04: AidData page could not be opened by the checker; value and status not re-verified."
     },
     {
       "id": "BDI-002",
@@ -93,11 +93,19 @@
           "date": "2014-10-30",
           "retrieved_at": "2026-10-24T21:20:00Z",
           "opened": true
+        },
+        {
+          "url": "https://techmoran.com/2014/11/01/burundi-commissions-the-bujumbura-metropolitan-area-network-installations/?amp=1",
+          "publisher": "TechMoran",
+          "source_tier": "S3",
+          "date": "2014-11-01",
+          "retrieved_at": "2026-11-04T12:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Huawei as builder and equipment vendor of a government network, so prc. Financing is inconsistent across sources: DCD and PC Tech say a Chinese government grant, Iwacu a Chinese loan, AidData a US$14.98m China Eximbank loan (1%, 28 years); value recorded is that loan. PC Tech coded S4 as it leans on Huawei statements. Current operation not confirmed."
+      "analyst_inference": "Huawei as builder and equipment vendor of a government network, so prc. Financing is inconsistent across sources: DCD and PC Tech say a Chinese government grant, Iwacu a Chinese loan, AidData a US$14.98m China Eximbank loan (1%, 28 years); value recorded is that loan. PC Tech coded S4 as it leans on Huawei statements. Current operation not confirmed. Audit 2026-11-04: TechMoran (Nov 2014) supports Huawei and the network; 220 km, US$14.98m and the Dec 2016 handover rest on an AidData page the checker could not open. Sources differ on loan vs grant."
     },
     {
       "id": "BDI-003",
@@ -165,7 +173,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Pole left null: the source names Huawei only as lender, not as equipment supplier. Vendor financing of this kind usually comes with Huawei equipment (analyst inference), which would make it prc. Tier 1 as a government announcement; whether the loan closed or the upgrade was delivered was not found. Pre-2020."
+      "analyst_inference": "Pole left null: the source names Huawei only as lender, not as equipment supplier. Vendor financing of this kind usually comes with Huawei equipment (analyst inference), which would make it prc. Tier 1 as a government announcement; whether the loan closed or the upgrade was delivered was not found. Pre-2020. Audit 2026-11-04: A non-citable aggregator gives the Huawei loan as BIF 30bn rather than US$30m; the currency needs a primary check."
     },
     {
       "id": "BDI-005",
@@ -226,7 +234,18 @@
       "null_reason": "no AI- or data-centre-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [
+        "BDI-001",
+        "BDI-002",
+        "BDI-004"
+      ],
+      "note": "Weekly audit: source verification and SPEC read-through; 3 findings corrected or annotated."
+    }
+  ],
   "research_gaps": [
     "RAN and core vendors of Lumitel (Viettel), Econet Leo and Onatel today; Lumitel's 2016-2018 4G rollout reporting names no equipment vendor.",
     "Was the Burundi Backbone System fibre actually built by ZTE and completed, and who maintains its equipment now? (ZTE's own release on a BBS IT agreement was not fetched.)",

@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "LBR",
   "name": "Liberia",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T13:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -89,7 +89,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Tier 4 as a licence issued. The licence was provisional for one year (to about October 2025); whether it was renewed or converted to a full licence was not checked, so still_current is null. A later Liberian Observer piece (undated) describes the LTA as still 'in talks' with Starlink on rural telephony."
+      "analyst_inference": "Tier 4 as a licence issued. The licence was provisional for one year (to about October 2025); whether it was renewed or converted to a full licence was not checked, so still_current is null. A later Liberian Observer piece (undated) describes the LTA as still 'in talks' with Starlink on rural telephony. Audit 2026-11-04: The one-year provisional licence would have expired around Oct 2025; renewal not checked."
     },
     {
       "id": "LBR-003",
@@ -233,7 +233,16 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [
+        "LBR-002"
+      ],
+      "note": "Weekly audit: source verification and SPEC read-through; 1 findings corrected or annotated."
+    }
+  ],
   "research_gaps": [
     "Radio/core vendors for Orange Liberia's and Lonestar Cell MTN's main 3G/4G networks, and LIBTELCO's national fibre backbone vendor, not established.",
     "Vendor and funder of the 2017 Monrovia Safe City cameras (LNP/LIBTELCO); AidData lists PRC-linked Liberian projects that were not reviewed.",

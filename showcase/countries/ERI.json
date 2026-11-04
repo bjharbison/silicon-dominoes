@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "ERI",
   "name": "Eritrea",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T05:19:30Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -117,7 +117,14 @@
       "null_reason": "no AI- or data-centre-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [],
+      "note": "Weekly audit: source verification and SPEC read-through; no changes needed."
+    }
+  ],
   "research_gaps": [
     "Who supplies Eritel's current radio/core network (GSM/3G expansion since 2014), and is the ZTE CDMA network from phase 1 still in service?",
     "Split of phase-2 scope between ZTE and Huawei, and the true phase-2 loan amount (AidData US$23m face value vs the US$23m that Trésor and BTW Media attribute to the 2006 loan).",

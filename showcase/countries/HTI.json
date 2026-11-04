@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "HTI",
   "name": "Haiti",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T09:19:18Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -63,7 +63,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Pole third: Viettel (Vietnamese state/military-owned) operates the network, which per SPEC makes it the controller; the RAN/core equipment vendor is not named in any opened source, so a PRC or other vendor layer underneath cannot be excluded. Ownership stakes not stated. Vietnamese outlets are state-owned, tiered S4; site/fibre figures come from them. Capacity Media article undated. still_current true: 15th anniversary marked September 2026."
+      "analyst_inference": "Pole third: Viettel (Vietnamese state/military-owned) operates the network, which per SPEC makes it the controller; the RAN/core equipment vendor is not named in any opened source, so a PRC or other vendor layer underneath cannot be excluded. Ownership stakes not stated. Vietnamese outlets are state-owned, tiered S4; site/fibre figures come from them. Capacity Media article undated. still_current true: 15th anniversary marked September 2026. Audit 2026-11-04: Le Nouvelliste (Sep 2026) confirms 15 years of Natcom operations and a 5G pilot; the state shareholding, 1,800 sites, 6,000 km fibre and 35% share were not on any page read."
     },
     {
       "id": "HTI-002",
@@ -159,7 +159,16 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [
+        "HTI-001"
+      ],
+      "note": "Weekly audit: source verification and SPEC read-through; 1 findings corrected or annotated."
+    }
+  ],
   "research_gaps": [
     "Who supplies Natcom's RAN and core (Viettel High Tech, Huawei, ZTE, Ericsson, Nokia), including the 2026 5G pilot?",
     "Does Digicel Haiti now run ZTE Uni-RAN under Digicel's 2017 region-wide 4G deal, or still Ericsson? Digicel's ownership after its 2023 restructuring should be confirmed.",

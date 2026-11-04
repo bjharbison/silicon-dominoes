@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "MHL",
   "name": "Marshall Islands",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T17:18:27Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -109,7 +109,14 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-04",
+      "audit": "AUDIT-2026-11-04.md",
+      "ids": [],
+      "note": "Weekly audit: source verification and SPEC read-through; no changes needed."
+    }
+  ],
   "research_gaps": [
     "Who supplies NTA's mobile RAN and current LTE core? Was the 2016 Tecore core deployed and is it still in service?",
     "Starlink's status: only aggregator/S5 pages surfaced; is there an NTA or government authorisation or service launch notice?",
