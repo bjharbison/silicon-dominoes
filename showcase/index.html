@@ -83,7 +83,7 @@
   #modeToggle button:focus-visible{outline:1px solid var(--ink)}
   #mapwrap[hidden],#cardsview[hidden]{display:none}
   #cardsview{flex:1;min-width:0;min-height:0;overflow-y:auto;padding:16px}
-  #cardsearch{width:100%;max-width:420px;background:var(--panel);border:1px solid var(--line);color:var(--ink);
+  #cardsearch,#gapsearch{width:100%;max-width:420px;background:var(--panel);border:1px solid var(--line);color:var(--ink);
     font:inherit;font-size:12px;padding:7px 9px}
   .grp{font-family:'Space Grotesk',sans-serif;font-size:13px;letter-spacing:.06em;text-transform:uppercase;
     color:var(--ink-dim);margin:18px 0 8px;display:flex;align-items:center;gap:8px}
@@ -114,6 +114,37 @@
   .fullrec{margin-top:14px;background:none;border:1px solid var(--ink-dim);color:var(--ink);font:inherit;font-size:10.5px;
     letter-spacing:.1em;text-transform:uppercase;padding:7px 12px;cursor:pointer;width:100%}
   .fullrec:hover{background:var(--ground)}
+  /* ---- documentation tab ---- */
+  #docsview{flex:1;min-width:0;min-height:0;overflow-y:auto;display:flex;align-items:flex-start}
+  #docsview[hidden]{display:none}
+  body.docsmode aside{display:none}
+  nav.doctoc{flex:none;width:190px;flex-direction:column;flex-wrap:nowrap;border-bottom:none;border-right:1px solid var(--line);
+    padding:14px 10px;position:sticky;top:0;gap:3px}
+  nav.doctoc button{text-align:left}
+  .md{flex:1;min-width:0;max-width:920px;padding:16px 26px 48px;line-height:1.65;font-size:12.5px}
+  .md h2{font-family:'Space Grotesk',sans-serif;font-size:20px;margin:4px 0 8px}
+  .md h3{font-family:'Space Grotesk',sans-serif;font-size:15px;margin:22px 0 6px}
+  .md h4,.md h5{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-dim);margin:14px 0 4px}
+  .md p{margin:8px 0} .md ul,.md ol{margin:6px 0 6px 20px} .md li{margin:3px 0}
+  .md code{background:var(--panel);border:1px solid var(--line);padding:0 4px;font-size:11.5px}
+  .md pre{background:var(--panel);border:1px solid var(--line);padding:10px;overflow-x:auto;margin:8px 0}
+  .md pre code{border:none;padding:0;white-space:pre-wrap}
+  .md blockquote{border-left:3px solid var(--warn);padding:2px 12px;margin:8px 0}
+  .md img{max-width:100%;border:1px solid var(--line)}
+  .tblwrap{overflow-x:auto;margin:8px 0}
+  .md table{border-collapse:collapse;font-size:11.5px}
+  .md th,.md td{border:1px solid var(--line);padding:4px 7px;text-align:left;vertical-align:top}
+  .md th{background:var(--panel);color:var(--ink-dim);font-weight:500}
+  .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+  .kv2{display:grid;grid-template-columns:minmax(110px,auto) 1fr;gap:4px 12px;margin:6px 0}
+  .kv2 .k{color:var(--ink-dim)} .kv2 ul{margin:0 0 0 16px}
+  dl.gloss dt{font-weight:600;margin-top:12px} dl.gloss dd{margin:3px 0 0}
+  .auditpick{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:12px}
+  .auditpick button{background:none;border:1px solid var(--line);color:var(--ink-dim);font:inherit;font-size:11px;padding:4px 9px;cursor:pointer}
+  .auditpick button.active{color:var(--ink);border-color:var(--ink-dim);background:var(--panel)}
+  .isogrid{display:flex;flex-wrap:wrap;gap:4px} .isogrid a{border:1px solid var(--line);padding:1px 5px;font-size:11px;text-decoration:none}
+  details.gap{border-bottom:1px solid var(--line);padding:5px 0} details.gap summary{cursor:pointer}
+  .fullrec.dl{width:auto;margin:4px 8px 4px 0}
   /* Phones: the whole page scrolls (as in map.html v5.1) instead of squeezing map, panel and
      footer into one fixed-height screen, where the footer was drawn over the panel; the legend
      sits below the map instead of covering half of it. */
@@ -127,6 +158,8 @@
     .stamp{margin-left:0}
     #cardsview{overflow-y:visible;padding:12px} .cards{grid-template-columns:1fr}
     body.cardsmode aside{display:none}
+    #docsview{flex-direction:column;overflow-y:visible} nav.doctoc{width:auto;flex-direction:row;flex-wrap:wrap;position:static;
+      border-right:none;border-bottom:1px solid var(--line)} .md{padding:12px}
   }
 </style>
 </head>
@@ -138,7 +171,7 @@
   </div>
   <span class="stamp">Draft · unreviewed</span>
 </header>
-<div id="banner"><b>DRAFT.</b> Every value on this page is a Claude-drafted coding from public sources, not yet audited.
+<div id="banner"><b>DRAFT.</b> Every value on this page is a Claude-drafted coding from public sources, checked by Claude audits but not yet reviewed by a person.
 The default colour is a mechanical rule over those codings (see showcase/README.md), not a DEPTH-N score.</div>
 <nav id="views"></nav>
 <main>
@@ -147,6 +180,7 @@ The default colour is a mechanical rule over those codings (see showcase/README.
     <div id="legend"></div>
   </div>
   <section id="cardsview" hidden aria-label="Country list"></section>
+  <section id="docsview" hidden aria-label="Documentation"></section>
   <aside id="panel"><p class="dim">Loading data…</p></aside>
 </main>
 <footer><span id="status">loading</span><span id="stamp"></span></footer>
@@ -166,7 +200,7 @@ let D={}, REC=new Map(), GEO=null, selected=null, view="lean", uiMode="simple", 
    Every Simple-mode sentence about a country is assembled mechanically from this object plus
    the data; there is no hand-written text about any country anywhere on the page. A wording
    change edits this object and bumps its version, which is stamped in the footer. */
-const LEX={version:"0.2",
+const LEX={version:"0.3",
   cell:{
     pole_us:{legend:"Home of the US stack",sent:"is the home of the US technology stack, the reference point the map measures against"},
     pole_prc:{legend:"Home of China's stack",sent:"is the home of China's technology stack, the reference point the map measures against"},
@@ -205,7 +239,7 @@ const LEX={version:"0.2",
     audited:"Drafted and checked by Claude from public sources; not yet reviewed by a person.",
     pending:"Not yet reached by the country-by-country review."},
   full_record:"Show full record \u2192 Advanced",
-  nav:{map:"Map",blocs:"Pax Silica vs WAICO",cards:"Country list"},
+  nav:{map:"Map",blocs:"Pax Silica vs WAICO",cards:"Country list",docs:"Documentation"},
   // v0.2: bloc-membership view. Sentences come only from the diplomatic_alignment cell.
   bloc:{legend:{us:"Joined Pax Silica (US-led)",prc:"Joined WAICO (China-led)",hedge:"Joined both",insufficient:"Neither, or not confirmed"},
     sent:{us:"has signed on to Pax Silica, the US-led group, and not to China's WAICO",
@@ -357,7 +391,7 @@ function recolor(){
     Object.entries(v.cats).map(([k,[lab,col]])=>`<div class="row"><span class="sw" style="background:${swatch(col)}"></span>${esc(catLabel(mapView(),k))}<span class="count">${counts[k]||0}</span></div>`).join("")+
     `<div class="cap">${esc(uiMode==="simple"?(mapView()==="blocs"?LEX.bloc.cap:LEX.cap):v.cap)}</div>`;
 }
-const mapView=()=>view==="cards"?"lean":view;
+const mapView=()=>view==="cards"||view==="docs"?"lean":view;
 const swatch=col=>col==="hatch"?"repeating-linear-gradient(45deg,#1c222e,#1c222e 3px,#3a4356 3px,#3a4356 5px)":css(col);
 function catLabel(vk,k){
   if(uiMode==="simple"&&vk==="lean"&&LEX.cell[k]) return LEX.cell[k].legend;
@@ -366,24 +400,25 @@ function catLabel(vk,k){
 }
 function buildNav(){
   const nav=document.getElementById("views");
-  if(uiMode==="simple"&&!["lean","blocs","cards"].includes(view)) view="lean";
+  if(uiMode==="simple"&&!["lean","blocs","cards","docs"].includes(view)) view="lean";
   if(uiMode==="advanced"&&view==="cards") view="lean";
-  const items=uiMode==="simple"?[["lean",LEX.nav.map],["blocs",LEX.nav.blocs],["cards",LEX.nav.cards]]:Object.entries(VIEWS).map(([k,v])=>[k,v.label]);
+  const items=uiMode==="simple"?[["lean",LEX.nav.map],["blocs",LEX.nav.blocs],["cards",LEX.nav.cards],["docs",LEX.nav.docs]]:[...Object.entries(VIEWS).map(([k,v])=>[k,v.label]),["docs",LEX.nav.docs]];
   nav.innerHTML=items.map(([k,l])=>`<button data-v="${k}" class="${k===view?"active":""}">${esc(l)}</button>`).join("");
   nav.querySelectorAll("button").forEach(b=>b.onclick=()=>setView(b.dataset.v));
   showPane();
 }
 function setView(v){
   view=v; document.querySelectorAll("#views button").forEach(x=>x.classList.toggle("active",x.dataset.v===v));
-  showPane(); if(v==="cards") renderCards(); else recolor();
+  if(v!=="docs"&&location.hash.startsWith("#docs")) try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}
+  showPane(); if(v==="cards") renderCards(); else if(v==="docs") renderDocs(); else recolor();
   // Simple panel wording depends on the view (bloc sentence), so redraw an open country.
-  if(v!=="cards"&&selected&&uiMode==="simple"){const f=GEO&&GEO.features.find(x=>isoOf(x)===selected); select(selected,f);}
+  if(v!=="cards"&&v!=="docs"&&selected&&uiMode==="simple"){const f=GEO&&GEO.features.find(x=>isoOf(x)===selected); select(selected,f);}
 }
 function showPane(){
-  const cards=view==="cards", wrap=document.getElementById("mapwrap");
-  wrap.hidden=cards; document.getElementById("cardsview").hidden=!cards;
-  document.body.classList.toggle("cardsmode",cards);
-  if(!cards&&GEO&&wrap.getBoundingClientRect().width!==drawnW) drawMap();
+  const cards=view==="cards", docs=view==="docs", wrap=document.getElementById("mapwrap");
+  wrap.hidden=cards||docs; document.getElementById("cardsview").hidden=!cards; document.getElementById("docsview").hidden=!docs;
+  document.body.classList.toggle("cardsmode",cards); document.body.classList.toggle("docsmode",docs);
+  if(!cards&&!docs&&GEO&&wrap.getBoundingClientRect().width!==drawnW) drawMap();
 }
 
 /* ---------------- panel ---------------- */
@@ -513,13 +548,248 @@ function openCountry(iso){
 function setMode(m){
   uiMode=m;
   document.querySelectorAll("#modeToggle button").forEach(b=>b.classList.toggle("active",b.dataset.mode===m));
-  buildNav(); if(view==="cards") renderCards(); else recolor();
+  buildNav(); if(view==="cards") renderCards(); else if(view==="docs") renderDocs(); else recolor();
   if(selected){const f=GEO&&GEO.features.find(x=>isoOf(x)===selected); select(selected,f);} else overview();
   try{localStorage.setItem("sd_showcase_mode",m)}catch(e){}
 }
 document.querySelectorAll("#modeToggle button").forEach(b=>b.onclick=()=>setMode(b.dataset.mode));
 try{const s=localStorage.getItem("sd_showcase_mode");if(s==="advanced"||s==="simple")uiMode=s;}catch(e){}
 document.querySelectorAll("#modeToggle button").forEach(b=>b.classList.toggle("active",b.dataset.mode===uiMode));
+
+/* ---------------- documentation tab ----------------
+   Everything here is either a repo file rendered as written (README, SPEC, audit procedure,
+   audit reports, run log) or generated from the loaded data at view time (status, layers,
+   open questions, citation). Nothing about any country is hand-written here. */
+const DOC_FILES={readme:"README.md",spec:"SPEC.md",procedure:"AUDIT_PROCEDURE.md",runlog:"RUNLOG.md"};
+const DOC_SECTIONS=[["readme","Read me"],["status","Status now"],["glossary","Glossary"],["layers","Data layers"],
+  ["spec","Coding spec"],["audits","Audits"],["runlog","Run log"],["gaps","Open questions"],["data","Data & downloads"],["cite","How to cite"]];
+const LAYER_FILES=[["dip","Pax Silica & WAICO membership"],["usc","US cloud regions"],["prcc","PRC cloud regions"],
+  ["rest","PRC-model restrictions"],["chip","US chip export posture"]];
+const REPO_URL="https://github.com/bjharbison/silicon-dominoes/tree/showcase/showcase";
+const docCache={};
+let docSection="readme", docAudit=null;
+async function getText(u){if(docCache[u]!=null)return docCache[u];const r=await fetch(u,{cache:"no-store"});
+  if(!r.ok)throw new Error(u+" "+r.status);return (docCache[u]=await r.text())}
+
+/* Minimal Markdown renderer: headings, paragraphs, nested lists, tables, block quotes, fenced
+   code, inline code, bold, italic, links, images, autolinks. Input is escaped first; links
+   are limited to http(s) and same-site relative paths; links to showcase .md files open here. */
+const okUrl=u=>/^https?:\/\//i.test(u)||(!/^[a-z][a-z0-9+.-]*:/i.test(u)&&!u.startsWith("//"));
+function mdInline(s){
+  const codes=[]; s=s.replace(/`([^`]+)`/g,(m,c)=>{codes.push(c);return "\u0000"+(codes.length-1)+"\u0000"});
+  s=esc(s);
+  s=s.replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g,(m,a,u)=>okUrl(u)?`<img src="${u}" alt="${a}" loading="lazy">`:m);
+  s=s.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g,(m,t,u)=>{
+    if(/^[A-Za-z_]+(-\d{4}-\d{2}-\d{2})?\.md$/.test(u)) return `<a href="#docs" data-doc="${u}">${t}</a>`;
+    return okUrl(u)?`<a href="${u}" target="_blank" rel="noopener">${t}</a>`:t;});
+  s=s.replace(/&lt;(https?:\/\/[^\s&]+)&gt;/g,'<a href="$1" target="_blank" rel="noopener">$1</a>');
+  s=s.replace(/\*\*([^*]+)\*\*/g,"<b>$1</b>").replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?!\w)/g,"$1<i>$2</i>");
+  return s.replace(/\u0000(\d+)\u0000/g,(m,i)=>{const c=codes[+i];
+    const doc=/^AUDIT-\d{4}-\d{2}-\d{2}\.md$|^(SPEC|README|RUNLOG|AUDIT_PROCEDURE)\.md$/.test(c);
+    return doc?`<a href="#docs" data-doc="${esc(c)}"><code>${esc(c)}</code></a>`:`<code>${esc(c)}</code>`;});
+}
+function mdToHtml(src){
+  const L=src.replace(/\r/g,"").split("\n"), out=[]; let i=0, para=[];
+  const flush=()=>{if(para.length){out.push("<p>"+mdInline(para.join(" "))+"</p>");para=[]}};
+  const cells=r=>r.trim().replace(/^\||\|$/g,"").split("|").map(c=>c.trim());
+  while(i<L.length){
+    const ln=L[i];
+    if(/^```/.test(ln)){flush();const b=[];i++;while(i<L.length&&!/^```/.test(L[i]))b.push(L[i++]);i++;
+      out.push("<pre><code>"+esc(b.join("\n"))+"</code></pre>");continue;}
+    const h=ln.match(/^(#{1,4})\s+(.*)$/); if(h){flush();const n=h[1].length;out.push(`<h${n+1}>${mdInline(h[2])}</h${n+1}>`);i++;continue;}
+    if(/^\s*\|/.test(ln)&&i+1<L.length&&/^\s*\|?\s*:?-{3,}/.test(L[i+1])){flush();
+      const hd=cells(ln); i+=2; let t="<div class=\"tblwrap\"><table><thead><tr>"+hd.map(c=>"<th>"+mdInline(c)+"</th>").join("")+"</tr></thead><tbody>";
+      while(i<L.length&&/^\s*\|/.test(L[i])){t+="<tr>"+cells(L[i]).map(c=>"<td>"+mdInline(c)+"</td>").join("")+"</tr>";i++}
+      out.push(t+"</tbody></table></div>");continue;}
+    if(/^>\s?/.test(ln)){flush();const b=[];while(i<L.length&&/^>\s?/.test(L[i]))b.push(L[i++].replace(/^>\s?/,""));
+      out.push("<blockquote>"+mdToHtml(b.join("\n"))+"</blockquote>");continue;}
+    if(/^\s*([-*]|\d+\.)\s+/.test(ln)){flush();
+      // Collect the list block (items plus their continuation lines), then nest by indent.
+      const items=[]; let cur=null;
+      while(i<L.length&&(/^\s*([-*]|\d+\.)\s+/.test(L[i])||(cur&&/^\s{2,}\S/.test(L[i])))){
+        const m=L[i].match(/^(\s*)([-*]|\d+\.)\s+(.*)$/);
+        if(m){cur={ind:m[1].length,ord:/\d/.test(m[2]),text:m[3]};items.push(cur)} else cur.text+=" "+L[i].trim();
+        i++;}
+      let html="", stack=[];
+      for(const it of items){
+        while(stack.length&&it.ind<stack[stack.length-1].ind){html+="</li></"+stack.pop().tag+">"}
+        if(!stack.length||it.ind>stack[stack.length-1].ind){const tag=it.ord?"ol":"ul";stack.push({ind:it.ind,tag});html+="<"+tag+">"}
+        else html+="</li>";
+        html+="<li>"+mdInline(it.text);
+      }
+      while(stack.length) html+="</li></"+stack.pop().tag+">";
+      out.push(html);continue;}
+    if(!ln.trim()){flush();i++;continue;}
+    para.push(ln.trim()); i++;
+  }
+  flush(); return out.join("\n");
+}
+
+/* ---- generated sections ---- */
+function auditNames(){
+  const s=new Set();
+  for(const r of REC.values()) for(const c of r.corrections||[]) if(c.audit) s.add(c.audit);
+  for(const t of [docCache["RUNLOG.md"],docCache["README.md"]]) if(t) (t.match(/AUDIT-\d{4}-\d{2}-\d{2}\.md/g)||[]).forEach(x=>s.add(x));
+  return [...s].sort().reverse();
+}
+const cnt=(arr,f)=>arr.reduce((m,x)=>{const k=f(x);m[k]=(m[k]||0)+1;return m},{});
+const kvTable=(obj,order)=>`<div class="tblwrap"><table><tbody>`+(order||Object.keys(obj)).filter(k=>obj[k]!=null).map(k=>`<tr><td>${esc(k)}</td><td>${esc(obj[k])}</td></tr>`).join("")+`</tbody></table></div>`;
+function statusHtml(){
+  const recs=[...REC.values()], F=recs.flatMap(r=>(r.findings||[]).map(f=>({...f,_iso:r.iso3})));
+  const q=D.queue||{pending:[],done:[],excluded:{}};
+  const rs=cnt(recs,r=>r.review_status), names=Object.keys(D.names||{});
+  const cells=cnt(names,iso=>lean(iso).cell);
+  const audits=auditNames();
+  let h=`<h2>Status now</h2><p class="dim">Computed in your browser from the files this page loaded, ${esc(new Date().toISOString().slice(0,10))}.</p>`;
+  h+=`<h3>Coverage</h3>`+kvTable({"countries on the map":names.length,"desk-pass records":recs.length,"pending desk pass":(q.pending||[]).length,
+    "excluded territories":Object.keys(q.excluded||{}).length,"unreviewed":rs.unreviewed||0,"audited by Claude":rs.audited||0,"reviewed by Brian":rs.reviewed||0,
+    "latest audit report":audits[0]||"none"});
+  h+=`<h3>Map colours (stack lean)</h3>`+kvTable(Object.fromEntries(Object.keys(VIEWS.lean.cats).map(k=>[VIEWS.lean.cats[k][0],cells[k]||0])));
+  const byLayer=cnt(F,f=>f.layer), byPole=cnt(F,f=>f.pole||"null (unclear)"), byTier=cnt(F,f=>"T"+f.instrument_tier);
+  const rev=F.filter(f=>f.reversal), revCount=rev.filter(f=>["geopolitical","sanctions"].includes(f.reversal_reason)).length;
+  h+=`<h3>Findings</h3>`+kvTable({"total findings":F.length,"reversals":rev.length,"reversals that move the map (geopolitical / sanctions)":revCount,
+    "corroborated":F.filter(f=>f.corroborated).length,"low confidence":F.filter(f=>f.confidence==="low").length,
+    "pre-2020 with still_current unchecked":F.filter(f=>!f.reversal&&f.date&&String(f.date).slice(0,4)<"2020"&&f.still_current==null).length});
+  const tbl=(o)=>`<div class="tblwrap"><table><tbody>`+Object.entries(o).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<tr><td>${esc(k)}</td><td>${v}</td></tr>`).join("")+`</tbody></table></div>`;
+  h+=`<div class="cols"><div><h4>By layer</h4>${tbl(byLayer)}</div><div><h4>By controller pole</h4>${tbl(byPole)}</div><div><h4>By instrument tier</h4>${tbl(byTier)}</div></div>`;
+  h+=`<h3>Global layers: when last checked</h3><div class="tblwrap"><table><thead><tr><th>Layer</th><th>Version</th><th>Built</th><th>As of</th><th>Status</th></tr></thead><tbody>`+
+    LAYER_FILES.map(([k,l])=>{const d=D[k]||{};return `<tr><td>${esc(l)}</td><td>${esc(d.version||"")}</td><td>${esc((d.generated||"").slice(0,10))}</td><td>${esc(d.as_of||"")}</td><td>${esc(d.review_status||"")}</td></tr>`}).join("")+`</tbody></table></div>`;
+  h+=`<p class="note">Rechecks after a layer was built are recorded in that layer's notes (see Data layers) and in the run log.</p>`;
+  h+=`<h3>Rule versions</h3>`+kvTable({"coding spec":"0.2","lean rule":"v0.2","plain-language lexicon":"v"+LEX.version});
+  return h;
+}
+function anyHtml(v){
+  if(v==null) return '<span class="dim">—</span>';
+  if(Array.isArray(v)) return v.length&&v.every(x=>typeof x!=="object")?"<ul>"+v.map(x=>"<li>"+esc(x)+"</li>").join("")+"</ul>"
+    :"<ul>"+v.map(x=>"<li>"+anyHtml(x)+"</li>").join("")+"</ul>";
+  if(typeof v==="object") return `<div class="kv2">`+Object.entries(v).map(([k,x])=>`<div class="k">${esc(k)}</div><div>${k==="url"&&/^https?:/.test(x)?`<a href="${esc(x)}" target="_blank" rel="noopener">${esc(x)}</a>`:anyHtml(x)}</div>`).join("")+`</div>`;
+  return esc(v);
+}
+function layersHtml(){
+  let h=`<h2>Data layers</h2><p class="dim">The five global layers, shown as their files describe themselves: rules, check dates, notes and open items. Per-country rows are in the files and in each country's Advanced panel.</p>`;
+  for(const [k,l] of LAYER_FILES){
+    const d=D[k]; h+=`<h3 id="layer-${k}">${esc(l)}</h3>`;
+    if(!d){h+=`<p class="dim">File did not load.</p>`;continue;}
+    h+=`<p><a href="${esc(FILES[k])}" target="_blank" rel="noopener"><code>${esc(FILES[k])}</code></a> · ${Object.keys(d.countries||{}).length} country rows</p>`;
+    const meta=Object.fromEntries(Object.entries(d).filter(([kk])=>kk!=="countries"));
+    h+=anyHtml(meta);
+  }
+  h+=`<h3>Country-by-country desk pass</h3><p>One record per country in <code>countries/&lt;ISO3&gt;.json</code>, coded under the Coding spec and corrected only by audits. See Status now for counts and Audits for what each audit changed.</p>`;
+  return h;
+}
+function glossaryHtml(){
+  const g=[
+   ["Instrument tier (T1–T5)",`How far a commitment has gone: T1 statement, MOU or letter of intent (weight ${TIER_W[1]}); T2 framework, pilot or feasibility study (${TIER_W[2]}); T3 signed contract or binding award (${TIER_W[3]}); T4 financing closed, construction started or licence issued (${TIER_W[4]}); T5 operating at scale (${TIER_W[5]}). The map codes what the evidence shows, not what was promised.`],
+   ["Source tier (S1–S5)","S1 primary (government, regulator, gazette, company filing, court); S2 specialist trade press; S3 general press and wires; S4 state-affiliated media of any government, corporate marketing, advocacy; S5 aggregators, social and blogs, used for leads only and never cited."],
+   ["Pole","Whose stack a finding belongs to, set by its controller: us, prc, third (another foreign controller) or domestic. Third and domestic are shown together as sovereign/third. Null means control is genuinely unclear."],
+   ["Controller","Who can switch it off or update it. For networks, cables and IT equipment, the equipment vendor; for buildings, campuses and power plants, the owner-operator (a foreign builder or lender does not set the pole). A model whose weights a national actor controls is domestic even if fine-tuned from foreign weights."],
+   ["Reversal","A cancellation, ban, exclusion, denial or pause. It carries the tier and pole of the thing reversed and counts against that pole, but only if its reason is geopolitical or sanctions; commercial and regulatory reversals are recorded but do not move the map."],
+   ["Scale","national, subnational or municipal. Municipal findings count half."],
+   ["still_current","true if confirmed still in force or use, false if confirmed ended, null if not established. Findings dated before 2020 count half unless confirmed current, and confirmed-ended findings count zero."],
+   ["Opened / corroborated","A source is opened only if the page was actually read. A finding is corroborated only with two independent opened sources of S3 or better, at least one S1 or S2, and not two state announcements."],
+   ["Confidence","low, medium or high. A tier-3-or-higher finding that is not corroborated must be low, unless its single opened source is S1. Low-confidence findings count half."],
+   ["Goodhart cap",`Positive tier-1 and tier-2 evidence for any one pole adds at most 0.30 in total, so announcements alone cannot colour a country.`],
+   ["Review status","unreviewed: a Claude draft. audited: checked against sources by a Claude audit. reviewed: checked by Brian. Only Brian sets reviewed."],
+   ["Map colours",Object.entries(VIEWS.lean.cats).map(([k,[lab]])=>lab).join(" · ")+". Below 0.70 total weight a country is hatched as insufficient data, never shown as balanced. Contested means the US and PRC each hold at least 30%; leans means one side holds at least 50%; otherwise mixed."],
+   ["Pax Silica","US-led declaration on AI and semiconductor supply chains (launched December 2025). Membership is a signed statement of intent, tier 1."],
+   ["WAICO","World AI Cooperation Organization, China-initiated, headquartered in Shanghai (founded July 2026). Membership is a signed agreement, tier 1."],
+   ["DEPTH-N","The project's full measurement framework (Dependence, Exit cost, Provenance & control, Trajectory, Headroom over a Network of exposures). Nothing on this showcase is a DEPTH-N score."],
+  ];
+  return `<h2>Glossary</h2><p class="dim">Short definitions of the terms used on this page. The Coding spec is the authority where they differ.</p><dl class="gloss">`+
+    g.map(([t,d])=>`<dt>${esc(t)}</dt><dd>${esc(d)}</dd>`).join("")+`</dl>`;
+}
+function gapsHtml(){
+  const recs=[...REC.values()].filter(r=>(r.research_gaps||[]).length).sort((a,b)=>nameOf(a.iso3).localeCompare(nameOf(b.iso3)));
+  let h=`<h2>Open questions</h2><p class="dim">What the evidence does not yet settle, collected from the data-layer files and from each country record's research gaps. These are leads for a human reviewer, not findings.</p>`;
+  h+=`<h3>Data layers</h3>`;
+  for(const [k,l] of LAYER_FILES){const it=(D[k]&&(D[k].open_items||[]))||[]; if(it.length) h+=`<h4>${esc(l)}</h4>`+anyHtml(it);}
+  h+=`<h3>Countries (${recs.length})</h3><input id="gapsearch" type="search" placeholder="${esc(LEX.search)}" aria-label="${esc(LEX.search)}">`;
+  h+=recs.map(r=>`<details class="gap" data-name="${esc(nameOf(r.iso3).toLowerCase())}"><summary>${esc(nameOf(r.iso3))} <span class="dim">(${r.research_gaps.length})</span></summary>${anyHtml(r.research_gaps)}</details>`).join("");
+  return h;
+}
+function dataHtml(){
+  const done=[...REC.keys()].sort();
+  let h=`<h2>Data & downloads</h2><p class="dim">Every number on the map comes from these public files. They are plain JSON and can be opened directly.</p>`;
+  h+=`<h3>Bundles</h3><p><button class="fullrec dl" data-dl="records">Download all ${REC.size} country records (one JSON file)</button>`+
+     `<button class="fullrec dl" data-dl="layers">Download the five global layers (one JSON file)</button></p>`+
+     `<p class="note">Bundles are assembled in your browser from the files below, unchanged.</p>`;
+  h+=`<h3>Files</h3><ul>`+[...LAYER_FILES.map(([k,l])=>[FILES[k],l]),[FILES.names,"display names"],[FILES.queue,"desk-pass queue: pending, done, excluded"],
+     ...Object.values(DOC_FILES).map(f=>[f,"documentation"])].map(([f,l])=>`<li><a href="${esc(f)}" target="_blank" rel="noopener"><code>${esc(f)}</code></a> <span class="dim">— ${esc(l)}</span></li>`).join("")+`</ul>`;
+  h+=`<h3>Country records (${done.length})</h3><div class="isogrid">`+done.map(iso=>`<a href="countries/${esc(iso)}.json" target="_blank" rel="noopener" title="${esc(nameOf(iso))}">${esc(iso)}</a>`).join("")+`</div>`;
+  h+=`<h3>Source repository</h3><p><a href="${REPO_URL}" target="_blank" rel="noopener">${REPO_URL}</a> <span class="dim">— full history of every change, including audits.</span></p>`;
+  return h;
+}
+function citeHtml(){
+  const day=new Date().toISOString().slice(0,10), url=location.href.split("#")[0];
+  const recs=[...REC.values()], aud=recs.filter(r=>r.review_status==="audited").length;
+  const c=`Silicon Dominoes — global showcase (draft; Claude-drafted codings from public sources). ${url}. Accessed ${day}. Coding spec 0.2, lean rule v0.2, plain-language lexicon v${LEX.version}; ${recs.length} country records, ${aud} audited by Claude, none yet reviewed by a person.`;
+  return `<h2>How to cite</h2><p class="dim">Generated from what this page has loaded, so it records the rule versions and review state you saw.</p>`+
+    `<pre class="cite"><code>${esc(c)}</code></pre><button class="fullrec dl" data-copy="1">Copy citation</button>`+
+    `<h3>Citing one country</h3><p>Name the country file and its dates, for example <code>countries/&lt;ISO3&gt;.json</code>, its <code>coded_at</code> date and the latest entry in its <code>corrections</code> list. Each finding carries its own sources; cite those for any specific fact.</p>`+
+    `<h3>What this is not</h3><p>Not a DEPTH-N score, not pipeline output and not reviewed by a person. Treat every value as a sourced draft.</p>`;
+}
+
+/* ---- view ---- */
+async function renderDocs(sec){
+  if(sec) docSection=sec;
+  const el=document.getElementById("docsview");
+  el.innerHTML=`<nav class="doctoc" aria-label="Documentation sections">`+DOC_SECTIONS.map(([k,l])=>`<button data-sec="${k}" class="${k===docSection?"active":""}">${esc(l)}</button>`).join("")+
+    `</nav><article class="md" id="docbody"><p class="dim">Loading…</p></article>`;
+  el.querySelectorAll(".doctoc button").forEach(b=>b.onclick=()=>openDoc(b.dataset.sec));
+  const body=document.getElementById("docbody");
+  try{
+    let h;
+    if(docSection==="readme") h=mdToHtml(await getText(DOC_FILES.readme));
+    else if(docSection==="spec") h=mdToHtml(await getText(DOC_FILES.spec));
+    else if(docSection==="runlog"){
+      const t=await getText(DOC_FILES.runlog), parts=t.split(/\n(?=## )/), head=parts.shift();
+      h=`<p class="note">Newest entries first (${parts.length} entries).</p>`+mdToHtml(head+"\n\n"+parts.reverse().join("\n"));}
+    else if(docSection==="audits"){
+      try{await getText(DOC_FILES.runlog)}catch(e){}
+      const names=auditNames(); if(!docAudit) docAudit="__procedure";
+      h=`<div class="auditpick"><button data-aud="__procedure" class="${docAudit==="__procedure"?"active":""}">Procedure</button>`+
+        names.map(n=>`<button data-aud="${esc(n)}" class="${n===docAudit?"active":""}">${esc(n.replace(/^AUDIT-|\.md$/g,""))}</button>`).join("")+`</div>`;
+      h+=mdToHtml(await getText(docAudit==="__procedure"?DOC_FILES.procedure:docAudit));}
+    else if(docSection==="status") h=statusHtml();
+    else if(docSection==="glossary") h=glossaryHtml();
+    else if(docSection==="layers") h=layersHtml();
+    else if(docSection==="gaps") h=gapsHtml();
+    else if(docSection==="data") h=dataHtml();
+    else if(docSection==="cite") h=citeHtml();
+    body.innerHTML=h;
+  }catch(e){body.innerHTML=`<p class="dim">Could not load this section (${esc(e.message)}).</p>`}
+  body.querySelectorAll("[data-doc]").forEach(a=>a.onclick=ev=>{ev.preventDefault();const f=a.dataset.doc;
+    if(/^AUDIT-/.test(f)){docAudit=f;openDoc("audits")} else if(f==="AUDIT_PROCEDURE.md"){docAudit="__procedure";openDoc("audits")}
+    else openDoc({"README.md":"readme","SPEC.md":"spec","RUNLOG.md":"runlog"}[f]||"readme");});
+  body.querySelectorAll("[data-aud]").forEach(b=>b.onclick=()=>{docAudit=b.dataset.aud;openDoc("audits")});
+  body.querySelectorAll("[data-dl]").forEach(b=>b.onclick=()=>downloadBundle(b.dataset.dl));
+  const cp=body.querySelector("[data-copy]"); if(cp) cp.onclick=()=>{const t=body.querySelector(".cite code").textContent;
+    (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>cp.textContent="Copied",()=>cp.textContent="Select the text above to copy");};
+  const gs=document.getElementById("gapsearch"); if(gs) gs.oninput=e=>{const q=e.target.value.trim().toLowerCase();
+    body.querySelectorAll("details.gap").forEach(d=>d.style.display=!q||d.dataset.name.includes(q)?"":"none");};
+  body.scrollTop=0; el.scrollTop=0;
+}
+function openDoc(sec){
+  docSection=sec;
+  try{history.replaceState(null,"","#docs/"+sec+(sec==="audits"&&docAudit&&docAudit!=="__procedure"?"/"+docAudit:""))}catch(e){}
+  if(view!=="docs") setView("docs"); else renderDocs();
+}
+function downloadBundle(kind){
+  const day=new Date().toISOString().slice(0,10);
+  const data=kind==="records"?{source:location.href.split("#")[0],assembled:day,records:[...REC.values()]}
+    :{source:location.href.split("#")[0],assembled:day,layers:Object.fromEntries(LAYER_FILES.map(([k])=>[FILES[k],D[k]||null]))};
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,1)],{type:"application/json"}));
+  a.download=`silicon-dominoes-showcase-${kind}-${day}.json`; document.body.appendChild(a); a.click();
+  setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000);
+}
+function docsFromHash(){
+  const m=location.hash.match(/^#docs(?:\/([a-z]+))?(?:\/(AUDIT-\d{4}-\d{2}-\d{2}\.md))?/);
+  if(!m) return false;
+  if(m[2]) docAudit=m[2];
+  if(m[1]&&DOC_SECTIONS.some(([k])=>k===m[1])) docSection=m[1];
+  return true;
+}
 
 /* ---------------- load ---------------- */
 async function getJSON(u){const r=await fetch(u,{cache:"no-store"});if(!r.ok)throw new Error(u+" "+r.status);return r.json()}
@@ -532,7 +802,8 @@ async function getJSON(u){const r=await fetch(u,{cache:"no-store"});if(!r.ok)thr
   const recs=await Promise.allSettled(done.map(iso=>getJSON("countries/"+iso+".json")));
   recs.forEach(r=>{if(r.status==="fulfilled"&&r.value&&r.value.iso3)REC.set(r.value.iso3,r.value)});
   try{GEO=await getJSON(GEO_URL)}catch(e){st.textContent="could not load world map geometry";return}
-  buildNav(); drawMap(); overview();
+  const toDocs=docsFromHash(); if(toDocs) view="docs";
+  buildNav(); drawMap(); overview(); if(toDocs) renderDocs();
   st.textContent=`${REC.size} desk-pass records · layers: ${Object.keys(FILES).filter(k=>D[k]).length}/${Object.keys(FILES).length}`+(missing.length?` · missing: ${missing.join(", ")}`:"");
   document.getElementById("stamp").textContent="spec 0.2 · lean rule v0.2 · plain-language lexicon v"+LEX.version+" · generated in browser "+new Date().toISOString().slice(0,10);
   window.addEventListener("resize",()=>{clearTimeout(window._rz);window._rz=setTimeout(drawMap,150)});

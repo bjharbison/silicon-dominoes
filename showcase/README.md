@@ -35,6 +35,7 @@ no D, E, P or H values and no exposure edges, which is why nothing here is a DEP
 | **Simple → Map** | One colour per country: which stack its evidence leans toward. Tap a country for a plain-language summary, an evidence-share bar, and the items that count. |
 | **Simple → Pax Silica vs WAICO** | Bloc membership only: which countries signed on to the US-led Pax Silica, China's WAICO, both, or neither. Tap a country for a one-line plain-language statement. |
 | **Simple → Country list** | Every country, searchable, with its lean and a one-line summary. |
+| **Documentation** (both modes) | This README, the coding spec, the audit procedure and every audit report, the run log (newest first), a glossary, live status counts, each data layer's rules and check dates, open research questions, file downloads and a generated citation. Sections can be linked directly as `#docs/<section>`. |
 | **Advanced → Stack lean (derived)** | The same colour, with the arithmetic exposed: every finding's weight, pole, tier and cap, down to the number. |
 | **Advanced → Pax Silica vs WAICO** | Pax Silica / WAICO membership (Tier-1 instrument: what governments signed). |
 | **Advanced → US cloud** | Generally available AWS / Azure / Google Cloud regions in-country. |
