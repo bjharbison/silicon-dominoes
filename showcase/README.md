@@ -33,9 +33,10 @@ no D, E, P or H values and no exposure edges, which is why nothing here is a DEP
 | View | What it shows |
 |---|---|
 | **Simple → Map** | One colour per country: which stack its evidence leans toward. Tap a country for a plain-language summary, an evidence-share bar, and the items that count. |
+| **Simple → Pax Silica vs WAICO** | Bloc membership only: which countries signed on to the US-led Pax Silica, China's WAICO, both, or neither. Tap a country for a one-line plain-language statement. |
 | **Simple → Country list** | Every country, searchable, with its lean and a one-line summary. |
 | **Advanced → Stack lean (derived)** | The same colour, with the arithmetic exposed: every finding's weight, pole, tier and cap, down to the number. |
-| **Advanced → Blocs** | Pax Silica / WAICO membership (Tier-1 instrument: what governments signed). |
+| **Advanced → Pax Silica vs WAICO** | Pax Silica / WAICO membership (Tier-1 instrument: what governments signed). |
 | **Advanced → US cloud** | Generally available AWS / Azure / Google Cloud regions in-country. |
 | **Advanced → PRC cloud** | Alibaba / Huawei / Tencent Cloud regions outside mainland China. |
 | **Advanced → PRC-model limits** | National government restrictions on DeepSeek and other PRC models. |
@@ -130,7 +131,8 @@ pushes on all branches is the backstop that does not depend on any of this code.
 ## Simple and Advanced views
 
 The page opens in **Simple**. Simple shows the derived-lean map with plain legend labels, a
-country list, and a plain summary per country. Advanced is the full layer-by-layer page with
+Pax Silica vs WAICO map (bloc membership only, lexicon v0.2), a country list, and a plain
+summary per country. Advanced is the full layer-by-layer page with
 every source.
 
 Every Simple sentence about a country is assembled mechanically from the `LEX` object in

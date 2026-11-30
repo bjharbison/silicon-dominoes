@@ -166,7 +166,7 @@ let D={}, REC=new Map(), GEO=null, selected=null, view="lean", uiMode="simple", 
    Every Simple-mode sentence about a country is assembled mechanically from this object plus
    the data; there is no hand-written text about any country anywhere on the page. A wording
    change edits this object and bumps its version, which is stamped in the footer. */
-const LEX={version:"0.1",
+const LEX={version:"0.2",
   cell:{
     pole_us:{legend:"Home of the US stack",sent:"is the home of the US technology stack, the reference point the map measures against"},
     pole_prc:{legend:"Home of China's stack",sent:"is the home of China's technology stack, the reference point the map measures against"},
@@ -205,7 +205,14 @@ const LEX={version:"0.1",
     audited:"Drafted and checked by Claude from public sources; not yet reviewed by a person.",
     pending:"Not yet reached by the country-by-country review."},
   full_record:"Show full record \u2192 Advanced",
-  nav:{map:"Map",cards:"Country list"},
+  nav:{map:"Map",blocs:"Pax Silica vs WAICO",cards:"Country list"},
+  // v0.2: bloc-membership view. Sentences come only from the diplomatic_alignment cell.
+  bloc:{legend:{us:"Joined Pax Silica (US-led)",prc:"Joined WAICO (China-led)",hedge:"Joined both",insufficient:"Neither, or not confirmed"},
+    sent:{us:"has signed on to Pax Silica, the US-led group, and not to China's WAICO",
+      prc:"has joined WAICO, the China-led group, and not the US-led Pax Silica",
+      hedge:"has joined both the US-led Pax Silica and China's WAICO",
+      insufficient:"has not confirmed joining either Pax Silica or WAICO"},
+    cap:"Membership is a signed statement of intent, not something built. Striped means neither group, or not confirmed. Observers and invitations do not count."},
   cap:"Colour shows which stack each country's evidence leans toward. Striped means not enough evidence yet, never balanced.",
   search:"Find a country",
   cards_intro:"Grouped by which way the evidence leans. Tap a country to open it on the map.",
@@ -283,7 +290,7 @@ const VIEWS={
     cats:{pole_us:["US (pole)","--us"],pole_prc:["China (pole)","--prc"],lean_us:["Leans US","--us2"],lean_prc:["Leans PRC","--prc2"],lean_sov:["Leans sovereign / third","--sov"],
       contested:["Contested (US and PRC both ≥30%)","--hedge"],mixed:["Mixed","--mixed"],insufficient:["Insufficient data","hatch"]},
     of:iso=>lean(iso).cell},
-  blocs:{label:"Blocs",cap:"Tier-1 instrument: what governments signed. Observers and invitations do not count.",
+  blocs:{label:"Pax Silica vs WAICO",cap:"Tier-1 instrument: what governments signed. Observers and invitations do not count.",
     cats:{us:["Pax Silica","--us"],prc:["WAICO","--prc"],hedge:["Both (hedge)","--hedge"],insufficient:["Neither / unconfirmed","hatch"]},
     of:iso=>{const r=D.dip&&D.dip.countries[iso];return r?r.cell:"insufficient"}},
   usc:{label:"US cloud",cap:"Generally available AWS / Azure / Google Cloud public regions in-country.",
@@ -346,21 +353,22 @@ function recolor(){
   const v=VIEWS[mapView()], counts={};
   gRoot.selectAll("path.country").attr("fill",f=>{const c=v.of(isoOf(f));counts[c]=(counts[c]||0)+1;return v.cats[c]?fillFor(v.cats[c][1]):css("--nodata")})
     .classed("selected",f=>isoOf(f)===selected);
-  document.getElementById("legend").innerHTML=`<div class="title">${esc(uiMode==="simple"?LEX.nav.map:v.label)}</div>`+
+  document.getElementById("legend").innerHTML=`<div class="title">${esc(uiMode==="simple"?(mapView()==="blocs"?LEX.nav.blocs:LEX.nav.map):v.label)}</div>`+
     Object.entries(v.cats).map(([k,[lab,col]])=>`<div class="row"><span class="sw" style="background:${swatch(col)}"></span>${esc(catLabel(mapView(),k))}<span class="count">${counts[k]||0}</span></div>`).join("")+
-    `<div class="cap">${esc(uiMode==="simple"?LEX.cap:v.cap)}</div>`;
+    `<div class="cap">${esc(uiMode==="simple"?(mapView()==="blocs"?LEX.bloc.cap:LEX.cap):v.cap)}</div>`;
 }
 const mapView=()=>view==="cards"?"lean":view;
 const swatch=col=>col==="hatch"?"repeating-linear-gradient(45deg,#1c222e,#1c222e 3px,#3a4356 3px,#3a4356 5px)":css(col);
 function catLabel(vk,k){
   if(uiMode==="simple"&&vk==="lean"&&LEX.cell[k]) return LEX.cell[k].legend;
+  if(uiMode==="simple"&&vk==="blocs"&&LEX.bloc.legend[k]) return LEX.bloc.legend[k];
   const c=VIEWS[vk].cats[k]; return c?c[0]:"\u2014";
 }
 function buildNav(){
   const nav=document.getElementById("views");
-  if(uiMode==="simple"&&view!=="cards") view="lean";
+  if(uiMode==="simple"&&!["lean","blocs","cards"].includes(view)) view="lean";
   if(uiMode==="advanced"&&view==="cards") view="lean";
-  const items=uiMode==="simple"?[["lean",LEX.nav.map],["cards",LEX.nav.cards]]:Object.entries(VIEWS).map(([k,v])=>[k,v.label]);
+  const items=uiMode==="simple"?[["lean",LEX.nav.map],["blocs",LEX.nav.blocs],["cards",LEX.nav.cards]]:Object.entries(VIEWS).map(([k,v])=>[k,v.label]);
   nav.innerHTML=items.map(([k,l])=>`<button data-v="${k}" class="${k===view?"active":""}">${esc(l)}</button>`).join("");
   nav.querySelectorAll("button").forEach(b=>b.onclick=()=>setView(b.dataset.v));
   showPane();
@@ -368,6 +376,8 @@ function buildNav(){
 function setView(v){
   view=v; document.querySelectorAll("#views button").forEach(x=>x.classList.toggle("active",x.dataset.v===v));
   showPane(); if(v==="cards") renderCards(); else recolor();
+  // Simple panel wording depends on the view (bloc sentence), so redraw an open country.
+  if(v!=="cards"&&selected&&uiMode==="simple"){const f=GEO&&GEO.features.find(x=>isoOf(x)===selected); select(selected,f);}
 }
 function showPane(){
   const cards=view==="cards", wrap=document.getElementById("mapwrap");
@@ -447,7 +457,10 @@ const dotCol=p=>p==="us"?"var(--us)":p==="prc"?"var(--prc)":"var(--sov)";
 function simplePanel(iso,f){
   const name=nameOf(iso,f), S=simpleSentences(iso,name), L=S.L, rec=REC.get(iso);
   const pct=k=>L.sum?Math.round(100*L.tot[k]/L.sum):0;
-  let h=`<h2>${esc(name)}</h2><div style="margin-top:6px">${cellChip(L.cell)}</div><div class="s-sent">${esc(S.text)}</div>`;
+  let h=`<h2>${esc(name)}</h2>`;
+  if(mapView()==="blocs"){const bc=VIEWS.blocs.of(iso);
+    h+=`<h3>${esc(LEX.nav.blocs)}</h3><div class="s-sent">${esc(name+" "+(LEX.bloc.sent[bc]||LEX.bloc.sent.insufficient)+".")}</div><h3>${esc(LEX.nav.map)}</h3>`;}
+  h+=`<div style="margin-top:6px">${cellChip(L.cell)}</div><div class="s-sent">${esc(S.text)}</div>`;
   if(L.sum>0) h+=`<h3>${esc(LEX.bars_title)}</h3>`+sbar(LEX.pole_name.us,pct("us"),"var(--us)")+
     sbar(LEX.pole_name.sov,pct("sov"),"var(--sov)")+sbar(LEX.pole_name.prc,pct("prc"),"var(--prc)")+`<div class="note">${esc(LEX.bars_note)}</div>`;
   // Identical phrases merge into one line with a count; strongest first.
