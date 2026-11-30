@@ -8,12 +8,13 @@
   Global showcase map (draft). Single file, no build step. Reads its data at runtime from
   showcase/data/*.json, showcase/queue.json and showcase/countries/<ISO3>.json, so it must
   be served over http(s) (GitHub Pages, or `python3 -m http.server` from the repo root).
+  It makes no requests outside its own folder (d3 and the world outlines are in vendor/).
+  For a copy that opens from file:// or a CD, build standalone.html with
+  tools/build_standalone.py, which inlines every file.
   The "lean" colour is derived in the browser by the rule documented in showcase/README.md;
   it is never stored. Every record shown is an unreviewed draft.
 -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script src="vendor/d3.min.js"></script>
 <style>
   :root{
     --ground:#10141c; --panel:#171c26; --line:#2a3140;
@@ -187,7 +188,7 @@ The default colour is a mechanical rule over those codings (see showcase/README.
 <div id="tooltip"></div>
 <script>
 "use strict";
-const GEO_URL="https://raw.githubusercontent.com/holtzy/D3-graph-gallery/master/DATA/world.geojson";
+const GEO_URL="vendor/world.geojson"; // vendored: no requests outside this folder (see vendor/README.md)
 const FILES={dip:"data/diplomatic_alignment.json",usc:"data/us_cloud_regions.json",prcc:"data/prc_cloud_regions.json",
   rest:"data/prc_model_restrictions.json",chip:"data/us_chip_export_posture.json",names:"data/country_names.json",queue:"queue.json"};
 const TIER_W={1:.15,2:.35,3:.70,4:.85,5:1.0};
@@ -568,7 +569,7 @@ const LAYER_FILES=[["dip","Pax Silica & WAICO membership"],["usc","US cloud regi
 const REPO_URL="https://github.com/bjharbison/silicon-dominoes/tree/showcase/showcase";
 const docCache={};
 let docSection="readme", docAudit=null;
-async function getText(u){if(docCache[u]!=null)return docCache[u];const r=await fetch(u,{cache:"no-store"});
+async function getText(u){if(docCache[u]!=null)return docCache[u];if(window.SD_EMBED&&u in SD_EMBED)return (docCache[u]=SD_EMBED[u]);const r=await fetch(u,{cache:"no-store"});
   if(!r.ok)throw new Error(u+" "+r.status);return (docCache[u]=await r.text())}
 
 /* Minimal Markdown renderer: headings, paragraphs, nested lists, tables, block quotes, fenced
@@ -792,7 +793,9 @@ function docsFromHash(){
 }
 
 /* ---------------- load ---------------- */
-async function getJSON(u){const r=await fetch(u,{cache:"no-store"});if(!r.ok)throw new Error(u+" "+r.status);return r.json()}
+// SD_EMBED is set only in the standalone single-file build (tools/build_standalone.py), which
+// inlines every file so the page opens from a CD or file:// with no server.
+async function getJSON(u){if(window.SD_EMBED&&u in SD_EMBED)return JSON.parse(SD_EMBED[u]);const r=await fetch(u,{cache:"no-store"});if(!r.ok)throw new Error(u+" "+r.status);return r.json()}
 (async function(){
   const st=document.getElementById("status");
   const entries=await Promise.allSettled(Object.entries(FILES).map(async([k,u])=>[k,await getJSON(u)]));

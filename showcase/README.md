@@ -76,6 +76,12 @@ python3 -m http.server 8765
 `showcase-update.ps1` (in Project knowledge, not in this repo) does the same from a separate
 checkout on Windows.
 
+**Offline, internal network or CD.** The page makes no requests outside `showcase/`: d3 and
+the world outlines are vendored in `vendor/` (see `vendor/README.md`), and the fonts fall back
+to system faces. To get a single file that opens by double-click with no server, run
+`python3 showcase/tools/build_standalone.py`, which writes `showcase/standalone.html` with every
+data file and document inlined. Rebuild it whenever the data changes; it is not committed.
+
 ## Relationship to the rest of the repo
 
 - Lives entirely in `showcase/` on the `showcase` branch. It never edits `map.html`, the
@@ -109,6 +115,8 @@ checkout on Windows.
 | `RUNLOG.md` | one entry per run | daily runs and audits (append) |
 | `tools/guard.py`, `tools/safe_push.sh` | push guard (see below) | build session only |
 | `tools/check_country.py` | record validator against `SPEC.md` §3–4 | build session only |
+| `vendor/` | d3 and the world outlines, with licences and checksums | build session |
+| `tools/build_standalone.py` | builds the single-file `standalone.html` for offline use | build session only |
 | `docs/showcase.gif` | the tour above, recorded from the live page | build session |
 
 ## Safety model
