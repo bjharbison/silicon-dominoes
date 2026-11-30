@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "SLB",
   "name": "Solomon Islands",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T21:20:36Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -73,7 +73,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2019",
-      "still_current": null,
+      "still_current": true,
       "summary": "The Coral Sea Cable system, about 4,700 km linking Sydney with Papua New Guinea and Honiara, was completed in 2019; Australia paid most of the cost, Vocus delivered it and Alcatel Submarine Networks laid the cable.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -110,14 +110,14 @@
       "base_model": null,
       "base_model_pole": null,
       "scale": "national",
-      "instrument_tier": 4,
+      "instrument_tier": 5,
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2022-08",
       "still_current": true,
-      "summary": "The government borrowed from China Exim to build 161 Huawei mobile broadband towers nationwide with CHEC, despite a KPMG warning of losses; by July 2025 about 40 sites were on air, with completion targeted for 2026.",
-      "announced_value_usd": null,
+      "summary": "The government borrowed from China Exim (CNY 449.9m, about USD 62.7m) to build 161 Huawei mobile broadband towers nationwide with CHEC; all 161 were completed and handed over on 31 July 2026.",
+      "announced_value_usd": 62700000,
       "verified_value_usd": null,
       "sources": [
         {
@@ -167,11 +167,19 @@
           "date": null,
           "retrieved_at": "2026-10-25T21:17:46Z",
           "opened": false
+        },
+        {
+          "url": "https://solomons.gov.sb/?p=69055",
+          "publisher": "Solomon Islands Government",
+          "source_tier": "S1",
+          "date": "2026-07-31",
+          "retrieved_at": "2026-11-30T19:30:00Z",
+          "opened": true
         }
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Tier 4: loan closed and sites partly operational (about 40 of 161 by July 2025, per state broadcaster SIBC), not yet at scale. Value left null because sources conflict: DCD gives CNY 449m reported as about US$96m, RFA US$65m, a search title US$66m. Operating operator not named in any opened source; Huawei is the equipment vendor, so pole prc."
+      "analyst_inference": "Tier 4: loan closed and sites partly operational (about 40 of 161 by July 2025, per state broadcaster SIBC), not yet at scale. Value left null because sources conflict: DCD gives CNY 449m reported as about US$96m, RFA US$65m, a search title US$66m. Operating operator not named in any opened source; Huawei is the equipment vendor, so pole prc. Audit 2026-11-30: government release (31 Jul 2026) reports formal completion and handover of all 161 towers; tier 4 -> 5, value from that release's own conversion. The KPMG warning is not on the pages read (Light Reading headline only), so it is removed from the summary."
     },
     {
       "id": "SLB-004",
@@ -221,7 +229,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "RFA/BenarNews is US-government funded, so treated as S4; reviewer may rate it S3. still_current false: the China-sceptic premier was ousted in February 2023 (search title only) and an undated SIBC item reports SINBIP sites on air in Malaita, so the refusal appears to have lapsed."
+      "analyst_inference": "RFA/BenarNews is US-government funded, so treated as S4; reviewer may rate it S3. still_current false: the China-sceptic premier was ousted in February 2023 (search title only) and an undated SIBC item reports SINBIP sites on air in Malaita, so the refusal appears to have lapsed. Audit 2026-11-30: Premier Suidani was removed in Feb 2023 and the Auki Communique cancelled; the July 2026 government handover lists 24 towers built in Malaita. The refusal has ended. The lean rule still counts reversals whatever their still_current (rule problem)."
     },
     {
       "id": "SLB-005",
@@ -290,7 +298,18 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "SLB-002",
+        "SLB-003",
+        "SLB-004"
+      ],
+      "note": "Weekly audit: 3 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Who operates the SINBIP Huawei towers (Our Telekom, bmobile-Vodafone, or a state entity), and what is the loan value in USD (sources give US$65m, US$66m and US$96m)?",
     "RAN/core vendors of Our Telekom and bmobile-Vodafone were not established (Our Telekom's 2017 4G release names no vendor).",

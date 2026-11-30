@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "ASM",
   "name": "American Samoa",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T09:20:27Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -46,8 +46,8 @@
         }
       ],
       "corroborated": false,
-      "confidence": "medium",
-      "analyst_inference": "Equipment vendor rule: Huawei supplied RAN and core, so pole prc. The launch article is a partner media release (S4); Bluesky's own FCC filing (S1) independently confirms Huawei covered equipment in its network, hence medium. still_current false: the April 2025 FCC filing reports removal and disposal complete (see ASM-002). Superseded by ASM-002 and ASM-003."
+      "confidence": "low",
+      "analyst_inference": "Equipment vendor rule: Huawei supplied RAN and core, so pole prc. The launch article is a partner media release (S4); Bluesky's own FCC filing (S1) independently confirms Huawei covered equipment in its network, hence medium. still_current false: the April 2025 FCC filing reports removal and disposal complete (see ASM-002). Superseded by ASM-002 and ASM-003. Audit 2026-11-30: FCC April 2025 filing (ASM-002) confirms Bluesky's Huawei equipment was fully replaced by June 2024 and destroyed by December 2024; still_current false. Audit 2026-11-30: confidence lowered to low under SPEC v0.2: tier >= 3, not corroborated, and more than one opened source, so the single-S1 exception does not apply (see rule problem 2)."
     },
     {
       "id": "ASM-002",
@@ -65,7 +65,7 @@
       "reversal_of": "Bluesky's Huawei-supplied LTE/WTTx mobile and core network (ASM-001)",
       "reversal_reason": "geopolitical",
       "date": "2024-12",
-      "still_current": null,
+      "still_current": true,
       "summary": "Under the FCC rip-and-replace programme, Bluesky removed its Huawei network equipment: FCC approved its reimbursement application in July 2022, physical replacement finished by June 2024, and destruction of the removed equipment completed in December 2024.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -97,7 +97,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Reversal reason geopolitical: the programme implements the US Secure Networks Act's national-security exclusion of Huawei/ZTE. Samoa News (S3) reports an FCC-approved cost estimate above $49.9m and prorated allocation above $19.75m; values left null because these are approval figures relayed second-hand and the filings opened state no funds received. The April 2025 filing says software, optimisation and VoLTE work continue and cites a funding shortfall."
+      "analyst_inference": "Reversal reason geopolitical: the programme implements the US Secure Networks Act's national-security exclusion of Huawei/ZTE. Samoa News (S3) reports an FCC-approved cost estimate above $49.9m and prorated allocation above $19.75m; values left null because these are approval figures relayed second-hand and the filings opened state no funds received. The April 2025 filing says software, optimisation and VoLTE work continue and cites a funding shortfall. Audit 2026-11-30: newer information: FCC set 8 May 2026 RRD deadline for Priority 1 recipients; AST Telecom among 26 firms granted extensions (Broadband Breakfast). Final close-out not confirmed."
     },
     {
       "id": "ASM-003",
@@ -115,7 +115,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2024-02-13",
-      "still_current": null,
+      "still_current": true,
       "summary": "Bluesky switched on an Ericsson-built network in American Samoa: Ericsson Radio System plus cloud core, unified data management and IMS, supporting 3G, 4G and non-standalone 5G. The upgrade began in 2022 and replaced Huawei equipment.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -165,7 +165,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2018-04-21",
-      "still_current": null,
+      "still_current": true,
       "summary": "The ASTCA-owned American Samoa branch of the TE SubCom-built Hawaiki trans-Pacific cable landed at Tafuna in April 2018, linking the territory to Hawaii, the US West Coast, Australia and New Zealand; planned cost close to $30 million.",
       "announced_value_usd": 30000000,
       "verified_value_usd": null,
@@ -197,7 +197,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Equipment vendor rule: TE SubCom manufactured the cable, so pole us; supplier attribution comes from Computerworld only. Announced value is the governor's 'close to $30 million' planned cost, treated as approximate. Samoa News notes ASG Employees Retirement Fund support, but its financing role is not specified, so financier null. Pre-2020; in use per 2020 SubTel report, not reconfirmed for 2026."
+      "analyst_inference": "Equipment vendor rule: TE SubCom manufactured the cable, so pole us; supplier attribution comes from Computerworld only. Announced value is the governor's 'close to $30 million' planned cost, treated as approximate. Samoa News notes ASG Employees Retirement Fund support, but its financing role is not specified, so financier null. Pre-2020; in use per 2020 SubTel report, not reconfirmed for 2026. Audit 2026-11-30: newer information: Spur went live July 2018 (Samoa News/RNZ)."
     }
   ],
   "layers_searched": {
@@ -225,7 +225,19 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "ASM-001",
+        "ASM-002",
+        "ASM-003",
+        "ASM-004"
+      ],
+      "note": "Weekly audit: 4 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "ASTCA (government telco) RAN, core and access-network vendors; whether ASTCA held any Huawei/ZTE covered equipment (none found in one search).",
     "Bluesky rip-and-replace: final SCRP certification and actual reimbursement received; FCC-approved cost figures ($49.9m estimate, $19.75m prorated allocation) seen only via Samoa News.",

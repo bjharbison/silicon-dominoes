@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "VAT",
   "name": "Holy See (Vatican City State)",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T21:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -81,7 +81,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2026-02-17",
-      "still_current": null,
+      "still_current": true,
       "summary": "The Governorate's telecoms and IT director said state data are stored and processed in data centres inside Vatican territory, with more server clusters planned and data-centre areas being engineered to host AI solutions on-premise.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -149,7 +149,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2025",
-      "still_current": null,
+      "still_current": true,
       "summary": "Italian operator TIM completed 5G mobile coverage of Vatican territory in 2025, according to the Governorate's IT director; Vodafone 5G coverage was still in progress and Castel Gandolfo coverage was being designed.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -207,7 +207,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Both opened sources appear to reproduce the same vendor press release (same facts and integrator quote), so they are not independent and corroboration is false. Pre-2020; current use not confirmed."
+      "analyst_inference": "Both opened sources appear to reproduce the same vendor press release (same facts and integrator quote), so they are not independent and corroboration is false. Pre-2020; current use not confirmed. Audit 2026-11-30: newer information: ioimage was later acquired (by DVTel, 2010). The system's current status is unknown."
     },
     {
       "id": "VAT-006",
@@ -267,7 +267,18 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "VAT-002",
+        "VAT-004",
+        "VAT-005"
+      ],
+      "note": "Weekly audit: 3 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Which AI products or model providers were used in the Governorate's AI proofs of concept and planned on-premise AI hosting (Feb 2026 interview names none).",
     "Radio/core equipment vendor for TIM's (2025) and Vodafone's 5G coverage of Vatican territory and Castel Gandolfo.",

@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "IMN",
   "name": "Isle of Man",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T13:21:04Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -55,7 +55,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Date is the latest opened confirmation of Huawei in the live mobile network; the 4G launch date was not given in the Capacity article (undated in fetch). Huawei's share versus other suppliers (Manx Telecom described a multi-provider strategy) is not stated. Whether Huawei kit remains after the Dec 2020 HRV framework and the May 2026 JT acquisition is unknown, so still_current null. Medium rather than high because the Capacity article is undated."
+      "analyst_inference": "Date is the latest opened confirmation of Huawei in the live mobile network; the 4G launch date was not given in the Capacity article (undated in fetch). Huawei's share versus other suppliers (Manx Telecom described a multi-provider strategy) is not stated. Whether Huawei kit remains after the Dec 2020 HRV framework and the May 2026 JT acquisition is unknown, so still_current null. Medium rather than high because the Capacity article is undated. Audit 2026-11-30: newer information: JT Group and CVC DIF agreed to buy Manx Telecom (Oct 2025) and completed the deal in May 2026 (DCD tag page). JT's own network runs on Ericsson. The Huawei status of Manx Telecom's mobile network now is unknown."
     },
     {
       "id": "IMN-002",
@@ -97,7 +97,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Coded as reversal of the in-service tier-5 Huawei deployment. The announcement is a policy commitment to legislate; enactment of Manx HRV legislation and actual removal were not confirmed in this run, hence medium. Government said the UK ban on new Huawei kit from 31 Dec 2020 extends to island providers via the UK supply chain."
+      "analyst_inference": "Coded as reversal of the in-service tier-5 Huawei deployment. The announcement is a policy commitment to legislate; enactment of Manx HRV legislation and actual removal were not confirmed in this run, hence medium. Government said the UK ban on new Huawei kit from 31 Dec 2020 extends to island providers via the UK supply chain. Audit 2026-11-30: checker partly_supported. The content matches the gov.im release. The tier does not: tier 5 (operational) is too high for a statement that the island will develop a framework and seek legislation. That is tier 1-2. The gov.im page itself carries no date (15 Dec 2020 comes from the URL and news listing)."
     },
     {
       "id": "IMN-003",
@@ -181,7 +181,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Owner-operator Manx Telecom is Manx-incorporated, so domestic; but it was owned by UK fund Basalt Infrastructure Partners in 2024 and JT Group (owned by the Government of Jersey) completed its acquisition on 20 May 2026, so a reviewer may prefer pole third. Date from the DCD tag listing. Both sources are the same outlet, so not corroborated and confidence low."
+      "analyst_inference": "Owner-operator Manx Telecom is Manx-incorporated, so domestic; but it was owned by UK fund Basalt Infrastructure Partners in 2024 and JT Group (owned by the Government of Jersey) completed its acquisition on 20 May 2026, so a reviewer may prefer pole third. Date from the DCD tag listing. Both sources are the same outlet, so not corroborated and confidence low. Audit 2026-11-30: newer information: Manx Telecom is now owned by JT/CVC DIF (completed May 2026)."
     },
     {
       "id": "IMN-005",
@@ -241,7 +241,18 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "IMN-001",
+        "IMN-002",
+        "IMN-004"
+      ],
+      "note": "Weekly audit: 3 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Whether the Isle of Man enacted high-risk-vendor telecoms legislation after the Dec 2020 framework, and its removal deadline.",
     "Whether Manx Telecom has removed Huawei from its mobile RAN/core, and its 5G vendor following the May 2026 JT Group acquisition (JT uses Ericsson in Guernsey).",

@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "AIA",
   "name": "Anguilla",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T05:20:02Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -158,7 +158,14 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [],
+      "note": "Weekly audit: no changes needed; selected findings supported."
+    }
+  ],
   "research_gaps": [
     "Camera and video-management vendor for the Digicel island-wide CCTV network (check for Hikvision/Dahua), contract value, and whether AI analytics or plate recognition were added.",
     "Award outcome and supplier for procurement 2026/MICUHITES/DITES/41 (CCTV and access control for Government HQ, AG Chambers and Magistrate Court; closed 2 June 2026).",

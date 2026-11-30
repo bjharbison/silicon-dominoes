@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "BES",
   "name": "Bonaire, Sint Eustatius and Saba",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T09:19:31Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -174,7 +174,14 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [],
+      "note": "Weekly audit: no changes needed; selected findings supported."
+    }
+  ],
   "research_gaps": [
     "RAN/core equipment vendors for Bonaire mobile operators (Digicel Bonaire, Flow/Kla, Telbo) and for Satel (Saba) and EUTEL (Statia); Digicel's 2017 ZTE LTE deal covered 26 unnamed markets, Bonaire inclusion not established.",
     "Supplier of the CELIA Bonaire (and Curacao) branch and whether a supply contract and value were published; confirm the scope of EU CEF Digital co-financing.",

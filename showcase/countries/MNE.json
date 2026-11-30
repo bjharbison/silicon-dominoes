@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "MNE",
   "name": "Montenegro",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T17:19:24Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -54,8 +54,8 @@
         }
       ],
       "corroborated": false,
-      "confidence": "medium",
-      "analyst_inference": "Ericsson (Sweden) is the RAN vendor, so pole third. All three sources are the vendor's own releases, so not corroborated; single-issuer S1 permits medium. Core-network vendor not stated. EUR 12.5m not converted (no source-date rate applied). Crnogorski Telekom is a Magyar Telekom/Deutsche Telekom subsidiary per general knowledge, not verified in opened sources."
+      "confidence": "low",
+      "analyst_inference": "Ericsson (Sweden) is the RAN vendor, so pole third. All three sources are the vendor's own releases, so not corroborated; single-issuer S1 permits medium. Core-network vendor not stated. EUR 12.5m not converted (no source-date rate applied). Crnogorski Telekom is a Magyar Telekom/Deutsche Telekom subsidiary per general knowledge, not verified in opened sources. Audit 2026-11-30: confidence lowered to low under SPEC v0.2: tier >= 3, not corroborated, and more than one opened source, so the single-S1 exception does not apply (see rule problem 2)."
     },
     {
       "id": "MNE-002",
@@ -126,13 +126,13 @@
       "base_model": null,
       "base_model_pole": null,
       "scale": "national",
-      "instrument_tier": 3,
+      "instrument_tier": 1,
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
-      "date": "2026-10-20",
+      "date": "2026-03-25",
       "still_current": null,
-      "summary": "4iG IT signed a definitive contract with Montenegro's Ministry of Public Works for a EUR 54.25m law-enforcement technology programme: IT and telecom system integration, equipment supply and installation, training and ongoing support for police and border police.",
+      "summary": "Montenegro selected Hungary's 4iG to negotiate a EUR 54.25m law-enforcement technology programme (IT and telecom integration, equipment, training and support for police and border police); by late September 2026 it was still under negotiation.",
       "announced_value_usd": null,
       "verified_value_usd": null,
       "sources": [
@@ -159,11 +159,19 @@
           "date": "2026-03-26",
           "retrieved_at": "2026-10-25T17:17:37Z",
           "opened": true
+        },
+        {
+          "url": "https://www.hungarianconservative.com/?p=85459",
+          "publisher": "Hungarian Conservative",
+          "source_tier": "S3",
+          "date": "2026-09-28",
+          "retrieved_at": "2026-11-30T19:30:00Z",
+          "opened": true
         }
       ],
       "corroborated": false,
-      "confidence": "medium",
-      "analyst_inference": "Pole null: 4iG is the integrator, and the spec assigns IT equipment to its vendor, which no source names; ongoing support may give 4iG access (then third), so a reviewer may recode. IntelliNews covers only the March selection, not the October signing, so the signed contract rests on 4iG's own S1 statements. EUR 54.25m is the government-set budget, not converted. Whether it includes video surveillance or AI analytics is not stated."
+      "confidence": "low",
+      "analyst_inference": "Pole null: 4iG is the integrator, and the spec assigns IT equipment to its vendor, which no source names; ongoing support may give 4iG access (then third), so a reviewer may recode. IntelliNews covers only the March selection, not the October signing, so the signed contract rests on 4iG's own S1 statements. EUR 54.25m is the government-set budget, not converted. Whether it includes video surveillance or AI analytics is not stated. Audit 2026-11-30: checker found no definitive contract: 4iG's 25 Mar 2026 filing calls the selection not a contractual commitment, and Hungarian Conservative (28 Sep 2026) says the programme was still being negotiated. The Ministry of Public Works is not named in any source read. Verdict not_supported for the October 2026 signing; tier 3 -> 1, date set to the selection, confidence low, pole stays null."
     },
     {
       "id": "MNE-004",
@@ -239,7 +247,17 @@
       "null_reason": "only a PM statement on 'green data centres' surfaced in search snippets; no AI-specific power project evidenced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "MNE-001",
+        "MNE-003"
+      ],
+      "note": "Weekly audit: 2 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "RAN/core vendors for One Montenegro (4iG) and m:tel not established; does either run Huawei or ZTE equipment, and has Montenegro adopted the EU 5G Toolbox restrictions?",
     "Core-network vendor at Crnogorski Telekom not stated in Ericsson releases.",

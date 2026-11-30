@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "NIU",
   "name": "Niue",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T17:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -23,7 +23,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2020-07-22",
-      "still_current": null,
+      "still_current": true,
       "summary": "The SubCom-built Manatua One Polynesia cable gave Niue its first submarine cable, replacing sole reliance on satellite; Telecom Niue holds Niue's share. The Niue government announced local ready-for-service in May 2021 after landing work at Makefu.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -54,8 +54,8 @@
         }
       ],
       "corroborated": false,
-      "confidence": "medium",
-      "analyst_inference": "Equipment vendor rule: SubCom (US) supplied the cable, so pole us; consistent with COK-002. Dates conflict: the July 2020 consortium release lists Niue as live, while TV Niue reports the cable brought ashore at Makefu in December 2020 and government-declared ready for service on 13 May 2021; date set to the consortium RFS. TV Niue is a government-owned broadcaster, treated as S4, so single opened S1 carries medium. Values not stated."
+      "confidence": "low",
+      "analyst_inference": "Equipment vendor rule: SubCom (US) supplied the cable, so pole us; consistent with COK-002. Dates conflict: the July 2020 consortium release lists Niue as live, while TV Niue reports the cable brought ashore at Makefu in December 2020 and government-declared ready for service on 13 May 2021; date set to the consortium RFS. TV Niue is a government-owned broadcaster, treated as S4, so single opened S1 carries medium. Values not stated. Audit 2026-11-30: confidence lowered to low under SPEC v0.2: tier >= 3, not corroborated, and more than one opened source, so the single-S1 exception does not apply (see rule problem 2)."
     },
     {
       "id": "NIU-002",
@@ -108,7 +108,7 @@
       "reversal_reason": null,
       "date": "2022-05",
       "still_current": null,
-      "summary": "The Government of Niue consolidated its on-island IT onto a Lenovo ThinkAgile VX hyperconverged cluster running VMware vSAN, installed by NZ integrator Aiscorp, serving all 22 departments plus schools and the bank; older hardware became disaster recovery.",
+      "summary": "The Government of Niue consolidated its on-island IT onto a Lenovo ThinkAgile VX hyperconverged cluster running VMware vSAN, shipped by NZ firm Aiscorp and installed by an on-island team, serving all 22 departments plus schools and the bank.",
       "announced_value_usd": null,
       "verified_value_usd": null,
       "sources": [
@@ -131,7 +131,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Pole left null: under the IT-equipment rule control is split between Lenovo hardware/firmware (PRC-headquartered) and VMware virtualisation software (US, Broadcom-owned); which dominates is a reviewer call. Coded as facilities because it is the government's primary compute platform, not a data-centre building. Intelligent CIO appears to relay the same case study, so not independent. Install date unknown; date is first report. A Lenovo-hosted case study surfaced in search but was not fetched (PRC vendor site)."
+      "analyst_inference": "Pole left null: under the IT-equipment rule control is split between Lenovo hardware/firmware (PRC-headquartered) and VMware virtualisation software (US, Broadcom-owned); which dominates is a reviewer call. Coded as facilities because it is the government's primary compute platform, not a data-centre building. Intelligent CIO appears to relay the same case study, so not independent. Install date unknown; date is first report. A Lenovo-hosted case study surfaced in search but was not fetched (PRC vendor site). Audit 2026-11-30: Aiscorp shipped the kit with documentation; a team on Niue installed it without on-site experts."
     },
     {
       "id": "NIU-004",
@@ -173,7 +173,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Reason coded regulatory (unlicensed operation under the 1989 Act); national security and protection of the local operator's investment were also cited, so a reviewer may prefer commercial or geopolitical. Tier 2 is a judgement: what was reversed was informal roaming use, not a contract. Superseded by the May 2026 temporary licence (NIU-005), hence still_current false."
+      "analyst_inference": "Reason coded regulatory (unlicensed operation under the 1989 Act); national security and protection of the local operator's investment were also cited, so a reviewer may prefer commercial or geopolitical. Tier 2 is a judgement: what was reversed was informal roaming use, not a contract. Superseded by the May 2026 temporary licence (NIU-005), hence still_current false. Audit 2026-11-30: newer information: Reversed: a gov.nu release dated 19 Mar 2026 (seen in a search snippet) says Niue granted Starlink a temporary 12-month licence. A gov.nu release (search snippet) also says SpaceX told the regulator it had deactivated Starlink roaming worldwide from 22 Aug 2024."
     },
     {
       "id": "NIU-005",
@@ -207,7 +207,7 @@
       ],
       "corroborated": false,
       "confidence": "medium",
-      "analyst_inference": "Tier 4 because a licence was issued; it is temporary (trial to about May 2027), so in-force status at run date not separately confirmed. Single opened S1 carries medium. Reverses the 2024 restriction (NIU-004)."
+      "analyst_inference": "Tier 4 because a licence was issued; it is temporary (trial to about May 2027), so in-force status at run date not separately confirmed. Single opened S1 carries medium. Reverses the 2024 restriction (NIU-004). Audit 2026-11-30: checker partly_supported. Date is wrong. The government's media-release PDF is dated 19 March 2026, not 12 May 2026, and other coverage from mid-March 2026 agrees. The licence terms match: temporary 12-month Spectrum and Internet Communications Licence after compliance checks, with monitoring. The release says Telecom Niue is deploying two new sites in Alofi. This was confirmed only from search snippets: the gov.nu page and PDF could not be fetched (URL-length rejection or permission denial). Newer: Licence runs 12 months from Mar 2026, so it is up for review or renewal around Mar 2027."
     }
   ],
   "layers_searched": {
@@ -234,7 +234,19 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "NIU-001",
+        "NIU-003",
+        "NIU-004",
+        "NIU-005"
+      ],
+      "note": "Weekly audit: 4 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Radio access and packet core vendor for Telecom Niue's 2018 4G network and the 2026 new sites at Alofi and Tuapa (check for Huawei/ZTE).",
     "Resolve the Manatua date conflict for Niue: consortium RFS July 2020 versus TV Niue reports of December 2020 landing at Makefu and May 2021 local RFS.",

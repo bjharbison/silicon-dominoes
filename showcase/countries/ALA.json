@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "ALA",
   "name": "Åland Islands",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T05:19:14Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -125,7 +125,14 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [],
+      "note": "Weekly audit: no changes needed; selected findings supported."
+    }
+  ],
   "research_gaps": [
     "Current RAN/core vendors for Åland's mobile operators (Ålands Mobiltelefon/Ålcom, Telia, Elisa) including any 5G deployment; whether Finland's Huawei/ZTE restrictions affected Åland operators.",
     "GlobalConnect Stockholm–Turku via Åland cable: equipment supplier, Åland landing site, whether construction started in 2026 and go-live status.",

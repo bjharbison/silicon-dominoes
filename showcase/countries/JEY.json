@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "JEY",
   "name": "Jersey",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T13:21:22Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -55,7 +55,7 @@
       ],
       "corroborated": true,
       "confidence": "high",
-      "analyst_inference": "Date is the earliest dated opened source confirming ZTE in Jersey networks; the ZTE 4G deployment itself predates it (Total Telecom item undated, test bed due mid-2019). Tier 5 because the 4G network was live. DCD (July 2023) said JT's 4G still used ZTE then; JT's Ericsson 5G network (JEY-005) is replacing it, but completion of ZTE removal was not confirmed, so still_current null."
+      "analyst_inference": "Date is the earliest dated opened source confirming ZTE in Jersey networks; the ZTE 4G deployment itself predates it (Total Telecom item undated, test bed due mid-2019). Tier 5 because the 4G network was live. DCD (July 2023) said JT's 4G still used ZTE then; JT's Ericsson 5G network (JEY-005) is replacing it, but completion of ZTE removal was not confirmed, so still_current null. Audit 2026-11-30: newer information: JT decided in 2020 to drop ZTE and moved to Ericsson 5G in 2025 (see JEY-003, JEY-005)."
     },
     {
       "id": "JEY-002",
@@ -123,7 +123,7 @@
       "reversal_of": "ZTE equipment in JT's existing mobile network (JEY-001)",
       "reversal_reason": "geopolitical",
       "date": "2020-04",
-      "still_current": null,
+      "still_current": true,
       "summary": "JT decided in early 2020, announced with its April results, to move away from ZTE equipment, which the UK rates high risk; in 2021 it said high-risk-vendor kit would leave its 2G-4G networks by 2027.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -171,7 +171,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Reason coded geopolitical because sources tie the decision to the UK security designation of ZTE as high risk. Exact April 2020 announcement not opened; month taken from Channel 103's reference to JT's April annual results. The 2021 Guernsey Press item refers to JT across the Channel Islands, not Jersey specifically. Removal completion unconfirmed."
+      "analyst_inference": "Reason coded geopolitical because sources tie the decision to the UK security designation of ZTE as high risk. Exact April 2020 announcement not opened; month taken from Channel 103's reference to JT's April annual results. The 2021 Guernsey Press item refers to JT across the Channel Islands, not Jersey specifically. Removal completion unconfirmed. Audit 2026-11-30: newer information: JT's Ericsson 5G SA went live from May 2025, and the rollout extended to Guernsey from Jun 2026."
     },
     {
       "id": "JEY-004",
@@ -229,7 +229,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Tier 5 is the tier of the thing reversed (live ZTE 4G kit). Medium because the 2020 step was a ministerial alignment statement and adoption of P.47/2024 (debate scheduled 10 September 2024) was not confirmed in opened sources; no Jersey removal deadline or removal order was found. The 2023 consultation does not name Huawei or ZTE."
+      "analyst_inference": "Tier 5 is the tier of the thing reversed (live ZTE 4G kit). Medium because the 2020 step was a ministerial alignment statement and adoption of P.47/2024 (debate scheduled 10 September 2024) was not confirmed in opened sources; no Jersey removal deadline or removal order was found. The 2023 consultation does not name Huawei or ZTE. Audit 2026-11-30: newer information: P.47/2024 adopted 10 Sep 2024. JCRA consulted on telecoms security guidance in Aug 2025. R.68/2026 lays a telecoms security Code of Practice before the Assembly."
     },
     {
       "id": "JEY-005",
@@ -247,7 +247,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2025-05-27",
-      "still_current": null,
+      "still_current": true,
       "summary": "JT's new end-to-end Ericsson 5G network (core, RAN, managed services, contracted 2023) began going live in Jersey in May 2025, starting in St Ouen, with phased rollout and full standalone service expected by end-2025.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -279,7 +279,7 @@
       ],
       "corroborated": true,
       "confidence": "high",
-      "analyst_inference": "Ericsson (Sweden) as equipment vendor sets pole third. Tier 4 because rollout had started but island-wide completion was not confirmed. DCD says the project replaces JT's ZTE-based 4G network. The GBP 80m (~USD 101m per DCD) investment covers the Channel Islands, not Jersey alone, so value left null."
+      "analyst_inference": "Ericsson (Sweden) as equipment vendor sets pole third. Tier 4 because rollout had started but island-wide completion was not confirmed. DCD says the project replaces JT's ZTE-based 4G network. The GBP 80m (~USD 101m per DCD) investment covers the Channel Islands, not Jersey alone, so value left null. Audit 2026-11-30: newer information: JT began its Ericsson 5G rollout in Guernsey in Jun 2026 (ISPreview/DCD snippets)."
     },
     {
       "id": "JEY-006",
@@ -362,8 +362,8 @@
         }
       ],
       "corroborated": false,
-      "confidence": "medium",
-      "analyst_inference": "Used through Microsoft's service, so pole us; underlying model not stated, so base_model null. Tier 5 because it is available government-wide and in daily use; contract terms and value not disclosed. still_current true as of the February 2026 answer. WQ.132/2025 documents the AI Steering Group and internal AI policy only. Both sources are one government, so not corroborated; single-S1 rule allows medium."
+      "confidence": "low",
+      "analyst_inference": "Used through Microsoft's service, so pole us; underlying model not stated, so base_model null. Tier 5 because it is available government-wide and in daily use; contract terms and value not disclosed. still_current true as of the February 2026 answer. WQ.132/2025 documents the AI Steering Group and internal AI policy only. Both sources are one government, so not corroborated; single-S1 rule allows medium. Audit 2026-11-30: confidence lowered to low under SPEC v0.2: tier >= 3, not corroborated, and more than one opened source, so the single-S1 exception does not apply (see rule problem 2)."
     }
   ],
   "layers_searched": {
@@ -390,7 +390,20 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "JEY-001",
+        "JEY-003",
+        "JEY-004",
+        "JEY-005",
+        "JEY-007"
+      ],
+      "note": "Weekly audit: 5 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Whether the States Assembly adopted P.47/2024 (Telecommunications Law amendment regulations) on or after 10 September 2024, and whether any high-risk-vendor designation or removal order with a deadline followed.",
     "Whether JT has completed removal of ZTE equipment from its Jersey 2G-4G networks, and completion of its Ericsson 5G standalone rollout.",

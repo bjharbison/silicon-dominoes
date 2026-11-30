@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "WLF",
   "name": "Wallis and Futuna",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T21:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -79,7 +79,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "French/EU controllers are 'third' (PYF/NCL convention). ASN is named as Tui-Samoa supplier by SSCC and Outremers360; neither states separately who built the Wallis/Futuna branch segments, so branch supplier is inferred from the system contract. SSCC release coded S1 as the project company's notice; a reviewer could treat it as S4. Tier 4: landings and connections documented, but contemporaneous sources expected commercial service from spring/March 2018 and activation was not confirmed in this run. AFD (EUR 13m) and Outremers360 (EUR 11m) disagree on the AFD amount; EUR not converted, so USD null. Pre-2020; current status not checked."
+      "analyst_inference": "French/EU controllers are 'third' (PYF/NCL convention). ASN is named as Tui-Samoa supplier by SSCC and Outremers360; neither states separately who built the Wallis/Futuna branch segments, so branch supplier is inferred from the system contract. SSCC release coded S1 as the project company's notice; a reviewer could treat it as S4. Tier 4: landings and connections documented, but contemporaneous sources expected commercial service from spring/March 2018 and activation was not confirmed in this run. AFD (EUR 13m) and Outremers360 (EUR 11m) disagree on the AFD amount; EUR not converted, so USD null. Pre-2020; current status not checked. Audit 2026-11-30: newer information: Landing dates confirmed by search snippets: Wallis 19 Nov 2017 (French embassy NZ, Outremers360) and Futuna 28 Nov 2017 (Outremers360). AFD provided a EUR 13m bridge loan for the branches."
     },
     {
       "id": "WLF-002",
@@ -97,7 +97,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2014-09-09",
-      "still_current": null,
+      "still_current": true,
       "summary": "AFD lent XPF 370m from September 2014 to finance the territory's first mobile network, a 3G network upgradeable to 4G run by the SPT and designed to keep local service if satellite links fail; AFD lists the project as completed.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -113,7 +113,7 @@
       ],
       "corroborated": false,
       "confidence": "medium",
-      "analyst_inference": "Pole null: the radio/core equipment vendor is not named in the opened source, so the equipment-rule controller is unknown; SPT is a territorial service (domestic) but is the operator, not the vendor. Tier 4 (financing closed); AFD's 'completed' status suggests operation but commissioning was not separately confirmed. XPF not converted. Pre-2020; still_current not checked."
+      "analyst_inference": "Pole null: the radio/core equipment vendor is not named in the opened source, so the equipment-rule controller is unknown; SPT is a territorial service (domestic) but is the operator, not the vendor. Tier 4 (financing closed); AFD's 'completed' status suggests operation but commissioning was not separately confirmed. XPF not converted. Pre-2020; still_current not checked. Audit 2026-11-30: newer information: RNZ, 23 Dec 2015: mobile service switched on. A 2024 SPT tender (2024-T-AO-10-SPT) adds a pylon to the Manuia mobile network."
     }
   ],
   "layers_searched": {
@@ -141,7 +141,17 @@
       "null_reason": "no AI-specific power evidence surfaced; one unopened item on the electricity utility EEWF suspending contracts was not AI-related"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "WLF-001",
+        "WLF-002"
+      ],
+      "note": "Weekly audit: 2 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Radio and core equipment vendor of SPT's Manuia mobile network (3G, later 4G), including any Huawei or ZTE equipment.",
     "Date commercial service over Tui-Samoa started for Wallis and Futuna (expected March/spring 2018) and whether ASN supplied the branch segments; current backup arrangement (satellite provider).",

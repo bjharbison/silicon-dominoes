@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "TCD",
   "name": "Chad",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T01:19:22Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -18,12 +18,12 @@
       "base_model": null,
       "base_model_pole": null,
       "scale": "national",
-      "instrument_tier": 4,
+      "instrument_tier": 5,
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2020-07-07",
-      "still_current": null,
+      "still_current": true,
       "summary": "Huawei is EPC contractor for Chad's China Exim-financed ICT modernisation project (PMICE): 1,200 km south-east fibre backbone, 50 km N'Djamena loop and SOTEL Tchad upgrade with 200 2G/3G/4G sites and a new core; groundbreaking July 2020.",
       "announced_value_usd": 189000000,
       "verified_value_usd": null,
@@ -71,7 +71,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Huawei is the equipment vendor/EPC, so pole prc; core-network upgrade of the state operator is the most control-relevant component. Tier 4: loan signed 2019, ratified April 2020, construction started July 2020. No completion confirmed: DCD (Jan 2026) reports a EUR 175m 'Phase I' start covering the same components, unclear whether a relaunch or new phase. USD 189m is the loan at signing and covers the whole bundle including the data centre (TCD-002). OSIRIS 2020 piece cites Huawei as source, so S4. Corroboration of Huawei's role rests on AidData and Ecofin; AidData compiles from secondary reports, so a reviewer may discount independence.",
+      "analyst_inference": "Huawei is the equipment vendor/EPC, so pole prc; core-network upgrade of the state operator is the most control-relevant component. Tier 4: loan signed 2019, ratified April 2020, construction started July 2020. No completion confirmed: DCD (Jan 2026) reports a EUR 175m 'Phase I' start covering the same components, unclear whether a relaunch or new phase. USD 189m is the loan at signing and covers the whole bundle including the data centre (TCD-002). OSIRIS 2020 piece cites Huawei as source, so S4. Corroboration of Huawei's role rests on AidData and Ecofin; AidData compiles from secondary reports, so a reviewer may discount independence. Audit 2026-11-30: AidData and TechAfrica News (5 Jan 2026) report PMICE Phase I inaugurated at Sarh and provisionally accepted by early January 2026 (EUR 175.1m); tier 4 -> 5.",
       "bundle_id": "TCD-B1"
     },
     {
@@ -138,7 +138,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Owner-operator is the Chadian state, so pole domestic under the building rule; Huawei is builder and China Exim financier. IT equipment inside is likely Huawei-supplied (would be prc under the equipment rule) but not confirmed. Tier 4: built, not yet operational as of Feb 2026. Not an AI campus; no accelerators reported. Digital Business Africa headline mentions fears about China but the page body did not load. Value carried on TCD-001.",
+      "analyst_inference": "Owner-operator is the Chadian state, so pole domestic under the building rule; Huawei is builder and China Exim financier. IT equipment inside is likely Huawei-supplied (would be prc under the equipment rule) but not confirmed. Tier 4: built, not yet operational as of Feb 2026. Not an AI campus; no accelerators reported. Digital Business Africa headline mentions fears about China but the page body did not load. Value carried on TCD-001. Audit 2026-11-30: newer information: 19 May 2026: building complete, equipment installed, ANSICE security audit done (Digital Business Africa). Chad also exploring Cybastion (US) for audit, certification and commissioning (OSIRIS). Not yet launched as of mid-2026.",
       "bundle_id": "TCD-B1"
     },
     {
@@ -189,7 +189,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "SpaceX controls constellation and terminals, so pole us. Tier 5 as a live commercial service; subscriber numbers unknown. still_current true because a June 2026 report describes the government discussing Starlink pricing and service quality with the company in Washington, implying continued operation. Other reports date a licence approval to Nov 2024; APA gives 13 March 2025 for the signed authorisation."
+      "analyst_inference": "SpaceX controls constellation and terminals, so pole us. Tier 5 as a live commercial service; subscriber numbers unknown. still_current true because a June 2026 report describes the government discussing Starlink pricing and service quality with the company in Washington, implying continued operation. Other reports date a licence approval to Nov 2024; APA gives 13 March 2025 for the signed authorisation. Audit 2026-11-30: newer information: 27 Aug 2025 decree requires Starlink user identification with ARCEP. Concerns about prices and quality were raised with SpaceX during a 23-31 May 2026 Washington mission."
     },
     {
       "id": "TCD-004",
@@ -265,7 +265,18 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "TCD-001",
+        "TCD-002",
+        "TCD-003"
+      ],
+      "note": "Weekly audit: 3 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Has PMICE (Huawei/China Exim) been completed? Status of the 1,200 km backbone and SOTEL core upgrade; is the EUR 175m 'Phase I' reported by DCD in Jan 2026 the same project relaunched or a new phase, and who finances it?",
     "Who supplies RAN and core for Airtel Tchad and Moov Africa Tchad? Not found; Airtel announced a ~USD 90m network plan in 2025 with no vendor named.",

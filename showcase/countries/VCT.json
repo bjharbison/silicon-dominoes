@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "VCT",
   "name": "Saint Vincent and the Grenadines",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T05:20:27Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -81,7 +81,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Background mention only, not a dedicated SVG award; tier 5 assumes the Digicel GSM network was operational on Ericsson kit. Pre-2020; Digicel's 2018 LTE launch (BNamericas, opened) named no vendor, so current vendor unknown."
+      "analyst_inference": "Background mention only, not a dedicated SVG award; tier 5 assumes the Digicel GSM network was operational on Ericsson kit. Pre-2020; Digicel's 2018 LTE launch (BNamericas, opened) named no vendor, so current vendor unknown. Audit 2026-11-30: newer information: Later Digicel Caribbean vendor mix shifted: ZTE 4G LTE agreement across 26 Caribbean/Central American markets (Mar 2017, search snippet only); Digicel also used Huawei for Digicel Play (2016). SVG-specific current vendor unknown."
     },
     {
       "id": "VCT-003",
@@ -99,7 +99,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2019-05",
-      "still_current": null,
+      "still_current": true,
       "summary": "A World Bank-funded CARCIP subsea fibre cable, delivered as a government–Digicel partnership, linked mainland St Vincent with Bequia, Mustique, Canouan, Union Island, Carriacou and Grenada; subsea laying was completed May 2019, terrestrial network due later.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -122,8 +122,8 @@
         }
       ],
       "corroborated": false,
-      "confidence": "medium",
-      "analyst_inference": "Pole null: equipment vendor (sets pole for cables) not named and asset owner/operator under the PPP unclear. World Bank financier does not set pole. Tier 4: subsea laying done, network completion not confirmed. Single opened S1 (NBC echoes it, S4), so medium."
+      "confidence": "low",
+      "analyst_inference": "Pole null: equipment vendor (sets pole for cables) not named and asset owner/operator under the PPP unclear. World Bank financier does not set pole. Tier 4: subsea laying done, network completion not confirmed. Single opened S1 (NBC echoes it, S4), so medium. Audit 2026-11-30: newer information: Searchlight (Mar 2021): Grenadines broadband delayed by rate negotiations with Digicel for third-party cable access. Audit 2026-11-30: confidence lowered to low under SPEC v0.2: tier >= 3, not corroborated, and more than one opened source, so the single-S1 exception does not apply (see rule problem 2)."
     },
     {
       "id": "VCT-004",
@@ -142,7 +142,7 @@
       "reversal_reason": null,
       "date": "2025-08-08",
       "still_current": null,
-      "summary": "Taiwan-funded police CCTV ('Intelligent Video Analytics') programme: 172 cameras in Phase 1 (2021); Phase 2, launched March 2023 and including licence-plate recognition cameras, closed August 2025 with nearly 300 cameras across 20+ sites.",
+      "summary": "Taiwan-funded police CCTV ('Intelligent Video Analytics') programme: 186 CCTV plus 14 facial-recognition and car-counting cameras in Phase 1 (2021); Phase 2, launched March 2023 and including licence-plate cameras, closed August 2025 with about 300 cameras.",
       "announced_value_usd": null,
       "verified_value_usd": null,
       "sources": [
@@ -189,7 +189,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Pole null: no source names the camera or analytics vendor, which would set the pole; police operate it domestically and Taiwan is donor, not documented controller. Not a PRC safe-city deployment. Corroborated by S1 ministry release plus independent S3 reporting; 2025 report drew on a Taiwanese Embassy release. Camera totals across phases may overlap."
+      "analyst_inference": "Pole null: no source names the camera or analytics vendor, which would set the pole; police operate it domestically and Taiwan is donor, not documented controller. Not a PRC safe-city deployment. Corroborated by S1 ministry release plus independent S3 reporting; 2025 report drew on a Taiwanese Embassy release. Camera totals across phases may overlap. Audit 2026-11-30: Phase 1 counts from the government of SVG (186 CCTV, 10 facial-recognition, 4 car-counting); totals reported as nearly 300 (Taiwan) and over 300 (police)."
     }
   ],
   "layers_searched": {
@@ -216,7 +216,18 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "VCT-002",
+        "VCT-003",
+        "VCT-004"
+      ],
+      "note": "Weekly audit: 3 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Current RAN/core vendors for Flow and Digicel in SVG, including Digicel's 2018 LTE launch (no vendor named) and any 5G plans.",
     "American University infographic lists SVG in a Huawei-5G Caribbean map but the category could not be read; check underlying sources.",

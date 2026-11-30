@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "YEM",
   "name": "Yemen",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T05:20:06Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -11,7 +11,7 @@
       "id": "YEM-001",
       "layer": "networks",
       "pole": "prc",
-      "controller": "Unnamed Chinese equipment vendor(s)",
+      "controller": "Huawei (routers, per Recorded Future); other Chinese vendors possible",
       "local_actor": "Internationally recognised government (Aden); AdenNet ISP",
       "builder": null,
       "financier": "United Arab Emirates",
@@ -51,11 +51,19 @@
           "date": "2019-03-12",
           "retrieved_at": "2026-10-26T05:20:06Z",
           "opened": true
+        },
+        {
+          "url": "https://www.recordedfuture.com/research/yemen-internet-activity",
+          "publisher": "Recorded Future",
+          "source_tier": "S2",
+          "date": null,
+          "retrieved_at": "2026-11-30T19:30:00Z",
+          "opened": true
         }
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Authority: Aden-based internationally recognised government. Equipment vendor rule gives pole prc, but only Foreign Policy says 'Chinese equipment' and names no firm; Debriefer gives the USD 100m figure (package incl. Aden gateway and Aden 4G) and no vendor. Recorded Future (2019) says AdenNet saw little adoption, so tier 4 not 5. No S1/S2 source confirms the vendor: uncorroborated, low. still_current not checked."
+      "analyst_inference": "Authority: Aden-based internationally recognised government. Equipment vendor rule gives pole prc, but only Foreign Policy says 'Chinese equipment' and names no firm; Debriefer gives the USD 100m figure (package incl. Aden gateway and Aden 4G) and no vendor. Recorded Future (2019) says AdenNet saw little adoption, so tier 4 not 5. No S1/S2 source confirms the vendor: uncorroborated, low. still_current not checked. Audit 2026-11-30: Recorded Future (yemen-internet-activity), Axios and Foreign Policy (2022) identify the Chinese equipment as Huawei routers. The USD 100m value and '4G package' were not confirmed by the checker; value kept as reported by Debriefer, confidence stays low."
     },
     {
       "id": "YEM-002",
@@ -147,7 +155,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Authority: Houthi-controlled Sanaa institutions. Filtering appliances classed as network equipment; Netsweeper (Canadian) supplies and updates them, so pole third. Two independent opened S2 sources four years apart. Pre-2020; not reconfirmed as current, so still_current null. Citizen Lab notes US vendor Websense withdrew from Yemeni ISPs after 2009."
+      "analyst_inference": "Authority: Houthi-controlled Sanaa institutions. Filtering appliances classed as network equipment; Netsweeper (Canadian) supplies and updates them, so pole third. Two independent opened S2 sources four years apart. Pre-2020; not reconfirmed as current, so still_current null. Citizen Lab notes US vendor Websense withdrew from Yemeni ISPs after 2009. Audit 2026-11-30: checker partly_supported. Citizen Lab 2015 findings fully confirmed. Recorded Future part: the RF report read found one Netsweeper device on YemenNet in an earlier report; the 2019 report claim of 'further devices' not verified."
     },
     {
       "id": "YEM-004",
@@ -165,7 +173,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2024-09-17",
-      "still_current": null,
+      "still_current": true,
       "summary": "The internationally recognised government signed a five-year Starlink licence in January 2024, running to January 2029; Starlink announced service availability in Yemen in September 2024, with kits around USD 389.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -189,7 +197,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Authority: internationally recognised government; licensing ministry not named in sources opened. Tier 4 (licence issued, service launched); subscriber scale unknown, so not tier 5. Global Voices gives licence terms, Total Telecom the launch date; they are independent but neither is S1."
+      "analyst_inference": "Authority: internationally recognised government; licensing ministry not named in sources opened. Tier 4 (licence issued, service launched); subscriber scale unknown, so not tier 5. Global Voices gives licence terms, Total Telecom the launch date; they are independent but neither is S1. Audit 2026-11-30: newer information: Starlink availability announced 2024-09-17 (Musk post, via Total Telecom)."
     },
     {
       "id": "YEM-005",
@@ -231,7 +239,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Authority: Houthi de facto government, so scale subnational (territory it controls). Reversal at tier of the licensed service; reason geopolitical per stated US-threat rationale. Ban date not stated; date is the surrender order reported April 2025."
+      "analyst_inference": "Authority: Houthi de facto government, so scale subnational (territory it controls). Reversal at tier of the licensed service; reason geopolitical per stated US-threat rationale. Ban date not stated; date is the surrender order reported April 2025. Audit 2026-11-30: newer information: South24: deadline to surrender devices was 1 May 2025."
     }
   ],
   "layers_searched": {
@@ -259,7 +267,19 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "YEM-001",
+        "YEM-003",
+        "YEM-004",
+        "YEM-005"
+      ],
+      "note": "Weekly audit: 4 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Vendor of the 'bandwidth management system' (DPI) bought by Houthi-controlled TeleYemen per the 2022 UN Panel of Experts report, and whether deployed.",
     "Named vendor and current status of AdenNet / Aden 4G equipment (Huawei vs ZTE) and whether AdenNet still operates.",

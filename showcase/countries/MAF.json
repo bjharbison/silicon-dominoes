@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "MAF",
   "name": "Saint Martin (French part)",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T13:20:07Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -73,7 +73,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2023-08-11",
-      "still_current": null,
+      "still_current": true,
       "summary": "Orange announced the commercial launch of its 5G network in Saint-Martin from 11 August 2023, starting in Marigot.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -89,7 +89,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Pole null: spec sets network pole by equipment vendor, which the source does not name. Tier 5 as a commercial launch, though initial coverage was limited to Marigot. No Huawei/ZTE mention found. Single opened S3 source."
+      "analyst_inference": "Pole null: spec sets network pole by equipment vendor, which the source does not name. Tier 5 as a commercial launch, though initial coverage was limited to Marigot. No Huawei/ZTE mention found. Single opened S3 source. Audit 2026-11-30: newer information: Arcep's Sep 2025 audit: Orange was the only operator with 5G in Saint-Martin. Sure/Orange press release (27 Jul 2023) confirms launch in Marigot from 11 Aug 2023 (snippet)."
     },
     {
       "id": "MAF-003",
@@ -107,7 +107,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2026-10",
-      "still_current": null,
+      "still_current": true,
       "summary": "The Collectivité plans 80 video-protection cameras in two phases (2026-2028), estimated at EUR 4m; prefectoral authorisation obtained and fibre groundwork begun, with the supervision centre to be rebuilt. No AI or vendor mentioned.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -123,7 +123,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Pole null because the equipment vendor is not named; no AI analytics or facial recognition reported, so relevance to the AI stack depends on the vendor. Tier 4 as authorisation obtained and works started. EUR 4m not converted. Single opened S3 source."
+      "analyst_inference": "Pole null because the equipment vendor is not named; no AI analytics or facial recognition reported, so relevance to the AI stack depends on the vendor. Tier 4 as authorisation obtained and works started. EUR 4m not converted. Single opened S3 source. Audit 2026-11-30: newer information: Phase 1 (2026-27) is 61 cameras and phase 2 (2027-28) is 19. A FIPD funding request has been made to the State. A separate TED tender (Apr 2026) covers 5 energy-autonomous cameras (snippet)."
     }
   ],
   "layers_searched": {
@@ -150,7 +150,17 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "MAF-002",
+        "MAF-003"
+      ],
+      "note": "Weekly audit: 2 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Confirm the CELIA Saint-Martin branch: landing site, permit status, whether ASN supplies it, and its ready-for-service date.",
     "RAN/core equipment vendors of Orange Caraïbe, Digicel, Free Caraïbe and Dauphin Telecom in French Saint-Martin, and any application of the French 2019 Huawei authorisation regime there.",

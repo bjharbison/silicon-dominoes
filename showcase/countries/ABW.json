@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "ABW",
   "name": "Aruba",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T05:19:45Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -54,8 +54,8 @@
         }
       ],
       "corroborated": false,
-      "confidence": "medium",
-      "analyst_inference": "Equipment vendor rule: Nokia supplies RAN and core, so pole third. Tier 3 as a vendor selection/deal with named counterparty; value undisclosed; 5G rollout completion not confirmed this run. Pre-2020 and still_current not confirmed. Converge Digest appears to echo the Nokia release, so not counted as independent; single opened S1, hence medium. SETAR state ownership is background knowledge, not stated in the opened sources."
+      "confidence": "low",
+      "analyst_inference": "Equipment vendor rule: Nokia supplies RAN and core, so pole third. Tier 3 as a vendor selection/deal with named counterparty; value undisclosed; 5G rollout completion not confirmed this run. Pre-2020 and still_current not confirmed. Converge Digest appears to echo the Nokia release, so not counted as independent; single opened S1, hence medium. SETAR state ownership is background knowledge, not stated in the opened sources. Audit 2026-11-30: confidence lowered to low under SPEC v0.2: tier >= 3, not corroborated, and more than one opened source, so the single-S1 exception does not apply (see rule problem 2)."
     },
     {
       "id": "ABW-002",
@@ -146,8 +146,8 @@
         }
       ],
       "corroborated": false,
-      "confidence": "medium",
-      "analyst_inference": "Pole null: no camera, VMS or analytics vendor named, so controller unknown; no AI analytics stated. Second government page (Jan 2026) adds 43 cameras on Caya Grandi, Oranjestad, also without vendor; same publisher, so not independent corroboration. Tier 5 as an operational island-wide system."
+      "confidence": "low",
+      "analyst_inference": "Pole null: no camera, VMS or analytics vendor named, so controller unknown; no AI analytics stated. Second government page (Jan 2026) adds 43 cameras on Caya Grandi, Oranjestad, also without vendor; same publisher, so not independent corroboration. Tier 5 as an operational island-wide system. Audit 2026-11-30: newer information: Gov't Aruba 2024-08-08 post: project begun 2022, ~300 cameras incl. police stations and 40 other sites, city-centre install ongoing; Setar, Elmar and Bossi presented the project (vendor/integrator leads). Jan 2026 Main Street camera project. Audit 2026-11-30: confidence lowered to low under SPEC v0.2: tier >= 3, not corroborated, and more than one opened source, so the single-S1 exception does not apply (see rule problem 2)."
     }
   ],
   "layers_searched": {
@@ -174,7 +174,17 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "ABW-001",
+        "ABW-003"
+      ],
+      "note": "Weekly audit: 2 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Whether SETAR's Nokia 5G rollout completed island-wide and Nokia remains RAN/core vendor (still_current).",
     "Digicel Aruba RAN/core vendor: Digicel's 2017 ZTE LTE deal covered 26 unnamed markets; Aruba inclusion not established.",

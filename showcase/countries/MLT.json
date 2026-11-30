@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "MLT",
   "name": "Malta",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T17:19:40Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -22,7 +22,7 @@
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
-      "date": "2020-05",
+      "date": "2018-03",
       "still_current": null,
       "summary": "Melita agreed with Ericsson to deploy the Ericsson Radio System and to modernise and expand its virtual Evolved Packet Core, preparing its Maltese mobile network for 5G.",
       "announced_value_usd": null,
@@ -55,7 +55,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Ericsson (Sweden) supplies RAN and core, so pole third. Both opened reports likely trace to the same vendor announcement; treated as corroborated on the LUX-002 precedent, reviewer may disagree. Previous vendor and value not stated. A 2018 Ericsson 'strategic 5G partner' release was seen in search only. Mobile Europe page undated."
+      "analyst_inference": "Ericsson (Sweden) supplies RAN and core, so pole third. Both opened reports likely trace to the same vendor announcement; treated as corroborated on the LUX-002 precedent, reviewer may disagree. Previous vendor and value not stated. A 2018 Ericsson 'strategic 5G partner' release was seen in search only. Mobile Europe page undated. Audit 2026-11-30: the Melita-Ericsson deal was announced 27 Mar 2018; the Business Chief page is dated May 2020 but describes the 2018 deal. Date corrected."
     },
     {
       "id": "MLT-002",
@@ -306,7 +306,16 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "MLT-001"
+      ],
+      "note": "Weekly audit: 1 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Core-network vendors for Epic and GO are not established; were any Huawei or ZTE elements in Maltese mobile or fixed networks before the 2020-22 5G awards?",
     "What did the Huawei-Malta MoU (5G testing, Safe City, joint innovation centre) commit, when was it signed, and was any Huawei equipment left in state use after Safe City Malta's dissolution?",

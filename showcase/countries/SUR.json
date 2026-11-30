@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "SUR",
   "name": "Suriname",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T01:19:15Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -23,7 +23,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2019-12-20",
-      "still_current": null,
+      "still_current": true,
       "summary": "Huawei built Telesur's National Broadband Network, replacing copper with fibre-to-the-curb and fibre-to-the-home, under a USD 115.8m contract financed about 85% by a China Exim loan; completed December 2019, loan later in arrears.",
       "announced_value_usd": 115800000,
       "verified_value_usd": null,
@@ -39,7 +39,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Huawei is the equipment vendor, so pole prc. Tier 5 on reported completion. USD 115.8m is the contract value as reported by AidData, not a filing. Loan distress (Exim drew on reserve account Feb 2022; arrears reported 2023) is financial, not a reversal. Completed just before 2020 and not reconfirmed as current. Single opened S2 source, so low."
+      "analyst_inference": "Huawei is the equipment vendor, so pole prc. Tier 5 on reported completion. USD 115.8m is the contract value as reported by AidData, not a filing. Loan distress (Exim drew on reserve account Feb 2022; arrears reported 2023) is financial, not a reversal. Completed just before 2020 and not reconfirmed as current. Single opened S2 source, so low. Audit 2026-11-30: newer information: AidData: missed interest Feb 2022 covered from reserve account; payments halted pending restructuring as of Jun 2023; total arrears to China USD 107m."
     },
     {
       "id": "SUR-002",
@@ -73,7 +73,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Huawei as RAN/equipment vendor, so pole prc. Tier 5 on reported completion. Contract value not stated (loan covered 85%), so announced value null. Pre-2020 and not reconfirmed; Telesur's 5G (live in Paramaribo since Dec 2019 per Developing Telecoms) had no vendor named, so whether Huawei still supplies the mobile network is unconfirmed."
+      "analyst_inference": "Huawei as RAN/equipment vendor, so pole prc. Tier 5 on reported completion. Contract value not stated (loan covered 85%), so announced value null. Pre-2020 and not reconfirmed; Telesur's 5G (live in Paramaribo since Dec 2019 per Developing Telecoms) had no vendor named, so whether Huawei still supplies the mobile network is unconfirmed. Audit 2026-11-30: newer information: AidData records loan fully repaid (schedule ended Nov 2021)."
     },
     {
       "id": "SUR-003",
@@ -91,7 +91,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2020-02-21",
-      "still_current": null,
+      "still_current": true,
       "summary": "China-funded Safe City (Road Monitoring) project: Huawei-contracted Phase 1 put about 300 CCTV cameras in Paramaribo with a DNVS command centre (Dec 2018); Phase 2 added cameras in Wanica and other districts, 378 cameras by 2022.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -115,7 +115,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Pole prc on AidData naming Huawei as contractor; Key News confirms the Chinese-aid project and earlier phases but names no vendor, so corroboration of the controller is not met. Grants not converted (EUR 10m). Planned licence-plate and sound recording per AidData. A rights group lawsuit challenges its legal basis; not a reversal."
+      "analyst_inference": "Pole prc on AidData naming Huawei as contractor; Key News confirms the Chinese-aid project and earlier phases but names no vendor, so corroboration of the controller is not met. Grants not converted (EUR 10m). Planned licence-plate and sound recording per AidData. A rights group lawsuit challenges its legal basis; not a reversal. Audit 2026-11-30: newer information: Superseded/extended by Safe City 3 (SUR-004)."
     },
     {
       "id": "SUR-004",
@@ -173,7 +173,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Pole null: no Phase 3 source names the camera or platform vendor; the named builder is a Chinese civil contractor, which does not set the pole. Likely prc if Huawei continued from Phases 1-2, which a reviewer should check. Tier 5 on police statement of nationwide active cameras. All opened sources S3, none S1/S2, so not corroborated."
+      "analyst_inference": "Pole null: no Phase 3 source names the camera or platform vendor; the named builder is a Chinese civil contractor, which does not set the pole. Likely prc if Huawei continued from Phases 1-2, which a reviewer should check. Tier 5 on police statement of nationwide active cameras. All opened sources S3, none S1/S2, so not corroborated. Audit 2026-11-30: checker partly_supported. Grant (USD 15m, signed 19 Jan 2023) and groundbreaking (17 Jan 2025, 650 cameras/100 sites, builder China Railway Construction Electrification Bureau) confirmed. The Feb 2026 claim (cameras with licence-plate recognition active across most districts) could not be verified: the Suriname Herald URL did not surface in search; Times of Suriname confirms installation under way in Nickerie only."
     },
     {
       "id": "SUR-005",
@@ -242,7 +242,19 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "SUR-001",
+        "SUR-002",
+        "SUR-003",
+        "SUR-004"
+      ],
+      "note": "Weekly audit: 4 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Vendor of Safe City 3 cameras and command-centre platform (Huawei, Hikvision, Dahua?) and who operates it; Ministry of Justice and Police or government (CBB/NII) releases not checked.",
     "Current RAN/core vendor for Telesur 4G/5G and for Digicel Suriname (Ericsson supplied Digicel sites in 2008; not reconfirmed).",

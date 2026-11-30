@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "SVN",
   "name": "Slovenia",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T01:19:36Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -24,7 +24,7 @@
       "reversal_reason": "geopolitical",
       "date": "2023-06",
       "still_current": null,
-      "summary": "At end of June 2023 the government amended its 2020 decision on reducing 5G network risks, citing a European Commission recommendation naming Huawei and ZTE as higher-risk suppliers; Huawei then sought EUR 170m compensation.",
+      "summary": "At end of June 2023 the government amended its 2020 decision on reducing 5G network risks, citing a European Commission recommendation naming Huawei and ZTE as higher-risk suppliers.",
       "announced_value_usd": null,
       "verified_value_usd": null,
       "sources": [
@@ -63,7 +63,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Reversal of Huawei/ZTE (prc). Exact operative effect of the amended decision (exclusion, phase-out, deadlines) not established from opened sources. Tier 5 assumes Huawei gear in live use (see SVN-003), uncertain. ANSA covers the August 2020 US-Slovenia 5G declaration (Pompeo-Logar, Bled), the background to the 2020 decision, not the 2023 amendment, so it does not corroborate. An unopened RTV result title suggests Huawei later denied having demanded reimbursement. A 2022 anti-high-risk-vendor bill failed and a later Electronic Communications Act softened the ban (Slovenia Times); not coded separately."
+      "analyst_inference": "Reversal of Huawei/ZTE (prc). Exact operative effect of the amended decision (exclusion, phase-out, deadlines) not established from opened sources. Tier 5 assumes Huawei gear in live use (see SVN-003), uncertain. ANSA covers the August 2020 US-Slovenia 5G declaration (Pompeo-Logar, Bled), the background to the 2020 decision, not the 2023 amendment, so it does not corroborate. An unopened RTV result title suggests Huawei later denied having demanded reimbursement. A 2022 anti-high-risk-vendor bill failed and a later Electronic Communications Act softened the ban (Slovenia Times); not coded separately. Audit 2026-11-30: RTV SLO (Dec 2023) reports Huawei Ljubljana denied having demanded reimbursement; the EUR 170m compensation claim is removed from the summary."
     },
     {
       "id": "SVN-002",
@@ -124,7 +124,7 @@
       "reversal_reason": null,
       "date": null,
       "still_current": null,
-      "summary": "Slovenia Times reporting on passage of the new Electronic Communications Act described Telemach, one of the main mobile operators, as using Huawei equipment; scope and network domains not stated.",
+      "summary": "Slovenia Times, reporting passage of the new Electronic Communications Act, relayed opposition MP Zan Mahnic's claim that Telemach, one of the main mobile operators, uses Huawei equipment; scope and network domains not stated.",
       "announced_value_usd": null,
       "verified_value_usd": null,
       "sources": [
@@ -139,7 +139,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Single opened S3 statement made in passing, in context of an opposition MP's criticism; RAN vs core and share of network unknown. Tier 5 assumes live operational use. Date null: article undated in the fetched text. Slovenia Times is published by the state-owned press agency STA; treated as S3 wire, reviewer may judge otherwise."
+      "analyst_inference": "Single opened S3 statement made in passing, in context of an opposition MP's criticism; RAN vs core and share of network unknown. Tier 5 assumes live operational use. Date null: article undated in the fetched text. Slovenia Times is published by the state-owned press agency STA; treated as S3 wire, reviewer may judge otherwise. Audit 2026-11-30: the Telemach-Huawei line is the MP's accusation as reported, not the paper's own finding; summary now attributes it."
     },
     {
       "id": "SVN-004",
@@ -158,7 +158,7 @@
       "reversal_reason": null,
       "date": "2025-05-06",
       "still_current": null,
-      "summary": "Construction began in May 2025 on an ARNES data centre beside the Mariborski otok hydro plant in Maribor to host the SLAIF AI Factory supercomputer of about 2,000 GPUs; completion expected 2026.",
+      "summary": "Construction began in May 2025 on an ARNES data centre beside the Mariborski otok hydro plant in Maribor to host the SLAIF AI Factory supercomputer; completion was expected in 2026.",
       "announced_value_usd": 20210000,
       "verified_value_usd": null,
       "sources": [
@@ -189,7 +189,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "State research network owns and will operate the building, so pole domestic. USD 20.21m is DCD's conversion of EUR 18m; IZUM gives about EUR 14m for the data centre, so figures disagree. Builder not named. Supercomputer equipment (~EUR 44m phase one) was still to be tendered; no vendor found."
+      "analyst_inference": "State research network owns and will operate the building, so pole domestic. USD 20.21m is DCD's conversion of EUR 18m; IZUM gives about EUR 14m for the data centre, so figures disagree. Builder not named. Supercomputer equipment (~EUR 44m phase one) was still to be tendered; no vendor found. Audit 2026-11-30: 'about 2,000 GPUs' is not in any source read and is removed. SLAIF formally opened 9 Feb 2026; the new supercomputer is expected around 2027."
     },
     {
       "id": "SVN-005",
@@ -207,8 +207,8 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": null,
-      "still_current": null,
-      "summary": "Slovenia's Vega supercomputer, operated by IZUM in Maribor and supplied by Atos, uses Nvidia A100 GPUs and has served as the national research and AI compute platform, including hosting the GaMS Slovenian model.",
+      "still_current": true,
+      "summary": "Slovenia's Vega supercomputer, operated by IZUM in Maribor and supplied by Atos, uses 240 Nvidia A100 GPUs and has served as the national research and AI compute platform.",
       "announced_value_usd": null,
       "verified_value_usd": null,
       "sources": [
@@ -231,7 +231,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Accelerator vendor Nvidia, so pole us. DCD confirms Vega (6.9 PF, Atos) but not the GPU vendor, so the GPU claim rests on one S3 source; uncorroborated. Commissioning date not in opened sources (date null). IZUM page says Vega maintenance extended to April 2026; still_current not confirmed."
+      "analyst_inference": "Accelerator vendor Nvidia, so pole us. DCD confirms Vega (6.9 PF, Atos) but not the GPU vendor, so the GPU claim rests on one S3 source; uncorroborated. Commissioning date not in opened sources (date null). IZUM page says Vega maintenance extended to April 2026; still_current not confirmed. Audit 2026-11-30: IZUM confirms Atos and 240 A100s. 'Hosting GaMS' is removed: the GaMS3 model card names Leonardo. Vega maintenance runs to April 2026 and SLAIF is to replace it around 2027."
     },
     {
       "id": "SVN-006",
@@ -283,7 +283,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": null,
-      "still_current": null,
+      "still_current": true,
       "summary": "The University of Ljubljana's CJVT developed GaMS, a state-funded open Slovenian-language model family fine-tuned from Google's Gemma, released publicly free of charge; GaMS3-12B builds on Gemma 3 and was trained mainly on EuroHPC's Leonardo.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -332,7 +332,20 @@
       "null_reason": "no AI-specific power evidence beyond SLAIF data centre siting beside the DEM Mariborski otok hydro plant (no dedicated supply deal found)"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "SVN-001",
+        "SVN-003",
+        "SVN-004",
+        "SVN-005",
+        "SVN-007"
+      ],
+      "note": "Weekly audit: 5 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Operative effect of the June 2023 amended 5G risk decision: does it require Huawei/ZTE removal from Telemach or A1 Slovenija, and by when? Did Huawei pursue the EUR 170m claim (RTV result suggests it denied demanding it)?",
     "Which Electronic Communications Act (ZEKom-2, c. 2022) provisions on high-risk equipment were finally adopted, and has any vendor been designated under them?",

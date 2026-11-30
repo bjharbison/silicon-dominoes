@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "VIR",
   "name": "US Virgin Islands",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T21:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -23,7 +23,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2020-04-02",
-      "still_current": null,
+      "still_current": true,
       "summary": "VIPD runs ShotSpotter Flex acoustic gunshot detection on St. Thomas and St. Croix under territorial procurement contracts (2016 term; new contract from April 2020), with live-fire testing in 2020 and officers using it in a November 2022 arrest.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -71,7 +71,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Vendor retains equipment ownership and operates the alert/analysis service, so it is controller; pole us. The 2020 procurement listing shows an end date earlier than its start date (likely a data-entry error), and contract values are not stated. Tier 5 as operational across two main islands, though coverage is limited to high-crime neighbourhoods. Latest evidence of use is November 2022, so still_current null. AI relevance: automated acoustic classification of gunfire."
+      "analyst_inference": "Vendor retains equipment ownership and operates the alert/analysis service, so it is controller; pole us. The 2020 procurement listing shows an end date earlier than its start date (likely a data-entry error), and contract values are not stated. Tier 5 as operational across two main islands, though coverage is limited to high-crime neighbourhoods. Latest evidence of use is November 2022, so still_current null. AI relevance: automated acoustic classification of gunfire. Audit 2026-11-30: newer information: St. Thomas Source, 16 Jul 2026: VIPD says ShotSpotter is integrated with its camera and licence-plate-reader systems on a central platform feeding real-time crime centres on St. Croix and St. Thomas."
     },
     {
       "id": "VIR-002",
@@ -89,7 +89,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2025-08-14",
-      "still_current": null,
+      "still_current": true,
       "summary": "USVI lawmakers advanced a 20-year lease and the Governor approved a permit for the TAM-1 cable from Florida to land at Butler Bay, St. Croix, giving government free bandwidth via viNGN; Ciena supplies its optical equipment.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -129,7 +129,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Equipment-vendor rule: Ciena (US) lights the system, so pole us; but the wet-plant supplier is not confirmed (Xtera announced 'initial construction' in 2023 without stating its role) and TAFS ownership is not stated, so the pole could change. Ciena coverage does not mention the USVI landing, and the landing is evidenced only by one S3 report plus the applicant's own testimony, so not corroborated. Tier 3 for the approved permit and legislated 20-year lease (rent USD 67,000/yr, not a project value); construction start (planned August 2025) and RFS not confirmed."
+      "analyst_inference": "Equipment-vendor rule: Ciena (US) lights the system, so pole us; but the wet-plant supplier is not confirmed (Xtera announced 'initial construction' in 2023 without stating its role) and TAFS ownership is not stated, so the pole could change. Ciena coverage does not mention the USVI landing, and the landing is evidenced only by one S3 report plus the applicant's own testimony, so not corroborated. Tier 3 for the approved permit and legislated 20-year lease (rent USD 67,000/yr, not a project value); construction start (planned August 2025) and RFS not confirmed. Audit 2026-11-30: newer information: Bill 36-0130 was later ratified by the Senate and listed as signed by the Governor (St. Thomas Source and policyrisk snippets). TAFS announced in Oct 2025 that the first phase of TAM-1 was deployed (Ciena blog, 2026)."
     },
     {
       "id": "VIR-003",
@@ -147,7 +147,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2026-09-19",
-      "still_current": null,
+      "still_current": true,
       "summary": "Delegates drafting a new USVI constitution use Claude and ChatGPT to redraft wording, cross-check each other's answers and compare legal frameworks, and an AI app builder for voter-engagement tools; no formal AI-use policy is described.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -189,7 +189,18 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "VIR-001",
+        "VIR-002",
+        "VIR-003"
+      ],
+      "note": "Weekly audit: 3 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Whether Viya (formerly Innovative/Choice) or any USVI carrier held Huawei/ZTE equipment or participated in the FCC Secure and Trusted Communications Networks Reimbursement Program; two searches found no USVI-specific filing.",
     "Radio and core vendors for Viya's 2017 LTE network and Liberty's USVI network (former AT&T USVI, acquired November 2020); Ericsson's June 2020 LLA core deal covers unnamed 'Caribbean islands' and predates the AT&T USVI closing, so USVI coverage is unconfirmed.",

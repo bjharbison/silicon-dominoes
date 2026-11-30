@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "GRL",
   "name": "Greenland",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T13:20:55Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -22,8 +22,8 @@
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
-      "date": "2022-10-03",
-      "still_current": null,
+      "date": "2022-09-30",
+      "still_current": true,
       "summary": "Ericsson supplies Tusass's mobile network: it modernised the 4G network from 2017 (radio and packet core) and in 2022 began a 5G fixed-wireless pilot in Sisimiut, Maniitsoq and Narsaq, building on that 4G base.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -43,11 +43,19 @@
           "date": "2019-12-20",
           "retrieved_at": "2026-10-26T13:20:55Z",
           "opened": true
+        },
+        {
+          "url": "https://www.ericsson.com/en/press-releases/3/2022/tusass-and-ericsson-connect-greenland-with-5G",
+          "publisher": "Ericsson",
+          "source_tier": "S4",
+          "date": "2022-09-30",
+          "retrieved_at": "2026-11-30T19:30:00Z",
+          "opened": true
         }
       ],
       "corroborated": true,
       "confidence": "high",
-      "analyst_inference": "Ericsson (Sweden) as equipment vendor sets pole third. Tier 5 for the operational 4G network; the 5G element was a pilot (tier 2). Whether 5G rolled out beyond the pilot was not confirmed this run, so still_current null."
+      "analyst_inference": "Ericsson (Sweden) as equipment vendor sets pole third. Tier 5 for the operational 4G network; the 5G element was a pilot (tier 2). Whether 5G rolled out beyond the pilot was not confirmed this run, so still_current null. Audit 2026-11-30: the RCR page would not load; confirmed from Ericsson's press release dated 30 Sep 2022. Date corrected."
     },
     {
       "id": "GRL-002",
@@ -65,7 +73,7 @@
       "reversal_of": "Huawei as a candidate supplier for Tele Greenland's 5G upgrade",
       "reversal_reason": "geopolitical",
       "date": "2019-12-19",
-      "still_current": null,
+      "still_current": true,
       "summary": "Tele Greenland said it did not consider Huawei a supplier for its 5G upgrade and expected to pick Ericsson; the chairman cited quality, price and broad security, amid US pressure on allies to exclude Huawei.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -89,7 +97,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Huawei said it had no mobile network business in Greenland, so nothing installed was removed; this is an exclusion from consideration, coded at the lowest tier. Reason coded geopolitical because RCR reports the CEO citing security concerns first raised by the US; Reuters also notes commercial factors and the CEO declining to call either vendor safer, so reason is a reviewer call."
+      "analyst_inference": "Huawei said it had no mobile network business in Greenland, so nothing installed was removed; this is an exclusion from consideration, coded at the lowest tier. Reason coded geopolitical because RCR reports the CEO citing security concerns first raised by the US; Reuters also notes commercial factors and the CEO declining to call either vendor safer, so reason is a reviewer call. Audit 2026-11-30: newer information: Ericsson went on to win the 5G deal (Sep 2022), see GRL-001."
     },
     {
       "id": "GRL-003",
@@ -131,7 +139,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Supplier attribution rests only on the unopened FierceWireless headline (the page redirected off the search-result URL and was not followed); the opened Tusass page confirms the cable is in service but names no supplier. Alcatel-Lucent was French, so pole third. Tier 5 because operational since 2009; still_current true per the Tusass page."
+      "analyst_inference": "Supplier attribution rests only on the unopened FierceWireless headline (the page redirected off the search-result URL and was not followed); the opened Tusass page confirms the cable is in service but names no supplier. Alcatel-Lucent was French, so pole third. Tier 5 because operational since 2009; still_current true per the Tusass page. Audit 2026-11-30: newer information: 2016: Tele Greenland partnered with Alcatel-Lucent and Huawei Marine to upgrade Greenland Connect from 1.92T to 12.8T and build the 680 km Greenland Connect North (Wikipedia snippet, not opened)."
     },
     {
       "id": "GRL-004",
@@ -149,7 +157,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2025-03-03",
-      "still_current": null,
+      "still_current": true,
       "summary": "State-owned Tusass broke ground on a DKK 155m data centre in Qinngorput, Nuuk, built mainly to secure its own operations, with Greenlandic firm Permagreen as main contractor and completion expected in 2027.",
       "announced_value_usd": 21500000,
       "verified_value_usd": null,
@@ -181,7 +189,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Tier 4 because construction started. Not corroborated: the SDxCentral piece carries the same byline and text as DCD, so the sources are not independent. USD figure is the sources' own conversion of DKK 155m, not ours. Capacity undisclosed; not an AI campus as far as sources show."
+      "analyst_inference": "Tier 4 because construction started. Not corroborated: the SDxCentral piece carries the same byline and text as DCD, so the sources are not independent. USD figure is the sources' own conversion of DKK 155m, not ours. Capacity undisclosed; not an AI campus as far as sources show. Audit 2026-11-30: newer information: In the Feb 2025 announcement, delivery was 'end of 2026'; DCD's groundbreaking report says 2027."
     },
     {
       "id": "GRL-005",
@@ -230,7 +238,7 @@
       "id": "GRL-006",
       "layer": "power",
       "pole": "us",
-      "controller": "GreenMet / AmForge Corporation",
+      "controller": "AmForge Corporation (letter of intent with Inuit Development Company); GreenMet separately",
       "local_actor": "Inuit Development Company",
       "builder": null,
       "financier": null,
@@ -243,7 +251,7 @@
       "reversal_reason": null,
       "date": "2026-02",
       "still_current": null,
-      "summary": "The Kangerlussuaq AI data-centre plan includes dedicated power: hydropower (interest in Tasersiaq and Tarsartuup Tasersua sites) plus, per one report, LNG delivered by barge, covered by the same letter of intent.",
+      "summary": "Plans for a Kangerlussuaq AI data centre include dedicated power: the February 2026 AmForge letter of intent names hydropower, while a separate January 2026 GreenMet pitch cited Tasersiaq and Tarsartuup Tasersua sites and LNG by barge.",
       "announced_value_usd": null,
       "verified_value_usd": null,
       "sources": [
@@ -266,7 +274,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Same provisional pole caveat as GRL-005. No hydropower licence award to this group was found; bidding interest only.",
+      "analyst_inference": "Same provisional pole caveat as GRL-005. No hydropower licence award to this group was found; bidding interest only. Audit 2026-11-30: ArcticToday: the Feb 2026 LOI is between Inuit Development Company and AmForge, with GreenMet only a matchmaker. The LNG and specific hydropower sites come from Drew Horn's separate Jan 2026 pitch. Summary and controller separated; pole us left as coded (provisional, see GRL-005).",
       "bundle_id": "GRL-B1"
     }
   ],
@@ -293,7 +301,20 @@
       "result": "coded"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "GRL-001",
+        "GRL-002",
+        "GRL-003",
+        "GRL-004",
+        "GRL-006"
+      ],
+      "note": "Weekly audit: 5 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Supplier for Tusass's planned second domestic subsea cable (Qaqortoq-Nuuk-Aasiaat, possible Ilulissat branch); EU-funded seabed survey ran 2023, no cable vendor award found.",
     "Primary confirmation that Alcatel-Lucent supplied Greenland Connect and the vendor for Greenland Connect North.",

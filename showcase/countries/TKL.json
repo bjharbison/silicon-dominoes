@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "TKL",
   "name": "Tokelau",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T21:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -23,7 +23,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2017-05-05",
-      "still_current": null,
+      "still_current": true,
       "summary": "Tokelau's first 4G mobile network launched on Fakaofo in May 2017, running a full LTE solution on Huawei radio equipment, installed by Bluearcus Technologies from November 2016 and funded by a General Fono capital injection.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -46,8 +46,8 @@
         }
       ],
       "corroborated": false,
-      "confidence": "medium",
-      "analyst_inference": "Both sources carry near-identical wording and appear to reproduce the same Government of Tokelau release, so they are not treated as independent; corroborated set false, medium confidence rests on the opened S1 bulletin. The bulletin page's dateline reads 2012, apparently a typo for May 2017. Project value was a NZ$1.05m capital injection; not converted to USD because it is a funding allocation rather than a vendor contract value. Launch covered Fakaofo; extent on Atafu and Nukunonu and whether Huawei equipment is still in service were not confirmed, so still_current null."
+      "confidence": "low",
+      "analyst_inference": "Both sources carry near-identical wording and appear to reproduce the same Government of Tokelau release, so they are not treated as independent; corroborated set false, medium confidence rests on the opened S1 bulletin. The bulletin page's dateline reads 2012, apparently a typo for May 2017. Project value was a NZ$1.05m capital injection; not converted to USD because it is a funding allocation rather than a vendor contract value. Launch covered Fakaofo; extent on Atafu and Nukunonu and whether Huawei equipment is still in service were not confirmed, so still_current null. Audit 2026-11-30: newer information: Teletok still runs 4G across all three atolls (PITA, Oct 2024); 700 MHz band. Audit 2026-11-30: confidence lowered to low under SPEC v0.2: tier >= 3, not corroborated, and more than one opened source, so the single-S1 exception does not apply (see rule problem 2)."
     },
     {
       "id": "TKL-002",
@@ -65,7 +65,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2021-09",
-      "still_current": null,
+      "still_current": true,
       "summary": "Tokelau's Nukunonu atoll was linked by branching unit to the Southern Cross NEXT trans-Pacific cable, landing celebrated in September 2021; ASN designed and installed the system, with commercial service expected July 2022. Tokelau and New Zealand jointly funded the connection.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -105,7 +105,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Under the equipment-vendor rule the controller is ASN (French, non-US/PRC), so pole third; the system owner Southern Cross Cable Network is also non-PRC. Coded tier 4 (cable landed, construction complete) because no opened source confirms the Tokelau branch entered commercial service; the July 2022 RFS date is for the overall system. MFAT and Samoa Observer likely relay the same official statement, but Lightwave is independent on the vendor and branching-unit facts."
+      "analyst_inference": "Under the equipment-vendor rule the controller is ASN (French, non-US/PRC), so pole third; the system owner Southern Cross Cable Network is also non-PRC. Coded tier 4 (cable landed, construction complete) because no opened source confirms the Tokelau branch entered commercial service; the July 2022 RFS date is for the overall system. MFAT and Samoa Observer likely relay the same official statement, but Lightwave is independent on the vendor and branching-unit facts. Audit 2026-11-30: newer information: RNZ (4 Oct 2021): landing on 20 Sep 2021. NZ Aid funding of NZ$23.7m covered the spur and domestic links (NZ Herald snippet)."
     },
     {
       "id": "TKL-003",
@@ -175,7 +175,17 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "TKL-001",
+        "TKL-002"
+      ],
+      "note": "Weekly audit: 2 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Whether Teletok's Huawei LTE radio equipment (2017) is still in service, extended to Atafu and Nukunonu, or slated for replacement, and who supplies the core network.",
     "Whether the Tokelau branch of Southern Cross NEXT and the ASN inter-atoll cable (OALC5) actually entered service, with dates and contract value.",

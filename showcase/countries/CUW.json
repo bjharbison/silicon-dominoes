@@ -3,15 +3,15 @@
   "spec_version": "0.2",
   "iso3": "CUW",
   "name": "Curaçao",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T09:19:47Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
     {
       "id": "CUW-001",
       "layer": "networks",
-      "pole": null,
-      "controller": "Not stated (cable supplier for the Curaçao landing not named in opened sources)",
+      "pole": "third",
+      "controller": "Alcatel Submarine Networks (installer, France)",
       "local_actor": "Aquatel / Qonèkt Telecom (Aqualectra group, Curaçao landing party) with SETAR N.V. and the Government of Curaçao",
       "builder": null,
       "financier": "Government of Curaçao (budget allocation, Cg 44.6 million planned)",
@@ -59,11 +59,19 @@
           "date": null,
           "retrieved_at": "2026-10-26T09:19:47Z",
           "opened": true
+        },
+        {
+          "url": "https://www.curacaochronicle.com/post/local/curacao-to-strengthen-digital-infrastructure-with-connection-to-celia-subsea-fiber-cable",
+          "publisher": "Curacao Chronicle",
+          "source_tier": "S3",
+          "date": "2025-05-16",
+          "retrieved_at": "2026-11-30T19:30:00Z",
+          "opened": true
         }
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Pole null: equipment-vendor rule needs the cable supplier, and no opened source names one for the Curaçao segment; the Aruba record (ABW-002) codes ASN (France) as CELIA trunk supplier, which would make this third if the branch is ASN-supplied. Opened reports relay the same signing, so not treated as independent; no S1 opened. US$27m is DCD/SubTel's figure; Cg 44.6m (Nov 2025) not converted. Later SubTel item says Qonèkt Telecom began permitting for a Parasasa Beach landing; its date is inconsistent on-page (May 2025 byline vs May 2026 metadata), so recorded null. Not operational."
+      "analyst_inference": "Pole null: equipment-vendor rule needs the cable supplier, and no opened source names one for the Curaçao segment; the Aruba record (ABW-002) codes ASN (France) as CELIA trunk supplier, which would make this third if the branch is ASN-supplied. Opened reports relay the same signing, so not treated as independent; no S1 opened. US$27m is DCD/SubTel's figure; Cg 44.6m (Nov 2025) not converted. Later SubTel item says Qonèkt Telecom began permitting for a Parasasa Beach landing; its date is inconsistent on-page (May 2025 byline vs May 2026 metadata), so recorded null. Not operational. Audit 2026-11-30: Curacao Chronicle (16 May 2025) names ASN as the cable installer, so under the equipment-vendor rule the pole is third, as for the other CELIA landings (ABW-002, BES-001). The same article gives US$21m in total against DCD/SubTel's US$27m; value kept, figures conflict."
     },
     {
       "id": "CUW-002",
@@ -81,7 +89,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2025-07-14",
-      "still_current": null,
+      "still_current": true,
       "summary": "Blue NAP Americas launched a GPU-based AI infrastructure-as-a-service platform at its Willemstad data centre with partners Radian Arc and Emerging International, reported as fully operational; the government presented it as the Caribbean's first sovereign AI platform.",
       "announced_value_usd": 2000000,
       "verified_value_usd": null,
@@ -105,7 +113,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Owner-operator rule: Blue NAP Americas is Curaçao-headquartered (ownership undisclosed), so domestic. Radian Arc supplies the GPU stack; if it operates the GPUs it could be the controller of the compute (Radian Arc's home jurisdiction not stated in opened sources). GPU vendor and quantity not stated. The US$2m is called a joint partner investment by Developing Telecoms but a government investment by Curaçao Chronicle; unresolved. Tier 5 because reported operational, though scale appears small; reviewer may prefer a lower tier. Confidence medium, not high, given vague technical detail."
+      "analyst_inference": "Owner-operator rule: Blue NAP Americas is Curaçao-headquartered (ownership undisclosed), so domestic. Radian Arc supplies the GPU stack; if it operates the GPUs it could be the controller of the compute (Radian Arc's home jurisdiction not stated in opened sources). GPU vendor and quantity not stated. The US$2m is called a joint partner investment by Developing Telecoms but a government investment by Curaçao Chronicle; unresolved. Tier 5 because reported operational, though scale appears small; reviewer may prefer a lower tier. Confidence medium, not high, given vague technical detail. Audit 2026-11-30: newer information: Radian Arc acquired by Submer (Spain) Feb 2026 (Business Wire), so the partner's ownership has changed."
     }
   ],
   "layers_searched": {
@@ -132,7 +140,17 @@
       "null_reason": "no AI-specific power evidence surfaced; one source notes funds reallocated from a suspended floating offshore wind project to the cable, which is not AI-tied supply"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "CUW-001",
+        "CUW-002"
+      ],
+      "note": "Weekly audit: 2 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Mobile RAN/core vendors of Flow/UTS (Liberty Latin America) and Digicel Curaçao; two searches found no vendor award, ban or Huawei/ZTE rip-and-replace.",
     "CELIA Curaçao branch: supplier (ASN?), signed contract value, permit status for the Parasasa Beach landing, and Qonèkt vs Aquatel roles.",

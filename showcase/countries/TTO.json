@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "TTO",
   "name": "Trinidad and Tobago",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T05:20:54Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -95,7 +95,7 @@
       "id": "TTO-003",
       "layer": "facilities",
       "pole": "us",
-      "controller": "Hummingbird AI Holdings LLC (Delaware-incorporated; Florida-based)",
+      "controller": "Hummingbird AI Holdings LLC (Florida-headquartered)",
       "local_actor": "Government of Trinidad and Tobago (Office of the Prime Minister)",
       "builder": null,
       "financier": null,
@@ -108,7 +108,7 @@
       "reversal_reason": null,
       "date": "2026-07-10",
       "still_current": null,
-      "summary": "The government signed a non-binding MOU with Hummingbird AI Holdings for a 150 MW AI data-centre campus, potentially expandable by 500 MW, with initial commercial operation proposed for Q1 2028; no construction reported.",
+      "summary": "The government signed a non-binding MOU with Hummingbird AI Holdings for a 150 MW AI data-centre campus, expandable to 500 MW, with initial commercial operation proposed for Q1 2028; no construction reported.",
       "announced_value_usd": null,
       "verified_value_usd": null,
       "sources": [
@@ -147,7 +147,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Pole us on the proposed owner-operator's incorporation (Delaware); its founder, Marc Farrell, is reported as linked to T&T conglomerate Massy, so beneficial control may be partly domestic. DCD notes the firm has little public footprint. Government cites ~US$5bn for three projects combined; no per-project value, so null. Tier 1: MOU only. Signing date inferred as Friday 10 July from AP and Guardian."
+      "analyst_inference": "Pole us on the proposed owner-operator's incorporation (Delaware); its founder, Marc Farrell, is reported as linked to T&T conglomerate Massy, so beneficial control may be partly domestic. DCD notes the firm has little public footprint. Government cites ~US$5bn for three projects combined; no per-project value, so null. Tier 1: MOU only. Signing date inferred as Friday 10 July from AP and Guardian. Audit 2026-11-30: W.Media, the Office of the Prime Minister and DCD give expansion to 500 MW in total, not by 500 MW; Delaware incorporation not confirmed (sources say Florida-headquartered). Pole us unchanged."
     },
     {
       "id": "TTO-004",
@@ -231,7 +231,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Owner-operator is the state, so domestic. Tier 4 for construction under way (civil works). CAF loan is financier and does not set pole; the loan amount is not the facility value, so values null. 2023 tender named Phoenix Park Industrial Estate; current site undisclosed. IT equipment vendors unnamed. Single opened S3 source citing December 2025 procurement notices."
+      "analyst_inference": "Owner-operator is the state, so domestic. Tier 4 for construction under way (civil works). CAF loan is financier and does not set pole; the loan amount is not the facility value, so values null. 2023 tender named Phoenix Park Industrial Estate; current site undisclosed. IT equipment vendors unnamed. Single opened S3 source citing December 2025 procurement notices. Audit 2026-11-30: newer information: Late Jul 2026 Guardian: govt confirms Tier 4 centre still under construction/not complete (June 2026 completion missed); some gear placed in TSTT's data centre pending completion; location still undisclosed (originally Phoenix Park)."
     },
     {
       "id": "TTO-006",
@@ -307,7 +307,17 @@
       "null_reason": "no AI-specific power plant found; reporting raises grid (2.4 GW) and water concerns for proposed campuses only"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "TTO-003",
+        "TTO-005"
+      ],
+      "note": "Weekly audit: 2 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Current RAN/core vendors for bmobile (TSTT) 4G/5G and Digicel; whether Huawei remains TSTT's 5G supplier and any Phoenix Park Huawei 5G deployment.",
     "Equipment vendors and current site of the CAF-funded government Tier 4 data centre; operational status after June 2026 civil-works deadline.",

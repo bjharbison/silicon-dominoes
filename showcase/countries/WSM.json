@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "WSM",
   "name": "Samoa",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T05:20:44Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -22,9 +22,9 @@
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
-      "date": "2018-05",
-      "still_current": null,
-      "summary": "The Tui-Samoa cable, over 1,470 km from Apia to Suva with spurs to Savai'i and Wallis and Futuna, was supplied turnkey by ASN under a 2016 contract with SSCC and was reported live in May 2018.",
+      "date": "2018-02-09",
+      "still_current": true,
+      "summary": "The Tui-Samoa cable, over 1,470 km from Apia to Suva with spurs to Savai'i, Vanua Levu and Wallis and Futuna, was supplied turnkey by ASN under a 2016 contract with SSCC and went live on 9 February 2018.",
       "announced_value_usd": null,
       "verified_value_usd": null,
       "sources": [
@@ -55,7 +55,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Equipment-vendor rule: ASN (French) supplied the cable, so pole third; owner-operator SSCC is domestic. Contract value and financier not stated in opened sources. Pre-2020; in-service status as of 2026 not reconfirmed, so still_current null."
+      "analyst_inference": "Equipment-vendor rule: ASN (French) supplied the cable, so pole third; owner-operator SSCC is domestic. Contract value and financier not stated in opened sources. Pre-2020; in-service status as of 2026 not reconfirmed, so still_current null. Audit 2026-11-30: ready for service 9 Feb 2018 (World Bank, Submarine Networks); May 2018 was only the SubTel Forum article date. Vanua Levu landing added."
     },
     {
       "id": "WSM-002",
@@ -155,7 +155,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Samoa is named only in a list of Digicel markets relying on Huawei gear; the Samoa Observer piece independently says Digicel works with Huawei for 4G. No S1/S2 source opened. Nokia 5G overlay (WSM-004) may signal the refresh Telstra described, but no Huawei removal is reported, so no reversal coded."
+      "analyst_inference": "Samoa is named only in a list of Digicel markets relying on Huawei gear; the Samoa Observer piece independently says Digicel works with Huawei for 4G. No S1/S2 source opened. Nokia 5G overlay (WSM-004) may signal the refresh Telstra described, but no Huawei removal is reported, so no reversal coded. Audit 2026-11-30: newer information: Digicel Samoa tapped Nokia AirScale for site upgrades/5G from Mar 2024 and expanded to 25 5G sites by Jan 2026, so Huawei share is likely shrinking."
     },
     {
       "id": "WSM-004",
@@ -173,7 +173,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2024-07-08",
-      "still_current": null,
+      "still_current": true,
       "summary": "After conditional government approval in March 2024, Digicel Samoa upgraded sites with Nokia AirScale non-standalone 5G and switched on Samoa's first live 5G at five sites in Apia's central business district in July 2024.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -205,7 +205,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Nokia (Finland) supplies the 5G radio, so pole third. NSA 5G rides on the existing 4G core/RAN, which per WSM-003 was Huawei; mixed-vendor network inferred. Go-live date from 'Monday' before 9 July 2024 article. Scale municipal: five Apia sites only."
+      "analyst_inference": "Nokia (Finland) supplies the 5G radio, so pole third. NSA 5G rides on the existing 4G core/RAN, which per WSM-003 was Huawei; mixed-vendor network inferred. Go-live date from 'Monday' before 9 July 2024 article. Scale municipal: five Apia sites only. Audit 2026-11-30: newer information: Digicel Samoa reached 20 5G sites (Jul 2025) and 25 (Jan 2026)."
     },
     {
       "id": "WSM-005",
@@ -223,7 +223,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2024-05",
-      "still_current": null,
+      "still_current": true,
       "summary": "Samoa Police and the Australian Federal Police launched an Australian-funded Safer CCTV Network of 30 cameras with a monitoring room and emergency radio network, part of a roughly AUD 6.5m three-year investment ahead of CHOGM 2024.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -239,7 +239,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Pole null: equipment vendor, which sets the pole under the equipment rule, is not named. Australian financing does not set pole. AUD 6.5m covers a wider policing package, so not recorded as a value. Partial launch; full operation was due before October 2024."
+      "analyst_inference": "Pole null: equipment vendor, which sets the pole under the equipment rule, is not named. Australian financing does not set pole. AUD 6.5m covers a wider policing package, so not recorded as a value. Partial launch; full operation was due before October 2024. Audit 2026-11-30: checker partly_supported. May 2024 report gave 30 cameras, but AFP's 18 Oct 2024 release on the official 'Safer City CCTV Network' launch says 16 new cameras in Apia. AUD 6.5m relates to wider package (radio network, ops centre, CCTV). Newer: AFP release 2024-10-18: Safer City CCTV Network launched with 16 cameras; ERN with 13 sites."
     },
     {
       "id": "WSM-006",
@@ -299,7 +299,19 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "WSM-001",
+        "WSM-003",
+        "WSM-004",
+        "WSM-005"
+      ],
+      "note": "Weekly audit: 4 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Vodafone Samoa (ATH-owned) 5G vendor for its September 2024 soft launch at 11 CHOGM sites; launch report names none. Is it still Huawei as for Bluesky's 4.5G?",
     "Whether Digicel Samoa's Nokia 5G upgrade replaced any Huawei RAN/core (a possible commercial or geopolitical swap) or is an overlay only.",

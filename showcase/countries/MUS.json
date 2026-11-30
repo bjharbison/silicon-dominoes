@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "MUS",
   "name": "Mauritius",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T17:19:22Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -23,7 +23,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2019-08",
-      "still_current": null,
+      "still_current": true,
       "summary": "The Safe City programme, about 4,000 intelligent CCTV cameras plus police radio trunking, was implemented by state-linked Mauritius Telecom with Huawei among subcontractors under a 20-year operating lease of roughly Rs 21bn, operational since August 2019.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -55,7 +55,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Pole prc on the equipment rule: Huawei is described as key partner for the all-cloud video platform (StratNews/Le Matinal) and as a named subcontractor (AllAfrica); exact Huawei scope vs other subcontractors not established, and Huawei's own case studies were not fetched (banned). No opened S1/S2 source, so not corroborated; low. Rs 21bn not converted (no source-date rate); AfricLaw lease schedule (USD 13m then 18.9m/23.9m a year) not used as a value. AllAfrica story id suggests March 2025, when the PM said he envisaged an independent evaluation; no cancellation found, but continued operation as of the run date not confirmed, so still_current null. Pre-2020 date: map will halve unless confirmed current."
+      "analyst_inference": "Pole prc on the equipment rule: Huawei is described as key partner for the all-cloud video platform (StratNews/Le Matinal) and as a named subcontractor (AllAfrica); exact Huawei scope vs other subcontractors not established, and Huawei's own case studies were not fetched (banned). No opened S1/S2 source, so not corroborated; low. Rs 21bn not converted (no source-date rate); AfricLaw lease schedule (USD 13m then 18.9m/23.9m a year) not used as a value. AllAfrica story id suggests March 2025, when the PM said he envisaged an independent evaluation; no cancellation found, but continued operation as of the run date not confirmed, so still_current null. Pre-2020 date: map will halve unless confirmed current. Audit 2026-11-30: newer information: Mar 2025 reporting: 300 traffic cameras were planned and 143 installed; Rs 3.9bn was paid through 2023-24 (AllAfrica 202503290036, search snippet)."
     },
     {
       "id": "MUS-002",
@@ -72,9 +72,9 @@
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
-      "date": "2019-11",
+      "date": "2018-11",
       "still_current": null,
-      "summary": "Huawei Marine built the 700-730 km, 16 Tbps Mauritius and Rodrigues Submarine cable (MARS) with PCCW Global for Mauritius Telecom, using Huawei 100G WDM transmission; the project was reported completed ahead of schedule in 2019.",
+      "summary": "Huawei Marine built the 700-730 km, 16 Tbps Mauritius and Rodrigues Submarine cable (MARS) with PCCW Global for Mauritius Telecom, using Huawei 100G WDM transmission; it landed on Rodrigues in November 2018, ahead of schedule.",
       "announced_value_usd": null,
       "verified_value_usd": null,
       "sources": [
@@ -97,7 +97,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Cable equipment vendor Huawei Marine, so pole prc; owner Mauritius Telecom inferred from DCD quote. SubTel item is a vendor press release, so S4 and not counted; uncorroborated, low. Tier 5 = completion reported in the release; RFS date and current status not independently confirmed. Domestic link to Rodrigues, not an international route."
+      "analyst_inference": "Cable equipment vendor Huawei Marine, so pole prc; owner Mauritius Telecom inferred from DCD quote. SubTel item is a vendor press release, so S4 and not counted; uncorroborated, low. Tier 5 = completion reported in the release; RFS date and current status not independently confirmed. Domestic link to Rodrigues, not an international route. Audit 2026-11-30: landing and vendor release were November 2018 (DCD), ready for service March 2019; date and summary corrected from 2019-11."
     },
     {
       "id": "MUS-003",
@@ -199,7 +199,17 @@
       "null_reason": "only an opinion piece on energy constraints for AI surfaced; no AI-specific power project"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "MUS-001",
+        "MUS-002"
+      ],
+      "note": "Weekly audit: 2 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Radio-access and core vendor for Mauritius Telecom (my.t) 4G/5G, and RAN vendor for Emtel and MTML/CHiLi; no vendor named in opened sources (Huawei long present on the island).",
     "Exact Huawei scope in Safe City (cameras, video cloud, storage) versus the other four subcontractors; outcome of the PM's proposed independent evaluation (c. 2025) and whether the 20-year lease continues.",

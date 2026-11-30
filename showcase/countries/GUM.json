@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "GUM",
   "name": "Guam",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T13:31:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -55,7 +55,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Owner-operator GTA is US-owned (Huntsman Family Investments; Stonepeak invested USD 200m in GTA in late 2023, not tied to this facility in sources), and Guam is a US territory, so pole us. Tier 4 because construction began; completion (planned late 2024) not confirmed. Not AI-specific: a carrier-neutral colocation and landing facility."
+      "analyst_inference": "Owner-operator GTA is US-owned (Huntsman Family Investments; Stonepeak invested USD 200m in GTA in late 2023, not tied to this facility in sources), and Guam is a US territory, so pole us. Tier 4 because construction began; completion (planned late 2024) not confirmed. Not AI-specific: a carrier-neutral colocation and landing facility. Audit 2026-11-30: newer information: GTA blog, 15 Aug 2025: GU3 Alupang is a 4MW Tier 3 carrier-neutral DC/CLS, landing site for Bifrost, future home of ACC-1 and MYUS (MYUS ready for service mid-2028)."
     },
     {
       "id": "GUM-002",
@@ -72,7 +72,7 @@
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
-      "date": "2025-09-23",
+      "date": "2025-09-22",
       "still_current": null,
       "summary": "NAVFAC Pacific awarded a firm-fixed-price contract of about USD 289.8m for a consolidated communications centre, two warehouses and fibre cabling at Camp Blaz, with completion expected by March 2029.",
       "announced_value_usd": null,
@@ -105,7 +105,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "US military owner-operator in a US territory, so pole us. Opened sources describe a communications centre, not a data centre; the unopened DCD headline (Oct 2024) calls the Camp Blaz project a data center, possibly the same project. Builder nationality not stated (Kajima is a Japanese firm name, unverified here). Medium because relevance to the AI stack is indirect."
+      "analyst_inference": "US military owner-operator in a US territory, so pole us. Opened sources describe a communications centre, not a data centre; the unopened DCD headline (Oct 2024) calls the Camp Blaz project a data center, possibly the same project. Builder nationality not stated (Kajima is a Japanese firm name, unverified here). Medium because relevance to the AI stack is indirect. Audit 2026-11-30: award dated 22 Sep 2025, announced 23 Sep (DVIDS). Four unexercised options of up to USD 357.0m reported (search snippet only)."
     }
   ],
   "layers_searched": {
@@ -133,7 +133,17 @@
       "null_reason": "only a search-result headline (Isla Public Media, Aug 2026) asking whether Guam has enough power for data centres; not opened, no AI-specific supply project"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "GUM-001",
+        "GUM-002"
+      ],
+      "note": "Weekly audit: 2 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Whether any Guam carrier (GTA, Docomo Pacific, IT&E, GTA/Choice) applied to the FCC Secure and Trusted Communications Networks Reimbursement Program, and the status of any Huawei/ZTE removal; the FCC applicant list was not located.",
     "Radio and core network vendors of Guam's mobile operators.",

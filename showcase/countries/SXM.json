@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "SXM",
   "name": "Sint Maarten",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T21:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -131,7 +131,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Neither article names the camera or software manufacturer, so the equipment controller and pole are unknown (null); the operator is domestic. Value converted from NAf 2,000,000 at the fixed peg of NAf 1.79 per USD (phase one only). Both sources are one outlet, so not corroborated. No AI analytics are documented."
+      "analyst_inference": "Neither article names the camera or software manufacturer, so the equipment controller and pole are unknown (null); the operator is domestic. Value converted from NAf 2,000,000 at the fixed peg of NAf 1.79 per USD (phase one only). Both sources are one outlet, so not corroborated. No AI analytics are documented. Audit 2026-11-30: newer information: Go-live 1 Feb 2019 and installer Security Concepts and Solutions confirmed in Daily Herald/SMN search snippets. 2019 KPSM/VROMI/GEBE deal for camera-equipped community streetlights (Daily Herald, seen in search)."
     }
   ],
   "layers_searched": {
@@ -158,7 +158,16 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "SXM-003"
+      ],
+      "note": "Weekly audit: 1 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Current RAN/core vendor for TelCell LTE and any 5G plans; whether Nokia remains the supplier.",
     "Whether Digicel's and Flow's Sint Maarten networks are covered by Digicel's 2017 ZTE LTE deal (opened article names no specific markets).",

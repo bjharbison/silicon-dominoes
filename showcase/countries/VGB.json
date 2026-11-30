@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "VGB",
   "name": "British Virgin Islands",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T21:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -23,7 +23,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2021-09-09",
-      "still_current": null,
+      "still_current": true,
       "summary": "Government signed a contract worth just over US$411,000 with Cable and Wireless BVI (Flow) to rebuild the territory-wide CCTV surveillance backbone, including dedicated fibre, destroyed by the 2017 hurricanes; CDB and government capital funds paid for it.",
       "announced_value_usd": 411000,
       "verified_value_usd": null,
@@ -47,7 +47,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Pole null: no camera or network-equipment vendor is named in any source opened, and under the v0.2 equipment rule the vendor, not the fibre contractor, is the controller. Flow BVI is a Liberty Latin America subsidiary, recorded as builder only. The October 2023 article (police say rollout in final stages) shows progress but names no vendor; both sources are the same outlet, so not corroborated. USD is the territory's currency; value is a floor ('just over')."
+      "analyst_inference": "Pole null: no camera or network-equipment vendor is named in any source opened, and under the v0.2 equipment rule the vendor, not the fibre contractor, is the controller. Flow BVI is a Liberty Latin America subsidiary, recorded as builder only. The October 2023 article (police say rollout in final stages) shows progress but names no vendor; both sources are the same outlet, so not corroborated. USD is the territory's currency; value is a floor ('just over'). Audit 2026-11-30: newer information: Oct 2023: CoP Collins said the roll-out was in its final stages, with delays from fibre laying. Nov 2024 (BVI News): 70 cameras installed at 32 Tortola sites; more than 100 more planned."
     }
   ],
   "layers_searched": {
@@ -75,7 +75,16 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "VGB-001"
+      ],
+      "note": "Weekly audit: 1 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Camera and video-management vendor for the RVIPF territory-wide CCTV network (2018 US$140,000 consultant procurement led by Russell Jones; 2021 Flow fibre backbone); check for Hikvision/Dahua.",
     "Radio/core vendors for Digicel BVI, Flow BVI and CCT; whether Digicel's 2017 ZTE LTE programme across 26 markets included BVI.",

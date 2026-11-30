@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "PSE",
   "name": "Palestine, State of",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T21:20:07Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -215,7 +215,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Domestic owner-operator, so pole domestic; equipment vendors not named. Tier 4: built with opening planned; operation not confirmed by an opened source. Not AI-specific. Only one opened source (republished Bloomberg), so not corroborated. Pre-2020; still_current unconfirmed."
+      "analyst_inference": "Domestic owner-operator, so pole domestic; equipment vendors not named. Tier 4: built with opening planned; operation not confirmed by an opened source. Not AI-specific. Only one opened source (republished Bloomberg), so not corroborated. Pre-2020; still_current unconfirmed. Audit 2026-11-30: newer information: DCD (2019) reports Paltel launched the Ramallah/Al-Bireh data centre, Uptime Tier III design certified."
     }
   ],
   "layers_searched": {
@@ -242,7 +242,16 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "PSE-005"
+      ],
+      "note": "Weekly audit: 1 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "What exactly do the 2026 Ericsson management agreements with Jawwal and Ooredoo cover (RAN, core, managed services), and has 4G launched in the West Bank as of late 2026?",
     "Core-network vendors for Jawwal and Ooredoo Palestine are not established; any Huawei/ZTE elements (e.g. Paltel fixed/backbone, Ooredoo group-level deals) not checked.",

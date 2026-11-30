@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "SYR",
   "name": "Syria",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T01:19:11Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -105,7 +105,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Pole null: under the equipment-vendor rule the controller is whoever supplies the fibre/transmission gear, which no source names. If stc operates the network it would be third (Gulf); not documented. USD 800m is the project valuation in SAR 3bn; stc did not disclose its contract value, and an unopened headline gives 675m (currency unclear). Both opened reports likely derive from stc's own disclosure; reviewer may discount corroboration. Data-centre and cable-landing components not coded separately (no detail)."
+      "analyst_inference": "Pole null: under the equipment-vendor rule the controller is whoever supplies the fibre/transmission gear, which no source names. If stc operates the network it would be third (Gulf); not documented. USD 800m is the project valuation in SAR 3bn; stc did not disclose its contract value, and an unopened headline gives 675m (currency unclear). Both opened reports likely derive from stc's own disclosure; reviewer may discount corroboration. Data-centre and cable-landing components not coded separately (no detail). Audit 2026-11-30: newer information: Minister Haykal said two phases over 18 to 24 months (via DCD/ICE)."
     },
     {
       "id": "SYR-003",
@@ -249,7 +249,16 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "SYR-002"
+      ],
+      "note": "Weekly audit: 1 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Whether Syria proceeded with, or dropped, the Chinese purchase for telecom towers and ISP infrastructure after US State Department pressure in Feb 2026 (would be a reversal, reason geopolitical, if dropped).",
     "Equipment vendor(s) Zain chooses for the former MTN Syria network (licence awarded 30 Jun/1 Jul 2026, USD 747m bid, 25 years, 25% state stake; brand launch Q1 2027): Huawei retention or rip-and-replace?",

@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "SVK",
   "name": "Slovakia",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T01:18:46Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -55,7 +55,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Ericsson (Sweden) is the equipment vendor, so pole third. RAN only; core vendor not stated. Tier 3 as a vendor selection with named counterparty but no value. The Spectator (Oct 2020) confirms Huawei and ZTE were among the four vendors O2 trialled, so Huawei was considered and not chosen; no exclusion is documented. 5G Radar likely relays Ericsson's release, so reviewer may discount independence."
+      "analyst_inference": "Ericsson (Sweden) is the equipment vendor, so pole third. RAN only; core vendor not stated. Tier 3 as a vendor selection with named counterparty but no value. The Spectator (Oct 2020) confirms Huawei and ZTE were among the four vendors O2 trialled, so Huawei was considered and not chosen; no exclusion is documented. 5G Radar likely relays Ericsson's release, so reviewer may discount independence. Audit 2026-11-30: newer information: O2 Slovakia commercial 5G launch on Ericsson reported Sept 2021 (5G Observatory/industry profiles)."
     },
     {
       "id": "SVK-002",
@@ -139,7 +139,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Owner-operators are Slovak public institutions, so pole domestic. Builder not named in any opened source; DCD gives the architecture as BullSequana XH3000, an Eviden (France) product line, which suggests but does not establish Eviden as builder. Values in EUR (36.3m SAS, 20.9m TUKE); not converted because DCD's own USD figures are inconsistent. Tier 5 on reported production use; project formally ended 31 March 2026."
+      "analyst_inference": "Owner-operators are Slovak public institutions, so pole domestic. Builder not named in any opened source; DCD gives the architecture as BullSequana XH3000, an Eviden (France) product line, which suggests but does not establish Eviden as builder. Values in EUR (36.3m SAS, 20.9m TUKE); not converted because DCD's own USD figures are inconsistent. Tier 5 on reported production use; project formally ended 31 March 2026. Audit 2026-11-30: newer information: Formal inauguration in Bratislava 27 Apr 2026 (noviny.sk). Kosice part launched 20 Nov 2025 (TASR)."
     },
     {
       "id": "SVK-004",
@@ -157,7 +157,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2026-03-31",
-      "still_current": null,
+      "still_current": true,
       "summary": "PERUN's accelerators are Nvidia: the Kosice cluster lists 208 H200 GPUs and the Bratislava system uses Nvidia GH200 Superchips, together reported above 24 petaflops.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -315,7 +315,18 @@
       "null_reason": "no AI-specific power evidence surfaced in facilities searches"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "SVK-001",
+        "SVK-003",
+        "SVK-004"
+      ],
+      "note": "Weekly audit: 3 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Slovak Telekom (Deutsche Telekom) RAN and core vendors not established; no source found in this pass.",
     "Core network vendors for O2 Slovakia, Orange Slovensko and 4ka not established; whether any Huawei/ZTE core or legacy RAN remains.",

@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "PNG",
   "name": "Papua New Guinea",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T21:21:14Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -47,7 +47,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Pole domestic under the v0.2 building rule (state owner; Huawei builder, China Exim financier). REVIEWER CALL: the security findings concern Huawei-supplied IT equipment (firewalls, switches, encryption), which under the equipment rule would be prc. Tier 4 not 5: opened but only a handful of departments moved in, licences lapsed, and the review said a full rebuild was needed. still_current unknown; no later remediation or replacement found. US$53m is the loan, entered as announced value. Both reports trace to the same leaked review."
+      "analyst_inference": "Pole domestic under the v0.2 building rule (state owner; Huawei builder, China Exim financier). REVIEWER CALL: the security findings concern Huawei-supplied IT equipment (firewalls, switches, encryption), which under the equipment rule would be prc. Tier 4 not 5: opened but only a handful of departments moved in, licences lapsed, and the review said a full rebuild was needed. still_current unknown; no later remediation or replacement found. US$53m is the loan, entered as announced value. Both reports trace to the same leaked review. Audit 2026-11-30: newer information: Aug 2020: the ICT minister called it a 'failed investment' (search snippets). PNG later pursued Cisco and other vendors for government core infrastructure (DICT, Jan 2022 snippet)."
     },
     {
       "id": "PNG-002",
@@ -205,13 +205,13 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Two opened S3 reports from different hosts but no S1/S2, so not corroborated. Sources describe Digicel Pacific generally; The National (2020) names Digicel among PNG operators using Huawei. The Australian government financed most of the US$1.6bn acquisition (Lowy), which does not change the equipment pole. Telstra's pledge to remove Huawei 'at the next refresh' is NOT coded as a reversal: it is a stated intention with no date, and no removal was found. REVIEWER CALL whether to code it as a tier-1 intent."
+      "analyst_inference": "Two opened S3 reports from different hosts but no S1/S2, so not corroborated. Sources describe Digicel Pacific generally; The National (2020) names Digicel among PNG operators using Huawei. The Australian government financed most of the US$1.6bn acquisition (Lowy), which does not change the equipment pole. Telstra's pledge to remove Huawei 'at the next refresh' is NOT coded as a reversal: it is a stated intention with no date, and no removal was found. REVIEWER CALL whether to code it as a tier-1 intent. Audit 2026-11-30: newer information: 3 Jul 2026: Digicel PNG announced end-to-end 5G readiness testing (vendor not stated). It also invested PGK 370m in its network since 2022. A refresh may have changed vendors; unverified."
     },
     {
       "id": "PNG-005",
       "layer": "networks",
       "pole": "third",
-      "controller": "Vocus Group (Australian prime contractor); submarine equipment supplier not named in opened sources",
+      "controller": "Alcatel Submarine Networks (equipment supplier, France); Vocus Group (Australian prime contractor)",
       "local_actor": "PNG DataCo Ltd (co-owner with the Commonwealth of Australia and Solomon Islands Submarine Cable Co)",
       "builder": "Vocus Group",
       "financier": "Government of Australia (majority), with PNG and Solomon Islands co-funding",
@@ -224,7 +224,7 @@
       "reversal_reason": null,
       "date": "2020-02",
       "still_current": true,
-      "summary": "The Australia-funded 4,700 km Coral Sea Cable linking Port Moresby, Honiara and Sydney, built by Vocus at about AUD 200m, has carried PNG traffic since early 2020 and is co-owned by DataCo and Australia.",
+      "summary": "The Australia-funded 4,700 km Coral Sea Cable linking Port Moresby, Honiara and Sydney, built for Vocus by Alcatel Submarine Networks (total project about AUD 200m), has carried PNG traffic since early 2020.",
       "announced_value_usd": null,
       "verified_value_usd": null,
       "sources": [
@@ -263,7 +263,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Pole third (Australia): opened sources name only Vocus as prime contractor and Australia as main funder and co-owner; the wet-plant supplier is not named, so the equipment-rule controller is inferred. iTWire notes the cable was first awarded to Huawei by Solomon Islands and reversed; that reversal belongs to SLB, not PNG. PGK480m/AUD 200m total cost not converted. High Commission page undated."
+      "analyst_inference": "Pole third (Australia): opened sources name only Vocus as prime contractor and Australia as main funder and co-owner; the wet-plant supplier is not named, so the equipment-rule controller is inferred. iTWire notes the cable was first awarded to Huawei by Solomon Islands and reversed; that reversal belongs to SLB, not PNG. PGK480m/AUD 200m total cost not converted. High Commission page undated. Audit 2026-11-30: Lightwave names ASN as the equipment supplier, so the controller is ASN (pole third unchanged). Vocus handed ownership to the Australian Government; 'co-owned by DataCo and Australia' was not confirmed and is removed. AUD 200m is the total project cost; Vocus's contract was AUD 136.6m."
     },
     {
       "id": "PNG-006",
@@ -281,7 +281,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2026-08",
-      "still_current": null,
+      "still_current": true,
       "summary": "Datec PNG, a Telikom subsidiary, launched Kumul Cloud Infinity in Port Moresby, billed as PNG's first sovereign cloud and AI-ready data centre, with CloudSigma as cloud partner and a second Lae site planned.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -305,7 +305,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Owner-operator is a state-owned PNG group, so domestic. Tier 4 not 5: launched, but capacity, GPU count and investment undisclosed. CloudSigma (cloud software partner) home jurisdiction not established here, so no separate cloud finding. Geogas PNG provides gas-based power; terms unknown. Both reports likely draw on the same launch.",
+      "analyst_inference": "Owner-operator is a state-owned PNG group, so domestic. Tier 4 not 5: launched, but capacity, GPU count and investment undisclosed. CloudSigma (cloud software partner) home jurisdiction not established here, so no separate cloud finding. Geogas PNG provides gas-based power; terms unknown. Both reports likely draw on the same launch. Audit 2026-11-30: checker verified_elsewhere. The cited DCD page failed to load and the Developing Telecoms page was not opened. Launch confirmed via The Tech Capital, with formal inauguration on 21 Aug 2026 (NBC). The second Lae site appears only in a truncated Developing Telecoms snippet.",
       "bundle_id": "PNG-B1"
     },
     {
@@ -324,7 +324,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2026-08",
-      "still_current": null,
+      "still_current": true,
       "summary": "PNG's first AI-ready data centre, Datec's Kumul Cloud Infinity, runs on Nvidia H200 GPUs, with Hewlett Packard Enterprise supplying equipment, according to the operator's chairman at the August 2026 launch.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -348,7 +348,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "US chip vendor, so pole us. Number of GPUs and value undisclosed; tier 4 as a deployed but unsized installation. HPE is named only in Developing Telecoms.",
+      "analyst_inference": "US chip vendor, so pole us. Number of GPUs and value undisclosed; tier 4 as a deployed but unsized installation. HPE is named only in Developing Telecoms. Audit 2026-11-30: checker verified_elsewhere. Cited pages were not opened (DCD error). The Tech Capital confirms the Nvidia H200 GPUs and that HPE supplied equipment. EMTV (snippet) attributes the H200 to chairman Moses Maladina and the HPE acknowledgment to his speech.",
       "bundle_id": "PNG-B1"
     },
     {
@@ -417,7 +417,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Pole null: the camera and system vendor is not named, and funding origin does not set the controller (a PRC vendor is plausible but unconfirmed). Tier 4 as installed. Pre-2020 and still_current unknown; a 2025 government CCTV command centre in Port Moresby (pmnec.gov.pg) names no vendor and may or may not reuse this system. K33.9m not converted."
+      "analyst_inference": "Pole null: the camera and system vendor is not named, and funding origin does not set the controller (a PRC vendor is plausible but unconfirmed). Tier 4 as installed. Pre-2020 and still_current unknown; a 2025 government CCTV command centre in Port Moresby (pmnec.gov.pg) names no vendor and may or may not reuse this system. K33.9m not converted. Audit 2026-11-30: newer information: 2019: the CCTV control centre at Oakley Haus was handed to police after about 10 months of non-use (The National snippets)."
     }
   ],
   "layers_searched": {
@@ -442,7 +442,21 @@
       "null_reason": "only AI-tied item is Geogas PNG named as gas-power partner for Datec's AI data centre, with no plant, capacity or contract details"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "PNG-001",
+        "PNG-004",
+        "PNG-005",
+        "PNG-006",
+        "PNG-007",
+        "PNG-009"
+      ],
+      "note": "Weekly audit: 6 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Who controls the IT equipment in the Huawei-built National Data Centre today, and was it rebuilt, remediated or replaced after the 2019 DFAT-funded review?",
     "Has Telstra/Digicel PNG begun replacing Huawei RAN or core equipment, and with which vendor? Has Vodafone PNG (launched 2022, ~500+ sites) disclosed its RAN vendor?",

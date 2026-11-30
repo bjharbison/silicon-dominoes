@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "BLM",
   "name": "Saint Barthélemy",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T09:24:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -117,7 +117,14 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [],
+      "note": "Weekly audit: no changes needed; selected findings supported."
+    }
+  ],
   "research_gaps": [
     "Confirm whether the St Barth CELIA branch reached construction/contract stage, its final value, and whether ASN supplies the branch unit.",
     "RAN/core equipment vendors of Orange Caraïbe, Digicel and Free Caraïbe (ex-Dauphin Telecom) in Saint-Barthélemy; whether French 2019 Huawei authorisation regime has been applied to overseas sites.",

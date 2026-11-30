@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "SLE",
   "name": "Sierra Leone",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T21:20:04Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -97,7 +97,7 @@
       ],
       "corroborated": false,
       "confidence": "medium",
-      "analyst_inference": "Ericsson (Sweden), so pole third. RAN only; core vendor not stated. Tier 5 for a launched commercial 4G service, though only 60 sites in the capital at the time. Pre-2020 and not reconfirmed as current. Single opened source (S1 vendor release), so medium per spec."
+      "analyst_inference": "Ericsson (Sweden), so pole third. RAN only; core vendor not stated. Tier 5 for a launched commercial 4G service, though only 60 sites in the capital at the time. Pre-2020 and not reconfirmed as current. Single opened source (S1 vendor release), so medium per spec. Audit 2026-11-30: newer information: Orange SL says its network is now fully 4G/5G-ready, with over 616 sites (MoCTI, date unclear)."
     },
     {
       "id": "SLE-003",
@@ -165,7 +165,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2025-11-29",
-      "still_current": null,
+      "still_current": true,
       "summary": "Orange Sierra Leone opened a EUR 23m data centre in Bo, a replica of its Freetown facility serving as a disaster-recovery site and spreading network traffic to southern and eastern regions.",
       "announced_value_usd": 26700000,
       "verified_value_usd": null,
@@ -306,7 +306,17 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "SLE-002",
+        "SLE-004"
+      ],
+      "note": "Weekly audit: 2 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Phase one of the National Fibre Optic Backbone: vendor, financier and date (AidData lists China Exim projects, including a CDMA network loan, not opened).",
     "Africell Sierra Leone and Sierratel radio/core vendors not established; Africell is US-headquartered but equipment vendor unknown.",

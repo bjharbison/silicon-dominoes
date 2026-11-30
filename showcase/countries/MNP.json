@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "MNP",
   "name": "Northern Mariana Islands",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T13:20:29Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -57,7 +57,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2017-05",
-      "still_current": null,
+      "still_current": true,
       "summary": "Docomo Pacific began laying the NEC-built ATISA submarine fibre cable in May 2017, linking Guam with Saipan, Tinian and Rota, with a Saipan landing ceremony on 11 May and full service expected by August 2017.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -81,7 +81,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Equipment vendor rule: NEC built the cable, so pole third. Tier 4 (marine lay under way); ready-for-service was only expected, not confirmed, in sources opened. Both articles appear to derive from Docomo Pacific's announcement, so independence is weak. Docomo Pacific is NTT Docomo-owned (Japan), but as owner-operator it does not set the pole of equipment. Saipan Tribune page showed no year; dated via Ocean News."
+      "analyst_inference": "Equipment vendor rule: NEC built the cable, so pole third. Tier 4 (marine lay under way); ready-for-service was only expected, not confirmed, in sources opened. Both articles appear to derive from Docomo Pacific's announcement, so independence is weak. Docomo Pacific is NTT Docomo-owned (Japan), but as owner-operator it does not set the pole of equipment. Saipan Tribune page showed no year; dated via Ocean News. Audit 2026-11-30: newer information: NEC press release, 22 Jun 2017: the 280 km ATISA cable is complete and operational (snippet)."
     }
   ],
   "layers_searched": {
@@ -109,7 +109,16 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "MNP-002"
+      ],
+      "note": "Weekly audit: 1 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Whether any CNMI operator (IT&E, Docomo Pacific, PTI Pacifica, former iCONNECT) held Huawei/ZTE covered equipment or participated in the FCC rip-and-replace programme; four searches and one FCC FAQ fetch found none, but the FCC participant list was not read in full.",
     "RAN/core vendor for Docomo Pacific's mobile and 5G network on Saipan (a 2020s advertising feature names Nokia only for Guam).",

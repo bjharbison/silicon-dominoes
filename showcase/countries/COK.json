@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "COK",
   "name": "Cook Islands",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T09:19:40Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -55,7 +55,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Equipment vendor rule: Huawei supplied the 4G upgrade, so pole prc. Tier 5 for a commercial (soft) launch on the two main islands. Both opened S2 reports appear to derive from Bluesky/Huawei announcements, so not treated as independent. Pre-2020 and not reconfirmed: ATH (Fiji) took control in 2019 and the Vodafone brand arrived in 2020; no later vendor change or removal found. Whether Huawei also supplies the core is not stated."
+      "analyst_inference": "Equipment vendor rule: Huawei supplied the 4G upgrade, so pole prc. Tier 5 for a commercial (soft) launch on the two main islands. Both opened S2 reports appear to derive from Bluesky/Huawei announcements, so not treated as independent. Pre-2020 and not reconfirmed: ATH (Fiji) took control in 2019 and the Vodafone brand arrived in 2020; no later vendor change or removal found. Whether Huawei also supplies the core is not stated. Audit 2026-11-30: newer information: Operator now Vodafone Cook Islands; current RAN vendor not checked."
     },
     {
       "id": "COK-002",
@@ -104,8 +104,8 @@
         }
       ],
       "corroborated": false,
-      "confidence": "medium",
-      "analyst_inference": "Equipment vendor rule: SubCom (US) supplied the cable, so pole us. Converge Digest publishes the same day and appears to relay the consortium release, and Ocean News relays SubCom's 2018 contract announcement, so these are not counted as independent of the owner and vendor announcements; single opened S1 carries medium. Financier list is from the consortium release; amounts not stated."
+      "confidence": "low",
+      "analyst_inference": "Equipment vendor rule: SubCom (US) supplied the cable, so pole us. Converge Digest publishes the same day and appears to relay the consortium release, and Ocean News relays SubCom's 2018 contract announcement, so these are not counted as independent of the owner and vendor announcements; single opened S1 carries medium. Financier list is from the consortium release; amounts not stated. Audit 2026-11-30: confidence lowered to low under SPEC v0.2: tier >= 3, not corroborated, and more than one opened source, so the single-S1 exception does not apply (see rule problem 2)."
     }
   ],
   "layers_searched": {
@@ -133,7 +133,17 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "COK-001",
+        "COK-002"
+      ],
+      "note": "Weekly audit: 2 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Current RAN and core vendor of Vodafone Cook Islands since ATH (Fiji) took control in 2019; whether Huawei 4G kit from 2017 remains or has been replaced. Bluesky said in December 2018 that NZ's Huawei 5G block would have little impact locally (Cook Islands News, paywalled).",
     "February 2025 Cook Islands-China Comprehensive Strategic Partnership Action Plan (2025-2030) and three MoUs: whether any digital, ICT or cable project is included; PMN reported in May 2025 that no projects had progressed. Not coded because no stack-layer content was found.",

@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "PRK",
   "name": "North Korea",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T21:20:10Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -55,7 +55,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Both opened sources relay the same Washington Post leak (the Post itself was not opened); corroborated on the mechanical rule only, reviewer may disagree. Huawei denied any business presence. Tier 5 because Koryolink operated nationally (~3m subscribers per 2015 reporting). TechRadar says Huawei no longer maintains Koryolink; still_current not confirmed, so the map halves this pre-2020 finding. Date 2008 is the JV launch; work reportedly ran from about 2006-08 for 8+ years."
+      "analyst_inference": "Both opened sources relay the same Washington Post leak (the Post itself was not opened); corroborated on the mechanical rule only, reviewer may disagree. Huawei denied any business presence. Tier 5 because Koryolink operated nationally (~3m subscribers per 2015 reporting). TechRadar says Huawei no longer maintains Koryolink; still_current not confirmed, so the map halves this pre-2020 finding. Date 2008 is the JV launch; work reportedly ran from about 2006-08 for 8+ years. Audit 2026-11-30: newer information: Huawei and Panda reportedly left Pyongyang in 2016 (Washington Post via Fox/Light Reading, 2019)."
     },
     {
       "id": "PRK-002",
@@ -73,7 +73,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2023-10",
-      "still_current": null,
+      "still_current": true,
       "summary": "Reports from late 2023 say North Korea began importing used Huawei equipment through China to upgrade 3G base stations in Pyongyang and other cities; Kangsong's 4G service, launched in Pyongyang in September 2023, is reportedly built on it.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -113,7 +113,7 @@
       ],
       "corroborated": true,
       "confidence": "low",
-      "analyst_inference": "Mechanically corroborated, but every opened source traces the Huawei claim to one anonymous Daily NK source; the Daily NK 4G launch article opened does not name a vendor. Confidence held low for that reason. Tier 4 for equipment being installed; tier 5 not claimed because the 4G-vendor link is unconfirmed. Grey-market gear likely gets no vendor updates, so prc control is weaker than the vendor rule implies; a reviewer may prefer pole null. Implies sanctions-evading import; coded as deployment, not enforcement."
+      "analyst_inference": "Mechanically corroborated, but every opened source traces the Huawei claim to one anonymous Daily NK source; the Daily NK 4G launch article opened does not name a vendor. Confidence held low for that reason. Tier 4 for equipment being installed; tier 5 not claimed because the 4G-vendor link is unconfirmed. Grey-market gear likely gets no vendor updates, so prc control is weaker than the vendor rule implies; a reviewer may prefer pole null. Implies sanctions-evading import; coded as deployment, not enforcement. Audit 2026-11-30: newer information: 38 North (Jan 2026) coverage map: about 1,400 base stations, Kangsong 4G spreading."
     },
     {
       "id": "PRK-003",
@@ -224,7 +224,7 @@
       "reversal_reason": "commercial",
       "date": "2015-11",
       "still_current": null,
-      "summary": "Orascom reported losing control of its 75%-owned Koryolink venture and wrote it off after failing to repatriate profits; the state had launched a rival carrier and sought majority control of any merger.",
+      "summary": "Orascom reported losing control of its 75%-owned Koryolink venture and stopped consolidating it in 2015 after failing to repatriate profits; the state had launched a rival carrier and sought majority control of any merger.",
       "announced_value_usd": null,
       "verified_value_usd": null,
       "sources": [
@@ -255,7 +255,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Reversal of a foreign (Egyptian, third) operator's control, not of the equipment vendor; pole third on the operator-as-controller reading, reviewer may prefer pole null for networks. Reason coded commercial: sources cite blocked repatriation and currency rules, with sanctions only a partial factor, and the state's rival carrier, so it does not meet the brief's bar for sanctions. A reviewer may judge sanctions or geopolitical. Pre-2020; current status of Orascom's claim not checked."
+      "analyst_inference": "Reversal of a foreign (Egyptian, third) operator's control, not of the equipment vendor; pole third on the operator-as-controller reading, reviewer may prefer pole null for networks. Reason coded commercial: sources cite blocked repatriation and currency rules, with sanctions only a partial factor, and the state's rival carrier, so it does not meet the brief's bar for sanctions. A reviewer may judge sanctions or geopolitical. Pre-2020; current status of Orascom's claim not checked. Audit 2026-11-30: PCWorld does not say Orascom wrote Koryolink off; Orascom moved it to an associate in Q3 2015 and booked a loss of about EGP 3.1bn (search snippets). Summary wording narrowed."
     }
   ],
   "layers_searched": {
@@ -283,7 +283,18 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "PRK-001",
+        "PRK-002",
+        "PRK-005"
+      ],
+      "note": "Weekly audit: 3 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "TechRadar (relaying the Washington Post) says Kang Song launched in 2013 with ZTE support; not confirmed by any opened source. Who supplied Kangsong's original 3G network?",
     "Is the China Unicom uplink still active, and is the TransTeleCom link still in use after 2017? Any newer satellite or Russian routes since 2023-24?",

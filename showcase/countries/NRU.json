@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "NRU",
   "name": "Nauru",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T21:19:56Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -137,7 +137,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "An exclusion of a PRC cable vendor, so pole prc, reversal geopolitical. Tier 2 is a judgment: the thing reversed was a bid in a binding procurement that never reached award, so tier 3 overstates it; reviewer may prefer tier 1. All sources trace to the same Reuters reporting; corroboration counted on separate hosts, reviewer may disagree. Reported USD 72.6m tender value not coded as announced. Confidence medium, not high, because of that single origin. Nauru was a Taiwan ally at the time."
+      "analyst_inference": "An exclusion of a PRC cable vendor, so pole prc, reversal geopolitical. Tier 2 is a judgment: the thing reversed was a bid in a binding procurement that never reached award, so tier 3 overstates it; reviewer may prefer tier 1. All sources trace to the same Reuters reporting; corroboration counted on separate hosts, reviewer may disagree. Reported USD 72.6m tender value not coded as announced. Confidence medium, not high, because of that single origin. Nauru was a Taiwan ally at the time. Audit 2026-11-30: newer information: The cable was later built by NEC and went live in 2026 (see NRU-001)."
     }
   ],
   "layers_searched": {
@@ -165,7 +165,16 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "NRU-002"
+      ],
+      "note": "Weekly audit: 1 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Radio and core vendor for the Digicel Nauru (Telstra-owned) and Cenpac mobile networks is not established; 2016 Digicel 4G launch reporting names only O3b satellite backhaul.",
     "Has the January 2024 switch from Taiwan to PRC recognition produced any PRC ICT aid, Huawei/ZTE contract or safe-city project? None found in one search.",

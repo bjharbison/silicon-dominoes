@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "SYC",
   "name": "Seychelles",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T01:18:10Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -73,7 +73,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2022-11-16",
-      "still_current": null,
+      "still_current": true,
       "summary": "The Seychelles branch of the PEACE submarine cable, built by Huawei Marine Networks under a 2018 contract, landed at Ile Perseverance in March 2022 and began carrying traffic in November 2022, giving Seychelles its second international cable.",
       "announced_value_usd": 20000000,
       "verified_value_usd": null,
@@ -181,7 +181,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Owner-operator controls buildings, so pole domestic: SBC reports CWS was bought from Liberty Global in 2019 for USD 130m by Seychellois investors (CWS Investment), financed by a TDB-led bank group. The SBC source supports ownership only, not the facility. Nation article paywalled after its first paragraph; not an AI campus as far as reported."
+      "analyst_inference": "Owner-operator controls buildings, so pole domestic: SBC reports CWS was bought from Liberty Global in 2019 for USD 130m by Seychellois investors (CWS Investment), financed by a TDB-led bank group. The SBC source supports ownership only, not the facility. Nation article paywalled after its first paragraph; not an AI campus as far as reported. Audit 2026-11-30: newer information: An earlier Nation article (CWS 'invests for the future') put the data centre investment at USD 3m."
     },
     {
       "id": "SYC-005",
@@ -198,7 +198,7 @@
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
-      "date": "2024-12-04",
+      "date": "2023-11-29",
       "still_current": null,
       "summary": "The Chinese Embassy donated about USD 7,200 towards 22 CCTV cameras for Anse Royale district, co-funded by the local government ministry, with installation planned for 2025 and footage used by the Police Communications Centre.",
       "announced_value_usd": 11486,
@@ -223,7 +223,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Pole null: camera vendor not named, and a PRC donor does not set the controller. Tier 4 on funds handed over (financing closed); installation not confirmed. USD values are the source's own conversion of SCR 159,000 total. Seychelles News Agency is the state news agency, treated as S4. One district, so municipal."
+      "analyst_inference": "Pole null: camera vendor not named, and a PRC donor does not set the controller. Tier 4 on funds handed over (financing closed); installation not confirmed. USD values are the source's own conversion of SCR 159,000 total. Seychelles News Agency is the state news agency, treated as S4. One district, so municipal. Audit 2026-11-30: the embassy handed over the SCR 100,000 on 29 Nov 2023, not Dec 2024; date corrected. Tier 4 for funds handed over with installation only planned is a judgment call."
     }
   ],
   "layers_searched": {
@@ -249,7 +249,18 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "SYC-002",
+        "SYC-004",
+        "SYC-005"
+      ],
+      "note": "Weekly audit: 3 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "CWS 5G: does Huawei supply RAN only or also the core, and is the 4G/5G network still Huawei as of 2026?",
     "Airtel Seychelles current RAN/core vendor (2014 Ericsson LTE deal not reconfirmed; any later 5G vendor) and the substance and date of a reported Ericsson data-centre deal (Capacity link redirected, not opened) was completed.",

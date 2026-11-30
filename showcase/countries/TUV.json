@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "TUV",
   "name": "Tuvalu",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T05:20:10Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -24,7 +24,7 @@
       "reversal_reason": null,
       "date": "2025-10-24",
       "still_current": true,
-      "summary": "Tuvalu's first international submarine cable, the Vaka cable, branches about 668 km from Funafuti to Google's Bulikula trunk; SubCom supplied the cable, it landed in December 2024 and was launched by TTC in October 2025.",
+      "summary": "Tuvalu's first international submarine cable, the Vaka cable, branches about 688 km from Funafuti to Google's Bulikula trunk; SubCom supplied the cable, it landed in December 2024 and was launched by TTC in October 2025.",
       "announced_value_usd": 56000000,
       "verified_value_usd": null,
       "sources": [
@@ -71,7 +71,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Equipment vendor rule: SubCom (US) supplied the cable per SubTel Forum, and the onward trunk is Google's, so pole us. SubCom is named only by SubTel Forum; launch is corroborated by DCD, Pacific Island Times and AIFFP. USD 56m is the announced total (SubTel Forum, Pacific Island Times); no audited figure. still_current true from the October 2025 launch. AIFFP groundbreaking page gives no year."
+      "analyst_inference": "Equipment vendor rule: SubCom (US) supplied the cable per SubTel Forum, and the onward trunk is Google's, so pole us. SubCom is named only by SubTel Forum; launch is corroborated by DCD, Pacific Island Times and AIFFP. USD 56m is the announced total (SubTel Forum, Pacific Island Times); no audited figure. still_current true from the October 2025 launch. AIFFP groundbreaking page gives no year. Audit 2026-11-30: length is 688 km (Submarine Networks), not 668 km."
     },
     {
       "id": "TUV-002",
@@ -112,8 +112,8 @@
         }
       ],
       "corroborated": false,
-      "confidence": "medium",
-      "analyst_inference": "Pole us from the US-headquartered core vendor; RAN vendor not named in either source. Tier 3 as a vendor selection with counterparty but no value; commercial launch not confirmed by these sources. Total Telecom item is a Blue Arcus press release, so not independent. Pre-2020 and not reconfirmed as current."
+      "confidence": "low",
+      "analyst_inference": "Pole us from the US-headquartered core vendor; RAN vendor not named in either source. Tier 3 as a vendor selection with counterparty but no value; commercial launch not confirmed by these sources. Total Telecom item is a Blue Arcus press release, so not independent. Pre-2020 and not reconfirmed as current. Audit 2026-11-30: confidence lowered to low under SPEC v0.2: tier >= 3, not corroborated, and more than one opened source, so the single-S1 exception does not apply (see rule problem 2)."
     }
   ],
   "layers_searched": {
@@ -141,7 +141,17 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "TUV-001",
+        "TUV-002"
+      ],
+      "note": "Weekly audit: 2 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Falepili Union (signed 8 May 2024): Article 4(4) requires Tuvalu to mutually agree with Australia any security engagement with third states, and the DFAT explanatory memorandum lists telecommunications as covered critical infrastructure. Not coded as a finding (constraint, not a deployment or reversal); reviewer to decide how to represent it and confirm entry-into-force date.",
     "TTC mobile RAN vendor (LTE sites in Funafuti and outer islands) not established; confirm whether the 2017 Alepo/Blue Arcus LTE core is still in service.",

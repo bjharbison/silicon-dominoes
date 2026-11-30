@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "VUT",
   "name": "Vanuatu",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T05:21:08Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -39,7 +39,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Equipment vendor rule: Huawei supplied the network, so pole prc. Tier 5 for a completed national network; current operational status and vendor role in maintenance not confirmed, so still_current null. Single opened S2 research dataset (it cites the loan agreement and Huawei contract, not opened). Loan face value RMB 200m; not converted at a source-date rate, so values null.",
+      "analyst_inference": "Equipment vendor rule: Huawei supplied the network, so pole prc. Tier 5 for a completed national network; current operational status and vendor role in maintenance not confirmed, so still_current null. Single opened S2 research dataset (it cites the loan agreement and Huawei contract, not opened). Loan face value RMB 200m; not converted at a source-date rate, so values null. Audit 2026-11-30: newer information: Vanuatu Council of Ministers later directed GBN upgrade with EU financing (PMO release, undated snippet).",
       "bundle_id": "VUT-B1"
     },
     {
@@ -74,7 +74,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Owner-operator rule: the data centre is a Government of Vanuatu facility, so domestic; Huawei is builder and China Eximbank financier, neither sets the pole. If Huawei holds operational access to the facility the pole would be prc; not established. Location not stated by the source.",
+      "analyst_inference": "Owner-operator rule: the data centre is a Government of Vanuatu facility, so domestic; Huawei is builder and China Eximbank financier, neither sets the pole. If Huawei holds operational access to the facility the pole would be prc; not established. Location not stated by the source. Audit 2026-11-30: newer information: Vanuatu COM directed completion of a new Government Data Centre project with Australian support (PMO release, undated snippet) - may supersede the Huawei-built centre.",
       "bundle_id": "VUT-B1"
     },
     {
@@ -166,8 +166,8 @@
         }
       ],
       "corroborated": false,
-      "confidence": "medium",
-      "analyst_inference": "Equipment vendor rule: SubCom (US) supplied the cable, so pole us. Tier 3 (contract in force); ready-for-service not confirmed in this run, so not tier 5. Ocean News echoes the SubCom release, so not independent corroboration; medium on the single opened S1. Pre-2020 and not reconfirmed."
+      "confidence": "low",
+      "analyst_inference": "Equipment vendor rule: SubCom (US) supplied the cable, so pole us. Tier 3 (contract in force); ready-for-service not confirmed in this run, so not tier 5. Ocean News echoes the SubCom release, so not independent corroboration; medium on the single opened S1. Pre-2020 and not reconfirmed. Audit 2026-11-30: confidence lowered to low under SPEC v0.2: tier >= 3, not corroborated, and more than one opened source, so the single-S1 exception does not apply (see rule problem 2)."
     },
     {
       "id": "VUT-005",
@@ -201,7 +201,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Equipment vendor rule: Huawei RAN, so pole prc. Region-wide statement, not Vanuatu-specific vendor evidence. The Register (Aug 2025) states Telstra removed Huawei gear after taking control of Digicel; if true for Vanuatu this would be a geopolitical reversal, but no Vanuatu-specific replacement evidence found, so not coded as a reversal."
+      "analyst_inference": "Equipment vendor rule: Huawei RAN, so pole prc. Region-wide statement, not Vanuatu-specific vendor evidence. The Register (Aug 2025) states Telstra removed Huawei gear after taking control of Digicel; if true for Vanuatu this would be a geopolitical reversal, but no Vanuatu-specific replacement evidence found, so not coded as a reversal. Audit 2026-11-30: newer information: Telstra said Huawei kit to be torn out at 'next refresh' (AFR via PINA, Sep 2022)."
     },
     {
       "id": "VUT-006",
@@ -285,7 +285,19 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "VUT-001",
+        "VUT-002",
+        "VUT-004",
+        "VUT-005"
+      ],
+      "note": "Weekly audit: 4 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Unisound AI (HK:9678) MOU with the Government of Vanuatu on AI for smart hospitals and campuses (reported c. July 2025 by aggregators only): find the HKEX announcement or a Vanuatu government source, signing ministry and date.",
     "Digicel Vanuatu: whether Telstra has replaced Huawei RAN/core in Vanuatu (The Register says Huawei gear was removed after the takeover; ChannelNews 2022 says it would be kept until refresh).",

@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "TLS",
   "name": "Timor-Leste",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T01:18:39Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -71,7 +71,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Equipment vendor rule: ASN (French, state-owned since 2024) supplied the cable, so pole third; operator is domestic and onward link is Australian (Vocus). ASN named by DCD and Converge Digest; government speech and Telecom Review confirm launch but not the builder. USD 1.4m DXN contract covers the landing station only, so no cable value recorded. still_current true from the July 2026 launch."
+      "analyst_inference": "Equipment vendor rule: ASN (French, state-owned since 2024) supplied the cable, so pole third; operator is domestic and onward link is Australian (Vocus). ASN named by DCD and Converge Digest; government speech and Telecom Review confirm launch but not the builder. USD 1.4m DXN contract covers the landing station only, so no cable value recorded. still_current true from the July 2026 launch. Audit 2026-11-30: newer information: PM speech confirms 28 Jul 2026 commercial launch, June 2024 landing at Bebonuk; 607 km, ASN, Vocus NWCS confirmed by DCD/Developing Telecoms (Aug 2026). APNIC blog 2026-10-16 confirms operating; second cable (ACC-1) expected 2027. ASN contract reportedly US$38.6m."
     },
     {
       "id": "TLS-002",
@@ -163,7 +163,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Pole null: future owner-operator of the sovereign AI cloud not stated; 'sovereign' and planned technology transfer suggest domestic, Zchwantech involvement suggests third. Tier 1: stated intent, no instrument type named and feasibility study not yet reported as started. No S1/S2 source; both opened reports likely derive from a company release. No model or chip vendor named."
+      "analyst_inference": "Pole null: future owner-operator of the sovereign AI cloud not stated; 'sovereign' and planned technology transfer suggest domestic, Zchwantech involvement suggests third. Tier 1: stated intent, no instrument type named and feasibility study not yet reported as started. No S1/S2 source; both opened reports likely derive from a company release. No model or chip vendor named. Audit 2026-11-30: newer information: Earlier: Timor-Leste govt selected Zchwantech Titan Lda in June 2025 (digital ID, Oecusse pilot). No follow-up on the feasibility study found."
     }
   ],
   "layers_searched": {
@@ -190,7 +190,17 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "TLS-001",
+        "TLS-003"
+      ],
+      "note": "Weekly audit: 2 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Telemor (Viettel) RAN/core vendor, including for its 5G launch of 21 August 2025 (Viettel in-house vs Ericsson/Nokia/Huawei); launch report names no vendor.",
     "Timor Telecom radio/core vendor not established.",

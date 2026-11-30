@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "STP",
   "name": "Sao Tome and Principe",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T01:18:17Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -116,7 +116,14 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [],
+      "note": "Weekly audit: no changes needed; selected findings supported."
+    }
+  ],
   "research_gaps": [
     "Radio/core equipment vendors for CST (4G launched Aug 2023, 102 antennas at 34 sites) and Unitel STP (4G May 2023) not stated in any opened source.",
     "Ownership of CST (Portugal Telecom/Africatel history) and Unitel STP (Angolan Unitel) and whether either uses Huawei or ZTE kit.",

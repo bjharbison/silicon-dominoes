@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "TKM",
   "name": "Turkmenistan",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T01:18:43Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -47,7 +47,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Huawei supplies the RAN equipment and support, so pole prc. Tier 3 on a named-counterparty contract; value undisclosed and signature not independently confirmed (Trend relays Turkmen state agency TDH, a government announcement). Two opened S3 sources but no S1/S2, so not corroborated. Covers four of six regions, coded national."
+      "analyst_inference": "Huawei supplies the RAN equipment and support, so pole prc. Tier 3 on a named-counterparty contract; value undisclosed and signature not independently confirmed (Trend relays Turkmen state agency TDH, a government announcement). Two opened S3 sources but no S1/S2, so not corroborated. Covers four of six regions, coded national. Audit 2026-11-30: newer information: Huawei still described as strategic partner (Turkmen govt, 2025-26); Altyn Asyr launched 5G in Awaza zone 2026-10-15 (Trend), vendor not stated."
     },
     {
       "id": "TKM-002",
@@ -81,7 +81,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Nokia (Finland) as equipment vendor, so pole third. Tier 3 on a named-counterparty contract authorisation; value undisclosed. Single opened S3 source relaying Turkmen state agency TDH. Two provinces, so subnational."
+      "analyst_inference": "Nokia (Finland) as equipment vendor, so pole third. Tier 3 on a named-counterparty contract authorisation; value undisclosed. Single opened S3 source relaying Turkmen state agency TDH. Two provinces, so subnational. Audit 2026-11-30: checker partly_supported. Source (2021-11-11) reports the agency 'will conclude' contracts with Huawei and Nokia; no confirmation found that the Nokia contract was actually signed, so tier 3 (signed contract) may be overstated. Regions (Lebap, Mary) correct."
     },
     {
       "id": "TKM-003",
@@ -149,7 +149,7 @@
       "reversal_of": null,
       "reversal_reason": null,
       "date": "2025-06-30",
-      "still_current": null,
+      "still_current": true,
       "summary": "Authorities launched a 5G mobile network in the new city of Arkadag, deployed with Huawei, following a 4G+ rollout there in February 2025.",
       "announced_value_usd": null,
       "verified_value_usd": null,
@@ -165,7 +165,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Huawei as equipment vendor, so pole prc. Tier 5 as a launched live service, but in one showcase city only, so municipal. Single opened S3 source citing official statements. A later 5G launch in Awaza (Oct 2026, Trend) named no vendor and is not coded."
+      "analyst_inference": "Huawei as equipment vendor, so pole prc. Tier 5 as a launched live service, but in one showcase city only, so municipal. Single opened S3 source citing official statements. A later 5G launch in Awaza (Oct 2026, Trend) named no vendor and is not coded. Audit 2026-11-30: newer information: Altyn Asyr launched 5G in Awaza tourist zone 2026-10-15 (Trend); Times of Central Asia 2026-06-19 says Arkadag 5G mainly supports smart-city systems."
     },
     {
       "id": "TKM-005",
@@ -226,7 +226,18 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "TKM-001",
+        "TKM-002",
+        "TKM-004"
+      ],
+      "note": "Weekly audit: 3 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Has the 2021 Altyn Asyr Huawei/Nokia contract been signed and delivered? Contract values unknown.",
     "Value of the IsDB-financed Huawei fixed-line contract (IsDB project documents may state it).",

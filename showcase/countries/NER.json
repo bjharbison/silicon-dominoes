@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "NER",
   "name": "Niger",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T17:18:38Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -97,7 +97,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "All three outlets relay the same ministerial television statements, so not treated as independent. Pole domestic on the owner-operator rule, assuming state ownership; operator and builder are not named. US$14.3m is the outlet's own conversion of FCFA 9bn. AfDB role appears in one S3 source only. Completion (Sept 2025 target) not confirmed."
+      "analyst_inference": "All three outlets relay the same ministerial television statements, so not treated as independent. Pole domestic on the owner-operator rule, assuming state ownership; operator and builder are not named. US$14.3m is the outlet's own conversion of FCFA 9bn. AfDB role appears in one S3 source only. Completion (Sept 2025 target) not confirmed. Audit 2026-11-30: newer information: Nov 2025: AfDB fibre handover reporting still called it the 'future national data centre', so the 30 Sep 2025 handover was missed. Completion is unconfirmed."
     }
   ],
   "layers_searched": {
@@ -124,7 +124,16 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-11-30",
+      "audit": "AUDIT-2026-11-30.md",
+      "ids": [
+        "NER-002"
+      ],
+      "note": "Weekly audit: 1 finding(s) corrected or annotated after source verification and SPEC read-through."
+    }
+  ],
   "research_gaps": [
     "Radio/core network vendors for Airtel Niger, Moov Africa Niger, Zamani Com and state-owned Niger Telecoms are not established.",
     "Who is building and equipping the national data centre (contractor, IT/network vendor), was AfDB financing confirmed, and was it delivered after the Sept 2025 target?",
