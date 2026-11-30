@@ -1,11 +1,11 @@
 {
  "layer": "us_chip_export_posture",
  "schema": "sd-layer/0.1",
- "version": "0.1.0-draft",
+ "version": "0.2.0-draft",
  "review_status": "unreviewed",
  "generated": "2026-10-20T11:45:00Z",
- "as_of": "2026-10-20",
- "current_scheme": "No AI Diffusion tiers. BIS announced on 12-13 May 2025 it would not enforce the Jan 2025 AI Diffusion Rule; no replacement rule has issued, and on 14 Jul 2026 Under Secretary Kessler told Congress none is intended (new rulemaking instead). The CFR text of 15 CFR 742.6(a)(6)(iii)(A) still reads as a worldwide licence requirement with per-country TPP allocations, but BIS enforces it only as the pre-Diffusion scheme: (1) destination-based licence requirement for 3A090/4A090 and related .z items to Country Groups D:1, D:4, D:5 and Macau, excluding destinations also in A:5 or A:6; review is presumption of denial for D:5 and Macau, presumption of approval for other D:1/D:4 destinations; (2) per BIS guidance of 31 May 2026, a worldwide licence requirement where the buyer is headquartered in, or its ultimate parent is headquartered in, D:5 or Macau (originally 744.23(a)(3), now 742.6(a)(6)(iii)(A)). Modifications: FR 2026-00789 (eff. 15 Jan 2026) case-by-case review for US-origin exports to China/Macau of chips below TPP 21,000 and DRAM bandwidth 6,500 GB/s (H200-class), with conditions; FR 2026-14132 (eff. 10 Jul 2026) moved the UAE to A:5 while expressly retaining a UAE licence requirement with an approved-entity exemption (Supp. 8 to Part 740); FR 2026-02262 (eff. 3 Feb 2026) removed Cambodia from D:5. Part 744 end-use/end-user controls (Entity List, military/WMD, May 2025 AI-training policy statement) and GP10 guidance on Huawei Ascend apply everywhere. The American AI Exports Program (EO 14320, 23 Jul 2025) is promotional and has not been found to create a licence exemption.",
+ "as_of": "2026-11-30",
+ "current_scheme": "Update 2026-11-30: the BIS interim final rule effective 19 Nov 2026 formally rescinds the AI Diffusion Rule (never enforced) and adds a destination-based licence requirement, reviewed case-by-case, for Indonesia, Malaysia, Singapore, Thailand and Brazil, with an exclusion for US-headquartered recipients; it also adds an end-use control on data centres supplying large compute to D:5/Macau-headquartered entities (not coded here). Text below describes the scheme as of 2026-10-20 and still applies to the other destinations. No AI Diffusion tiers. BIS announced on 12-13 May 2025 it would not enforce the Jan 2025 AI Diffusion Rule; no replacement rule has issued, and on 14 Jul 2026 Under Secretary Kessler told Congress none is intended (new rulemaking instead). The CFR text of 15 CFR 742.6(a)(6)(iii)(A) still reads as a worldwide licence requirement with per-country TPP allocations, but BIS enforces it only as the pre-Diffusion scheme: (1) destination-based licence requirement for 3A090/4A090 and related .z items to Country Groups D:1, D:4, D:5 and Macau, excluding destinations also in A:5 or A:6; review is presumption of denial for D:5 and Macau, presumption of approval for other D:1/D:4 destinations; (2) per BIS guidance of 31 May 2026, a worldwide licence requirement where the buyer is headquartered in, or its ultimate parent is headquartered in, D:5 or Macau (originally 744.23(a)(3), now 742.6(a)(6)(iii)(A)). Modifications: FR 2026-00789 (eff. 15 Jan 2026) case-by-case review for US-origin exports to China/Macau of chips below TPP 21,000 and DRAM bandwidth 6,500 GB/s (H200-class), with conditions; FR 2026-14132 (eff. 10 Jul 2026) moved the UAE to A:5 while expressly retaining a UAE licence requirement with an approved-entity exemption (Supp. 8 to Part 740); FR 2026-02262 (eff. 3 Feb 2026) removed Cambodia from D:5. Part 744 end-use/end-user controls (Entity List, military/WMD, May 2025 AI-training policy statement) and GP10 guidance on Huawei Ascend apply everywhere. The American AI Exports Program (EO 14320, 23 Jul 2025) is promotional and has not been found to create a licence exemption.",
  "scheme_sources": [
   {
    "url": "https://www.ecfr.gov/current/title-15/subtitle-B/chapter-VII/subchapter-C/part-742/section-742.6",
@@ -72,11 +72,18 @@
    "source_tier": "S2",
    "date": "2026-02-03",
    "note": "BIS rule (FR doc 2026-02262) removed Cambodia from D:5 effective 3 Feb 2026; Cambodia remains in D:1."
+  },
+  {
+   "url": "https://www.gtlaw.com/de/insights/2026/11/bis-interim-final-rule-targets-remote-access-to-advanced-semiconductors-rescinds-ai-diffusion-rule",
+   "source_tier": "S2",
+   "date": "2026-11-18",
+   "retrieved_at": "2026-11-30T20:10:00Z",
+   "note": "Greenberg Traurig alert on BIS IFR 'Addressing Remote Access to Advanced Semiconductors' (RIN 0694-AK50), effective 19 Nov 2026: revised 742.6(a)(6)(iii)(A)(1) requires a licence to export, reexport or transfer (in-country) advanced semiconductors to or within IDN, MYS, SGP, THA, BRA; case-by-case review; consignees/end users headquartered in the US (or with a US ultimate parent) excluded subject to monthly reports under 743.10. The Federal Register text itself was not fetched."
   }
  ],
  "default": {
   "code": "no_license_required_general",
-  "explanation": "Any destination not in D:1, D:4 or D:5 and not Macau or the UAE (and D-group members also in A:5/A:6, e.g. Israel) needs no destination-based licence for 3A090/4A090/.z items while the AI Diffusion worldwide requirement is unenforced. A licence is still required if the buyer or its ultimate parent is headquartered in D:5 or Macau, and Part 744 end-use/end-user controls (Entity List, military/WMD, AI-training policy statement) and GP10 apply.",
+  "explanation": "Any destination not in D:1, D:4 or D:5 and not Macau or the UAE (and D-group members also in A:5/A:6, e.g. Israel) needs no destination-based licence for 3A090/4A090/.z items while the AI Diffusion worldwide requirement is unenforced. A licence is still required if the buyer or its ultimate parent is headquartered in D:5 or Macau, and Part 744 end-use/end-user controls (Entity List, military/WMD, AI-training policy statement) and GP10 apply. Note 2026-11-30: since 19 Nov 2026 the AI Diffusion Rule is formally rescinded and IDN, MYS, SGP, THA and BRA require a licence (coded individually).",
   "sources": [
    {
     "url": "https://www.ecfr.gov/current/title-15/subtitle-B/chapter-VII/subchapter-C/part-742/section-742.6",
@@ -2020,6 +2027,86 @@
      "note": "Covington on BIS final rule 'Revision to License Review Policy for Advanced Computing Commodities' (FR doc 2026-00789, 15 Jan 2026): case-by-case review for US-origin exports to China/Macau of chips with TPP<21,000 and DRAM bandwidth<6,500 GB/s (e.g. H200, MI325X) under conditions; everything else to D:5/Macau stays presumption of denial; licence still required for D:1, D:4, D:5."
     }
    ]
+  },
+  "IDN": {
+   "code": "license_required",
+   "country_groups": null,
+   "special_arrangement": null,
+   "basis": "Named diversion-risk destination under the BIS interim final rule effective 19 Nov 2026: licence required for advanced semiconductors (3A090/4A090 and related items) exported to or transferred within the country; applications reviewed case-by-case; US-headquartered consignees/end users excluded subject to monthly reporting. Previously default (no destination licence).",
+   "since": "2026-11-19",
+   "sources": [
+    {
+     "url": "https://www.gtlaw.com/de/insights/2026/11/bis-interim-final-rule-targets-remote-access-to-advanced-semiconductors-rescinds-ai-diffusion-rule",
+     "source_tier": "S2",
+     "date": "2026-11-18",
+     "retrieved_at": "2026-11-30T20:10:00Z",
+     "note": "Greenberg Traurig alert on BIS IFR 'Addressing Remote Access to Advanced Semiconductors' (RIN 0694-AK50), effective 19 Nov 2026: revised 742.6(a)(6)(iii)(A)(1) requires a licence to export, reexport or transfer (in-country) advanced semiconductors to or within IDN, MYS, SGP, THA, BRA; case-by-case review; consignees/end users headquartered in the US (or with a US ultimate parent) excluded subject to monthly reports under 743.10. The Federal Register text itself was not fetched."
+    }
+   ]
+  },
+  "MYS": {
+   "code": "license_required",
+   "country_groups": null,
+   "special_arrangement": null,
+   "basis": "Named diversion-risk destination under the BIS interim final rule effective 19 Nov 2026: licence required for advanced semiconductors (3A090/4A090 and related items) exported to or transferred within the country; applications reviewed case-by-case; US-headquartered consignees/end users excluded subject to monthly reporting. Previously default (no destination licence).",
+   "since": "2026-11-19",
+   "sources": [
+    {
+     "url": "https://www.gtlaw.com/de/insights/2026/11/bis-interim-final-rule-targets-remote-access-to-advanced-semiconductors-rescinds-ai-diffusion-rule",
+     "source_tier": "S2",
+     "date": "2026-11-18",
+     "retrieved_at": "2026-11-30T20:10:00Z",
+     "note": "Greenberg Traurig alert on BIS IFR 'Addressing Remote Access to Advanced Semiconductors' (RIN 0694-AK50), effective 19 Nov 2026: revised 742.6(a)(6)(iii)(A)(1) requires a licence to export, reexport or transfer (in-country) advanced semiconductors to or within IDN, MYS, SGP, THA, BRA; case-by-case review; consignees/end users headquartered in the US (or with a US ultimate parent) excluded subject to monthly reports under 743.10. The Federal Register text itself was not fetched."
+    }
+   ]
+  },
+  "SGP": {
+   "code": "license_required",
+   "country_groups": null,
+   "special_arrangement": null,
+   "basis": "Named diversion-risk destination under the BIS interim final rule effective 19 Nov 2026: licence required for advanced semiconductors (3A090/4A090 and related items) exported to or transferred within the country; applications reviewed case-by-case; US-headquartered consignees/end users excluded subject to monthly reporting. Previously default (no destination licence).",
+   "since": "2026-11-19",
+   "sources": [
+    {
+     "url": "https://www.gtlaw.com/de/insights/2026/11/bis-interim-final-rule-targets-remote-access-to-advanced-semiconductors-rescinds-ai-diffusion-rule",
+     "source_tier": "S2",
+     "date": "2026-11-18",
+     "retrieved_at": "2026-11-30T20:10:00Z",
+     "note": "Greenberg Traurig alert on BIS IFR 'Addressing Remote Access to Advanced Semiconductors' (RIN 0694-AK50), effective 19 Nov 2026: revised 742.6(a)(6)(iii)(A)(1) requires a licence to export, reexport or transfer (in-country) advanced semiconductors to or within IDN, MYS, SGP, THA, BRA; case-by-case review; consignees/end users headquartered in the US (or with a US ultimate parent) excluded subject to monthly reports under 743.10. The Federal Register text itself was not fetched."
+    }
+   ]
+  },
+  "THA": {
+   "code": "license_required",
+   "country_groups": null,
+   "special_arrangement": null,
+   "basis": "Named diversion-risk destination under the BIS interim final rule effective 19 Nov 2026: licence required for advanced semiconductors (3A090/4A090 and related items) exported to or transferred within the country; applications reviewed case-by-case; US-headquartered consignees/end users excluded subject to monthly reporting. Previously default (no destination licence).",
+   "since": "2026-11-19",
+   "sources": [
+    {
+     "url": "https://www.gtlaw.com/de/insights/2026/11/bis-interim-final-rule-targets-remote-access-to-advanced-semiconductors-rescinds-ai-diffusion-rule",
+     "source_tier": "S2",
+     "date": "2026-11-18",
+     "retrieved_at": "2026-11-30T20:10:00Z",
+     "note": "Greenberg Traurig alert on BIS IFR 'Addressing Remote Access to Advanced Semiconductors' (RIN 0694-AK50), effective 19 Nov 2026: revised 742.6(a)(6)(iii)(A)(1) requires a licence to export, reexport or transfer (in-country) advanced semiconductors to or within IDN, MYS, SGP, THA, BRA; case-by-case review; consignees/end users headquartered in the US (or with a US ultimate parent) excluded subject to monthly reports under 743.10. The Federal Register text itself was not fetched."
+    }
+   ]
+  },
+  "BRA": {
+   "code": "license_required",
+   "country_groups": null,
+   "special_arrangement": null,
+   "basis": "Named diversion-risk destination under the BIS interim final rule effective 19 Nov 2026: licence required for advanced semiconductors (3A090/4A090 and related items) exported to or transferred within the country; applications reviewed case-by-case; US-headquartered consignees/end users excluded subject to monthly reporting. Previously default (no destination licence).",
+   "since": "2026-11-19",
+   "sources": [
+    {
+     "url": "https://www.gtlaw.com/de/insights/2026/11/bis-interim-final-rule-targets-remote-access-to-advanced-semiconductors-rescinds-ai-diffusion-rule",
+     "source_tier": "S2",
+     "date": "2026-11-18",
+     "retrieved_at": "2026-11-30T20:10:00Z",
+     "note": "Greenberg Traurig alert on BIS IFR 'Addressing Remote Access to Advanced Semiconductors' (RIN 0694-AK50), effective 19 Nov 2026: revised 742.6(a)(6)(iii)(A)(1) requires a licence to export, reexport or transfer (in-country) advanced semiconductors to or within IDN, MYS, SGP, THA, BRA; case-by-case review; consignees/end users headquartered in the US (or with a US ultimate parent) excluded subject to monthly reports under 743.10. The Federal Register text itself was not fetched."
+    }
+   ]
   }
  },
  "notes": [
@@ -2036,6 +2123,7 @@
   "The American AI Exports Program (EO 14320, 23 Jul 2025) is promotional and is not coded as a licence exemption for any country. No country-level 'full-stack package' licence exemption was found.",
   "Entity-level controls (Entity List, the D:5/Macau headquarters test, the Part 744 military/WMD/AI-training policy statement, GP10 for Huawei Ascend) apply in every country, including default ones. This layer codes destination posture only, so a 'no_license_required_general' country can still host restricted end users.",
   "The country-group memberships come from bis.gov node/9171 and Cornell LII, both fetched 2026-10-20 and consistent with each other (UAE in A:5 and out of D:4; Cambodia out of D:5). Neither page shows its last-amended date.",
-  "Sources marked 'seen in search results, not fetched' (FR public-inspection PDF 2026-00789, Bloomberg Government on G42/HUMAIN, MoFo on Syria) are corroborating references only. Their content was not read."
+  "Sources marked 'seen in search results, not fetched' (FR public-inspection PDF 2026-00789, Bloomberg Government on G42/HUMAIN, MoFo on Syria) are corroborating references only. Their content was not read.",
+  "Recheck 2026-11-30 (build session, Brian present): IDN, MYS, SGP, THA, BRA moved from default to license_required under the 19 Nov 2026 IFR, from an opened law-firm alert (S2); the Federal Register text was not fetched. The IFR's remote-access/data-centre end-use control is not a destination posture and is not coded. Other rows not re-verified against the IFR; the D:1/D:4/D:5 coding is assumed retained, as the alert describes the rule as retaining targeted controls."
  ]
 }

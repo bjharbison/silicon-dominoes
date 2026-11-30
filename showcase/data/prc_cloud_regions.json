@@ -511,9 +511,9 @@
   },
   "NLD": {
    "alibaba": {
-    "status": "announced",
-    "since": null,
-    "note": "First Netherlands region announced Sept 2025; Sept 2026 reports say go-live planned October 2026. Go-live not confirmed as of 2026-10-20."
+    "status": "live",
+    "since": "2026",
+    "note": "First Netherlands region launched 29 Oct 2026 in Amsterdam with two data centres, announced at the International Apsara Conference; W.Media reports it live (headline 'goes live', data centres 'available'), ITPro reports the launch. Previously 'announced' (go-live unconfirmed on 2026-10-20)."
    },
    "sources": [
     {
@@ -526,6 +526,18 @@
      "url": "https://www.cloudmagazin.com/en/2026/09/28/alibaba-expands-its-operations-including-in-germany/",
      "source_tier": "S3",
      "date": "2026-09-28",
+     "supports": "alibaba"
+    },
+    {
+     "url": "https://w.media/?p=44998",
+     "source_tier": "S2",
+     "date": "2026-10-30",
+     "supports": "alibaba"
+    },
+    {
+     "url": "https://www.itpro.com/cloud/cloud-computing/alibaba-clouds-european-push-continues-with-first-public-cloud-region-in-the-netherlands",
+     "source_tier": "S2",
+     "date": "2026-10-30",
      "supports": "alibaba"
     }
    ]
@@ -801,7 +813,7 @@
  "notes": [
   "UK CONFLICT: tasking cited an Alibaba UK closure; no secondary source found reporting one. DCD 2018 confirms London launch and TechRepublic (2026-06-18) describes UK as existing Alibaba European infrastructure. Recorded as live; flag for review rather than assumed closed.",
   "Alibaba closures confirmed only for India (Mumbai, 15 Jul 2024) and Australia (Sydney, 30 Sep 2024) per The Register.",
-  "Alibaba NLD planned go-live October 2026; not confirmed live as of 2026-10-20 -> 'announced'. Re-verify next run.",
+  "Alibaba NLD planned go-live October 2026; not confirmed live as of 2026-10-20 -> 'announced'. Re-verify next run. Re-verified 2026-11-30: launched 29 Oct 2026 per W.Media and ITPro (secondary, opened) -> 'live'.",
   "Alibaba BRA (Aug 2026) and FRA (Jun 2026): reported launched/operational via secondary reports of provider announcements; BRA reports do not explicitly confirm GA.",
   "Alibaba SAU is operated via SCCC (JV with STC), i.e. partner-operated; JPN originally via SB Cloud (SoftBank JV). Both counted as Alibaba-designated regions.",
   "Alibaba THA: DCD describes a Bangkok data center with one AZ, not explicitly a 'region'; counted live.",
@@ -817,6 +829,7 @@
   "Several since-years for Alibaba (HKG 2014, MYS 2017, IDN 2018 corroborated by DCD, PHL 2021, USA 2015) rely on Wikipedia as confirmation; treat as lower confidence.",
   "Capacity Media Alibaba articles (Singapore/US/Dubai/Frankfurt/Japan; Philippines) carry no visible publication date; date recorded as null.",
   "Some sources (aap.com.au cision releases) are wire copies of provider press releases -> S4; used only alongside S2 reporting.",
-  "SCMP (Alibaba-owned) appeared in search results but was not used as a source."
+  "SCMP (Alibaba-owned) appeared in search results but was not used as a source.",
+  "Recheck 2026-11-30 (build session): only NLD changed. BRA (Aug 2026) already live; TUR and FIN still announced (no launch found). Provider press room seen in search results but not fetched, per the secondary-sources rule."
  ]
 }
