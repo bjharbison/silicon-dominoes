@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "IDN",
   "name": "Indonesia",
-  "review_status": "audited",
+  "review_status": "unreviewed",
   "coded_at": "2026-10-21T09:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -745,6 +745,48 @@
       "corroborated": true,
       "confidence": "medium",
       "analyst_inference": "No GPU quantity disclosed; framework-level government partnership. Audit 2026-10-22: Stage corrected: components planned, not launched."
+    },
+    {
+      "id": "IDN-020",
+      "layer": "silicon",
+      "pole": null,
+      "controller": "NVIDIA",
+      "local_actor": null,
+      "builder": null,
+      "financier": null,
+      "base_model": null,
+      "base_model_pole": null,
+      "scale": "national",
+      "instrument_tier": 3,
+      "reversal": true,
+      "reversal_of": "Nvidia-based server orders via Dell, Supermicro and other partners for buyers in Indonesia",
+      "reversal_reason": "sanctions",
+      "date": "2026-11-26",
+      "still_current": null,
+      "summary": "Nvidia reportedly told Dell, Supermicro and other partners to stop shipping Nvidia-based servers to buyers in Indonesia and three neighbours for an unspecified period after the US licence rule took effect.",
+      "announced_value_usd": null,
+      "verified_value_usd": null,
+      "sources": [
+        {
+          "url": "https://www.crnasia.com/news/2026/components-and-peripherals/nvidia-halts-server-shipments-to-southeast-asia-as-us-tighte",
+          "publisher": "CRN Asia (relaying Financial Times)",
+          "source_tier": "S2",
+          "date": "2026-11-26",
+          "retrieved_at": "2026-12-02T12:45:00Z",
+          "opened": true
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+          "publisher": "TechCrunch (relaying Wall Street Journal)",
+          "source_tier": "S2",
+          "date": "2026-11-26",
+          "retrieved_at": "2026-12-02T12:45:00Z",
+          "opened": true
+        }
+      ],
+      "corroborated": true,
+      "confidence": "medium",
+      "analyst_inference": "Pole null under SPEC 'Enforcement is not adoption': this is an export-control compliance pause by the vendor, not the country moving off the US stack, so it does not move the map. FT and WSJ reported independently; Nvidia has not confirmed. Unclear whether US-headquartered buyers covered by the rule's carve-out are paused. Added 2026-12-02 in a build session Brian approved; not yet audited."
     }
   ],
   "layers_searched": {
@@ -779,6 +821,14 @@
         "IDN-019"
       ],
       "note": "Migrated to spec v0.2 (scale, reversal_reason, still_current, builder/financier, base model, opened flags; corroboration recomputed on opened sources) and audit corrections applied."
+    },
+    {
+      "date": "2026-12-02",
+      "audit": "RUNLOG.md 2026-12-02 (build session)",
+      "ids": [
+        "IDN-020"
+      ],
+      "note": "Build session, Brian approved in chat: appended November 2026 findings from the BIS remote-access rule fallout (SPEC §1 add-only rule waived for this pass). Record set back to unreviewed because it now holds unaudited findings."
     }
   ],
   "research_gaps": [
@@ -788,7 +838,8 @@
     "Base model of Sahabat-AI 70B (not named in fetched sources).",
     "Current status of the Huawei-built Bandung safe-city system and any police procurement of Chinese surveillance tech (only an unsourced web piece found, not cited).",
     "Whether HMN Tech PASELA construction has physically begun and who maintains the cable.",
-    "Microsoft's 2024 US$1.7bn cloud/AI pledge is a cloud-layer item covered by global layers; not coded here."
+    "Microsoft's 2024 US$1.7bn cloud/AI pledge is a cloud-layer item covered by global layers; not coded here.",
+    "Does Nvidia's shipment pause affect the Batam (IDN-010/011) or Zankore (IDN-016/017) Nvidia deployments?"
   ],
   "searches_run": 10
 }

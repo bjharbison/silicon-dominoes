@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "MYS",
   "name": "Malaysia",
-  "review_status": "audited",
+  "review_status": "unreviewed",
   "coded_at": "2026-10-21T09:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -560,6 +560,90 @@
       "corroborated": false,
       "confidence": "low",
       "analyst_inference": "Pole null: the statement endorses a Chinese policing model but names no vendor or controller. Bernama is Malaysian state media (S4). Vendor of the earlier Iskandar Puteri pilot unknown."
+    },
+    {
+      "id": "MYS-014",
+      "layer": "silicon",
+      "pole": "us",
+      "controller": "NVIDIA",
+      "local_actor": "Aolani Cloud (Singapore-based borrower)",
+      "builder": null,
+      "financier": "Bank syndicate led by DBS (five lenders reported)",
+      "base_model": null,
+      "base_model_pole": null,
+      "scale": "national",
+      "instrument_tier": 2,
+      "reversal": true,
+      "reversal_of": "Planned US$480m syndicated loan to buy Nvidia GPUs for a Malaysian data centre serving ByteDance",
+      "reversal_reason": "sanctions",
+      "date": "2026-11-18",
+      "still_current": null,
+      "summary": "Banks froze work on a US$480 million loan for Aolani Cloud to buy Nvidia GPUs for a Malaysian data centre that ByteDance would use remotely, after the US licence rule; Aolani says it is working with regulators and lenders.",
+      "announced_value_usd": 480000000,
+      "verified_value_usd": null,
+      "sources": [
+        {
+          "url": "https://www.thestandard.com.hk/finance/article/348893/Bankers-freeze-480m-loan-for-ByteDance-AI-chips-Bloomberg-report",
+          "publisher": "The Standard (Hong Kong, relaying Bloomberg)",
+          "source_tier": "S3",
+          "date": "2026-11-18",
+          "retrieved_at": "2026-12-02T12:45:00Z",
+          "opened": true
+        },
+        {
+          "url": "https://www.crnasia.com/news/2026/components-and-peripherals/nvidia-halts-server-shipments-to-southeast-asia-as-us-tighte",
+          "publisher": "CRN Asia (relaying Financial Times)",
+          "source_tier": "S2",
+          "date": "2026-11-26",
+          "retrieved_at": "2026-12-02T12:45:00Z",
+          "opened": true
+        }
+      ],
+      "corroborated": true,
+      "confidence": "medium",
+      "analyst_inference": "Tier 2 because Bloomberg describes lenders invited into a syndication not yet closed; the FT (via CRN Asia) says some banks that had agreed stopped about US$500m of credit, which could support tier 3 if a signed facility is shown. A pause, not a cancellation; FT says ByteDance may drop the deal. Pole us per the equipment-vendor rule; end user is PRC-headquartered. Added 2026-12-02 in a build session Brian approved; not yet audited."
+    },
+    {
+      "id": "MYS-015",
+      "layer": "silicon",
+      "pole": null,
+      "controller": "NVIDIA",
+      "local_actor": null,
+      "builder": null,
+      "financier": null,
+      "base_model": null,
+      "base_model_pole": null,
+      "scale": "national",
+      "instrument_tier": 3,
+      "reversal": true,
+      "reversal_of": "Nvidia-based server orders via Dell, Supermicro and other partners for buyers in Malaysia",
+      "reversal_reason": "sanctions",
+      "date": "2026-11-26",
+      "still_current": null,
+      "summary": "Nvidia reportedly told Dell, Supermicro and other partners to stop shipping Nvidia-based servers to buyers in Malaysia and three neighbours for an unspecified period after the US licence rule took effect.",
+      "announced_value_usd": null,
+      "verified_value_usd": null,
+      "sources": [
+        {
+          "url": "https://www.crnasia.com/news/2026/components-and-peripherals/nvidia-halts-server-shipments-to-southeast-asia-as-us-tighte",
+          "publisher": "CRN Asia (relaying Financial Times)",
+          "source_tier": "S2",
+          "date": "2026-11-26",
+          "retrieved_at": "2026-12-02T12:45:00Z",
+          "opened": true
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+          "publisher": "TechCrunch (relaying Wall Street Journal)",
+          "source_tier": "S2",
+          "date": "2026-11-26",
+          "retrieved_at": "2026-12-02T12:45:00Z",
+          "opened": true
+        }
+      ],
+      "corroborated": true,
+      "confidence": "medium",
+      "analyst_inference": "Pole null under SPEC 'Enforcement is not adoption': this is an export-control compliance pause by the vendor, not the country moving off the US stack, so it does not move the map. FT and WSJ reported independently; Nvidia has not confirmed. Unclear whether US-headquartered buyers covered by the rule's carve-out are paused. Added 2026-12-02 in a build session Brian approved; not yet audited."
     }
   ],
   "layers_searched": {
@@ -592,6 +676,15 @@
         "MYS-011"
       ],
       "note": "Migrated to spec v0.2 (scale, reversal_reason, still_current, builder/financier, base model, opened flags; corroboration recomputed on opened sources) and audit corrections applied."
+    },
+    {
+      "date": "2026-12-02",
+      "audit": "RUNLOG.md 2026-12-02 (build session)",
+      "ids": [
+        "MYS-014",
+        "MYS-015"
+      ],
+      "note": "Build session, Brian approved in chat: appended November 2026 findings from the BIS remote-access rule fallout (SPEC §1 add-only rule waived for this pass). Record set back to unreviewed because it now holds unaudited findings."
     }
   ],
   "research_gaps": [
@@ -601,7 +694,10 @@
     "Status of Google's Elmina data centre and Microsoft's Malaysia West build-out (construction/operation tier).",
     "ByteDance Malaysia AI hub: any construction or contract evidence beyond the 2024 ministerial statement.",
     "Vendor of the Iskandar Puteri policing CCTV pilot and any Cabinet decision after Zahid's October 2026 China visit.",
-    "Government adoption of foreign frontier models (OpenAI, Google, DeepSeek, Qwen) by ministries — not found in this pass."
+    "Government adoption of foreign frontier models (OpenAI, Google, DeepSeek, Qwen) by ministries — not found in this pass.",
+    "Was the Aolani facility agreement signed before the freeze (tier 2 vs 3), where is the Malaysian site, and did ByteDance withdraw?",
+    "Which Malaysian entities were among the seven added to the Entity List on 2026-11-23?",
+    "MITI said on 2026-11-18 and 2026-11-30 that operators must comply with the BIS rule; not coded as a finding (compliance statements, SPEC 'Enforcement is not adoption') — reviewer may prefer a pole-null finding like MYS-006."
   ],
   "searches_run": 10
 }

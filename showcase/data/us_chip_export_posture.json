@@ -4,7 +4,7 @@
  "version": "0.2.0-draft",
  "review_status": "unreviewed",
  "generated": "2026-10-20T11:45:00Z",
- "as_of": "2026-11-30",
+ "as_of": "2026-12-02",
  "current_scheme": "Update 2026-11-30: the BIS interim final rule effective 19 Nov 2026 formally rescinds the AI Diffusion Rule (never enforced) and adds a destination-based licence requirement, reviewed case-by-case, for Indonesia, Malaysia, Singapore, Thailand and Brazil, with an exclusion for US-headquartered recipients; it also adds an end-use control on data centres supplying large compute to D:5/Macau-headquartered entities (not coded here). Text below describes the scheme as of 2026-10-20 and still applies to the other destinations. No AI Diffusion tiers. BIS announced on 12-13 May 2025 it would not enforce the Jan 2025 AI Diffusion Rule; no replacement rule has issued, and on 14 Jul 2026 Under Secretary Kessler told Congress none is intended (new rulemaking instead). The CFR text of 15 CFR 742.6(a)(6)(iii)(A) still reads as a worldwide licence requirement with per-country TPP allocations, but BIS enforces it only as the pre-Diffusion scheme: (1) destination-based licence requirement for 3A090/4A090 and related .z items to Country Groups D:1, D:4, D:5 and Macau, excluding destinations also in A:5 or A:6; review is presumption of denial for D:5 and Macau, presumption of approval for other D:1/D:4 destinations; (2) per BIS guidance of 31 May 2026, a worldwide licence requirement where the buyer is headquartered in, or its ultimate parent is headquartered in, D:5 or Macau (originally 744.23(a)(3), now 742.6(a)(6)(iii)(A)). Modifications: FR 2026-00789 (eff. 15 Jan 2026) case-by-case review for US-origin exports to China/Macau of chips below TPP 21,000 and DRAM bandwidth 6,500 GB/s (H200-class), with conditions; FR 2026-14132 (eff. 10 Jul 2026) moved the UAE to A:5 while expressly retaining a UAE licence requirement with an approved-entity exemption (Supp. 8 to Part 740); FR 2026-02262 (eff. 3 Feb 2026) removed Cambodia from D:5. Part 744 end-use/end-user controls (Entity List, military/WMD, May 2025 AI-training policy statement) and GP10 guidance on Huawei Ascend apply everywhere. The American AI Exports Program (EO 14320, 23 Jul 2025) is promotional and has not been found to create a licence exemption.",
  "scheme_sources": [
   {
@@ -79,6 +79,13 @@
    "date": "2026-11-18",
    "retrieved_at": "2026-11-30T20:10:00Z",
    "note": "Greenberg Traurig alert on BIS IFR 'Addressing Remote Access to Advanced Semiconductors' (RIN 0694-AK50), effective 19 Nov 2026: revised 742.6(a)(6)(iii)(A)(1) requires a licence to export, reexport or transfer (in-country) advanced semiconductors to or within IDN, MYS, SGP, THA, BRA; case-by-case review; consignees/end users headquartered in the US (or with a US ultimate parent) excluded subject to monthly reports under 743.10. The Federal Register text itself was not fetched."
+  },
+  {
+   "url": "https://public-inspection.federalregister.gov/2026-23529.pdf",
+   "source_tier": "S1",
+   "date": "2026-11-19",
+   "retrieved_at": "2026-12-02T12:45:00Z",
+   "note": "Federal Register public-inspection text of the IFR 'Addressing Remote Access to Advanced Semiconductors' (FR Doc 2026-23529, RIN 0694-AK50), read directly 2026-12-02: licence requirement to or within IDN, MYS, SGP, THA, BRA; effective on publication 19 Nov 2026; existing data-centre arrangements serving D:5/Macau-headquartered firms above 12,000,000 aggregate TPP have 90 days (to 17 Feb 2027)."
   }
  ],
  "default": {
@@ -2036,6 +2043,13 @@
    "since": "2026-11-19",
    "sources": [
     {
+     "url": "https://public-inspection.federalregister.gov/2026-23529.pdf",
+     "source_tier": "S1",
+     "date": "2026-11-19",
+     "retrieved_at": "2026-12-02T12:45:00Z",
+     "note": "Federal Register public-inspection text of the IFR 'Addressing Remote Access to Advanced Semiconductors' (FR Doc 2026-23529, RIN 0694-AK50), read directly 2026-12-02: licence requirement to or within IDN, MYS, SGP, THA, BRA; effective on publication 19 Nov 2026; existing data-centre arrangements serving D:5/Macau-headquartered firms above 12,000,000 aggregate TPP have 90 days (to 17 Feb 2027)."
+    },
+    {
      "url": "https://www.gtlaw.com/de/insights/2026/11/bis-interim-final-rule-targets-remote-access-to-advanced-semiconductors-rescinds-ai-diffusion-rule",
      "source_tier": "S2",
      "date": "2026-11-18",
@@ -2051,6 +2065,13 @@
    "basis": "Named diversion-risk destination under the BIS interim final rule effective 19 Nov 2026: licence required for advanced semiconductors (3A090/4A090 and related items) exported to or transferred within the country; applications reviewed case-by-case; US-headquartered consignees/end users excluded subject to monthly reporting. Previously default (no destination licence).",
    "since": "2026-11-19",
    "sources": [
+    {
+     "url": "https://public-inspection.federalregister.gov/2026-23529.pdf",
+     "source_tier": "S1",
+     "date": "2026-11-19",
+     "retrieved_at": "2026-12-02T12:45:00Z",
+     "note": "Federal Register public-inspection text of the IFR 'Addressing Remote Access to Advanced Semiconductors' (FR Doc 2026-23529, RIN 0694-AK50), read directly 2026-12-02: licence requirement to or within IDN, MYS, SGP, THA, BRA; effective on publication 19 Nov 2026; existing data-centre arrangements serving D:5/Macau-headquartered firms above 12,000,000 aggregate TPP have 90 days (to 17 Feb 2027)."
+    },
     {
      "url": "https://www.gtlaw.com/de/insights/2026/11/bis-interim-final-rule-targets-remote-access-to-advanced-semiconductors-rescinds-ai-diffusion-rule",
      "source_tier": "S2",
@@ -2068,6 +2089,13 @@
    "since": "2026-11-19",
    "sources": [
     {
+     "url": "https://public-inspection.federalregister.gov/2026-23529.pdf",
+     "source_tier": "S1",
+     "date": "2026-11-19",
+     "retrieved_at": "2026-12-02T12:45:00Z",
+     "note": "Federal Register public-inspection text of the IFR 'Addressing Remote Access to Advanced Semiconductors' (FR Doc 2026-23529, RIN 0694-AK50), read directly 2026-12-02: licence requirement to or within IDN, MYS, SGP, THA, BRA; effective on publication 19 Nov 2026; existing data-centre arrangements serving D:5/Macau-headquartered firms above 12,000,000 aggregate TPP have 90 days (to 17 Feb 2027)."
+    },
+    {
      "url": "https://www.gtlaw.com/de/insights/2026/11/bis-interim-final-rule-targets-remote-access-to-advanced-semiconductors-rescinds-ai-diffusion-rule",
      "source_tier": "S2",
      "date": "2026-11-18",
@@ -2084,6 +2112,13 @@
    "since": "2026-11-19",
    "sources": [
     {
+     "url": "https://public-inspection.federalregister.gov/2026-23529.pdf",
+     "source_tier": "S1",
+     "date": "2026-11-19",
+     "retrieved_at": "2026-12-02T12:45:00Z",
+     "note": "Federal Register public-inspection text of the IFR 'Addressing Remote Access to Advanced Semiconductors' (FR Doc 2026-23529, RIN 0694-AK50), read directly 2026-12-02: licence requirement to or within IDN, MYS, SGP, THA, BRA; effective on publication 19 Nov 2026; existing data-centre arrangements serving D:5/Macau-headquartered firms above 12,000,000 aggregate TPP have 90 days (to 17 Feb 2027)."
+    },
+    {
      "url": "https://www.gtlaw.com/de/insights/2026/11/bis-interim-final-rule-targets-remote-access-to-advanced-semiconductors-rescinds-ai-diffusion-rule",
      "source_tier": "S2",
      "date": "2026-11-18",
@@ -2099,6 +2134,13 @@
    "basis": "Named diversion-risk destination under the BIS interim final rule effective 19 Nov 2026: licence required for advanced semiconductors (3A090/4A090 and related items) exported to or transferred within the country; applications reviewed case-by-case; US-headquartered consignees/end users excluded subject to monthly reporting. Previously default (no destination licence).",
    "since": "2026-11-19",
    "sources": [
+    {
+     "url": "https://public-inspection.federalregister.gov/2026-23529.pdf",
+     "source_tier": "S1",
+     "date": "2026-11-19",
+     "retrieved_at": "2026-12-02T12:45:00Z",
+     "note": "Federal Register public-inspection text of the IFR 'Addressing Remote Access to Advanced Semiconductors' (FR Doc 2026-23529, RIN 0694-AK50), read directly 2026-12-02: licence requirement to or within IDN, MYS, SGP, THA, BRA; effective on publication 19 Nov 2026; existing data-centre arrangements serving D:5/Macau-headquartered firms above 12,000,000 aggregate TPP have 90 days (to 17 Feb 2027)."
+    },
     {
      "url": "https://www.gtlaw.com/de/insights/2026/11/bis-interim-final-rule-targets-remote-access-to-advanced-semiconductors-rescinds-ai-diffusion-rule",
      "source_tier": "S2",

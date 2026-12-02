@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "SGP",
   "name": "Singapore",
-  "review_status": "audited",
+  "review_status": "unreviewed",
   "coded_at": "2026-10-21T09:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -444,6 +444,90 @@
       "corroborated": false,
       "confidence": "medium",
       "analyst_inference": "Year inferred as 2025 from the article's page metadata; language is forward-looking, so coded as pilot (tier 2)."
+    },
+    {
+      "id": "SGP-012",
+      "layer": "silicon",
+      "pole": null,
+      "controller": "NVIDIA",
+      "local_actor": null,
+      "builder": null,
+      "financier": null,
+      "base_model": null,
+      "base_model_pole": null,
+      "scale": "national",
+      "instrument_tier": 3,
+      "reversal": true,
+      "reversal_of": "Nvidia-based server orders via Dell, Supermicro and other partners for buyers in Singapore",
+      "reversal_reason": "sanctions",
+      "date": "2026-11-26",
+      "still_current": null,
+      "summary": "Nvidia reportedly told Dell, Supermicro and other partners to stop shipping Nvidia-based servers to buyers in Singapore and three neighbours for an unspecified period after the US licence rule took effect.",
+      "announced_value_usd": null,
+      "verified_value_usd": null,
+      "sources": [
+        {
+          "url": "https://www.crnasia.com/news/2026/components-and-peripherals/nvidia-halts-server-shipments-to-southeast-asia-as-us-tighte",
+          "publisher": "CRN Asia (relaying Financial Times)",
+          "source_tier": "S2",
+          "date": "2026-11-26",
+          "retrieved_at": "2026-12-02T12:45:00Z",
+          "opened": true
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+          "publisher": "TechCrunch (relaying Wall Street Journal)",
+          "source_tier": "S2",
+          "date": "2026-11-26",
+          "retrieved_at": "2026-12-02T12:45:00Z",
+          "opened": true
+        }
+      ],
+      "corroborated": true,
+      "confidence": "medium",
+      "analyst_inference": "Pole null under SPEC 'Enforcement is not adoption': this is an export-control compliance pause by the vendor, not the country moving off the US stack, so it does not move the map. FT and WSJ reported independently; Nvidia has not confirmed. Unclear whether US-headquartered buyers covered by the rule's carve-out are paused. Added 2026-12-02 in a build session Brian approved; not yet audited."
+    },
+    {
+      "id": "SGP-013",
+      "layer": "cloud",
+      "pole": null,
+      "controller": "Megaspeed International Pte. Ltd.",
+      "local_actor": "Megaspeed International Pte. Ltd.",
+      "builder": null,
+      "financier": null,
+      "base_model": null,
+      "base_model_pole": null,
+      "scale": "national",
+      "instrument_tier": 4,
+      "reversal": false,
+      "reversal_of": null,
+      "reversal_reason": null,
+      "date": "2026-11-23",
+      "still_current": null,
+      "summary": "Commerce added Singapore-based cloud firm Megaspeed International and six linked companies in Singapore, Malaysia and Thailand, reportedly including an Alibaba unit, to the Entity List amid an investigation into suspected diversion of Nvidia chips to China.",
+      "announced_value_usd": null,
+      "verified_value_usd": null,
+      "sources": [
+        {
+          "url": "https://www.forbesmiddleeast.com/industry/business/us-blacklists-singapores-megaspeed-amid-nvidia-chip-diversion-investigation",
+          "publisher": "Forbes Middle East",
+          "source_tier": "S3",
+          "date": null,
+          "retrieved_at": "2026-12-02T12:45:00Z",
+          "opened": true
+        },
+        {
+          "url": "https://www.lexology.com/library/detail.aspx?g=8494f06d-1ce3-4644-a4f3-a25f8597ada6",
+          "publisher": "Lexology (law-firm alert)",
+          "source_tier": "S2",
+          "date": null,
+          "retrieved_at": "2026-12-02T12:45:00Z",
+          "opened": false
+        }
+      ],
+      "corroborated": false,
+      "confidence": "low",
+      "analyst_inference": "Pole null under 'Enforcement is not adoption': a US enforcement action against an in-country firm, not a deployment. Date and the six affiliates' names come from the unopened Lexology alert and search results; Federal Register text not fetched. Added 2026-12-02 in a build session Brian approved; not yet audited."
     }
   ],
   "layers_searched": {
@@ -475,6 +559,15 @@
         "SGP-006"
       ],
       "note": "Migrated to spec v0.2 (scale, reversal_reason, still_current, builder/financier, base model, opened flags; corroboration recomputed on opened sources) and audit corrections applied."
+    },
+    {
+      "date": "2026-12-02",
+      "audit": "RUNLOG.md 2026-12-02 (build session)",
+      "ids": [
+        "SGP-012",
+        "SGP-013"
+      ],
+      "note": "Build session, Brian approved in chat: appended November 2026 findings from the BIS remote-access rule fallout (SPEC §1 add-only rule waived for this pass). Record set back to unreviewed because it now holds unaudited findings."
     }
   ],
   "research_gaps": [
@@ -484,7 +577,9 @@
     "Outcome of the Feb 2025 Nvidia server fraud prosecution; locate S1 (SPF/AGC) statement.",
     "Whether earlier SEA-LION versions were Llama-based (confirm the reported 'switch off Meta') and scale of government use of Qwen-SEA-LION.",
     "Safe-city / surveillance vendors (police camera network) not searched.",
-    "WAICO invitation status (global layer cites only an S5 lead)."
+    "WAICO invitation status (global layer cites only an S5 lead).",
+    "Federal Register citation and full entity list for the 2026-11-23 Entity List rule (Megaspeed and affiliates).",
+    "Does Nvidia's shipment pause cover US-headquartered operators under the rule's carve-out?"
   ],
   "searches_run": 9
 }
