@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "GLP",
   "name": "Guadeloupe",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T13:20:46Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -22,9 +22,9 @@
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
-      "date": "2019-04-16",
+      "date": "2019-01",
       "still_current": null,
-      "summary": "Orange's Kanawa submarine cable linking French Guiana, Martinique and Guadeloupe entered service, with Infinera supplying the optical transmission platform on the Martinique-Guadeloupe segment.",
+      "summary": "Orange's Kanawa submarine cable between French Guiana and Martinique entered service in January 2019; Infinera supplied the optical transmission platform on the connected Martinique-Guadeloupe segment.",
       "announced_value_usd": null,
       "verified_value_usd": null,
       "sources": [
@@ -47,7 +47,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Equipment rule: Infinera (US-headquartered at the source date) supplies the optical line equipment, so pole us; Orange (France) owns the cable. Any later change in Infinera ownership was not verified in this run. Only one opened source, a vendor press release, so not corroborated. Pre-2020 and still_current not confirmed."
+      "analyst_inference": "Equipment rule: Infinera (US-headquartered at the source date) supplies the optical line equipment, so pole us; Orange (France) owns the cable. Any later change in Infinera ownership was not verified in this run. Only one opened source, a vendor press release, so not corroborated. Pre-2020 and still_current not confirmed. Audit 2026-12-02: date 2019-04-16 -> 2019-01 (service entry; April is the Infinera release date) and route wording corrected, per the opened TelecomTV release. Checker reports Nokia completed its acquisition of Infinera in early 2025 (search text); under the equipment rule the current controller may be Nokia (third). Pole left us pending reviewer."
     },
     {
       "id": "GLP-002",
@@ -94,7 +94,7 @@
       "base_model": null,
       "base_model_pole": null,
       "scale": "national",
-      "instrument_tier": 4,
+      "instrument_tier": 2,
       "reversal": false,
       "reversal_of": null,
       "reversal_reason": null,
@@ -115,7 +115,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Pole null because the cable and terminal equipment vendors are not named; under the equipment rule the vendor, not the owner, sets the pole. Tier 4 because EU co-financing is stated as committed; operation not confirmed. EUR value not converted (no source-date rate obtained), so values null."
+      "analyst_inference": "Pole null because the cable and terminal equipment vendors are not named; under the equipment rule the vendor, not the owner, sets the pole. Tier 2: the opened source covers a project presentation and does not say the grant was signed. EUR value not converted (no source-date rate obtained), so values null. Audit 2026-12-02: tier 4 -> 2 per checker reading of Outremers360 (presentation of a future cable). No report of entry into service found as of Dec 2026."
     }
   ],
   "layers_searched": {
@@ -142,7 +142,17 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-12-02",
+      "audit": "AUDIT-2026-12-02.md",
+      "ids": [
+        "GLP-001",
+        "GLP-003"
+      ],
+      "note": "Weekly-procedure audit run in a session Brian started; corrections and notes from independent checkers."
+    }
+  ],
   "research_gaps": [
     "Radio/core equipment vendors for Orange, SFR Caraibe (Outremer Telecom), Digicel AFG and Free Caraibe in Guadeloupe, including their 5G networks launched 18 February 2025 (opened RCI and Alloforfait reports name no vendor).",
     "Whether the French 2019 network-security authorisation regime (L34-11) has led to Huawei equipment refusals or removals in Guadeloupe specifically; opened parliamentary question covered only metropolitan zones.",

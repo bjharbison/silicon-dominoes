@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "MYS",
   "name": "Malaysia",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-21T09:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -597,11 +597,19 @@
           "date": "2026-11-26",
           "retrieved_at": "2026-12-02T12:45:00Z",
           "opened": true
+        },
+        {
+          "url": "https://theedgemalaysia.com/node/826242",
+          "publisher": "The Edge Malaysia (relaying Bloomberg)",
+          "source_tier": "S3",
+          "date": "2026-11-18",
+          "retrieved_at": "2026-12-02T15:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Tier 2 because Bloomberg describes lenders invited into a syndication not yet closed; the FT (via CRN Asia) says some banks that had agreed stopped about US$500m of credit, which could support tier 3 if a signed facility is shown. A pause, not a cancellation; FT says ByteDance may drop the deal. Pole us per the equipment-vendor rule; end user is PRC-headquartered. Added 2026-12-02 in a build session Brian approved; not yet audited."
+      "analyst_inference": "Tier 2 because Bloomberg describes lenders invited into a syndication not yet closed; the FT (via CRN Asia) says some banks that had agreed stopped about US$500m of credit, which could support tier 3 if a signed facility is shown. A pause, not a cancellation; FT says ByteDance may drop the deal. Pole us per the equipment-vendor rule; end user is PRC-headquartered. Added 2026-12-02 in a build session Brian approved; not yet audited. Audit 2026-12-02: supported; Bloomberg's original is dated 17 Nov (relays 18 Nov). The Edge reports some bankers already regard the facility as dead."
     },
     {
       "id": "MYS-015",
@@ -643,7 +651,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Pole null under SPEC 'Enforcement is not adoption': this is an export-control compliance pause by the vendor, not the country moving off the US stack, so it does not move the map. FT and WSJ reported independently; Nvidia has not confirmed. Unclear whether US-headquartered buyers covered by the rule's carve-out are paused. Added 2026-12-02 in a build session Brian approved; not yet audited."
+      "analyst_inference": "Pole null under SPEC 'Enforcement is not adoption': this is an export-control compliance pause by the vendor, not the country moving off the US stack, so it does not move the map. FT and WSJ reported independently; Nvidia has not confirmed. Unclear whether US-headquartered buyers covered by the rule's carve-out are paused. Added 2026-12-02 in a build session Brian approved; not yet audited. Audit 2026-12-02: first checker could not surface the cited pages; a second independent checker opened TechCrunch (WSJ) and found FT, WSJ and NYT coverage plus Singapore DPM Gan's 27 Nov remark that the halt was not yet confirmed. Supported; still no Nvidia confirmation."
     }
   ],
   "layers_searched": {
@@ -685,6 +693,15 @@
         "MYS-015"
       ],
       "note": "Build session, Brian approved in chat: appended November 2026 findings from the BIS remote-access rule fallout (SPEC §1 add-only rule waived for this pass). Record set back to unreviewed because it now holds unaudited findings."
+    },
+    {
+      "date": "2026-12-02",
+      "audit": "AUDIT-2026-12-02.md",
+      "ids": [
+        "MYS-014",
+        "MYS-015"
+      ],
+      "note": "Weekly-procedure audit run in a session Brian started; corrections and notes from independent checkers."
     }
   ],
   "research_gaps": [

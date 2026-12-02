@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "SSD",
   "name": "South Sudan",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T21:20:25Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -39,7 +39,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Tier 4 on the reported 2015 groundbreaking; AidData judges the project apparently never completed, and 2025 reporting describes a new national backbone still being designed, which suggests stall or abandonment, but no cancellation is documented, so no reversal coded. AidData also relays a 2013 ministerial complaint alleging Huawei overpricing. AidData treated as S2 research dataset; reviewer may prefer S1/S3. Single opened source, not corroborated."
+      "analyst_inference": "Tier 4 on the reported 2015 groundbreaking; AidData judges the project apparently never completed, and 2025 reporting describes a new national backbone still being designed, which suggests stall or abandonment, but no cancellation is documented, so no reversal coded. AidData relays a Feb 2013 ministerial complaint that Huawei bypassed the ministry; overpricing evidence is undated. AidData treated as S2 research dataset; reviewer may prefer S1/S3. Single opened source, not corroborated. Audit 2026-12-02: corrected the description of the 2013 complaint per the opened AidData page."
     },
     {
       "id": "SSD-002",
@@ -157,7 +157,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Tier 4 on licence issued; take-up scale not known, so not tier 5. Starlink controls the satellite service, so pole us. Techpoint treated as specialist tech press (S2)."
+      "analyst_inference": "Tier 4 on licence issued; take-up scale not known, so not tier 5. Starlink controls the satellite service, so pole us. Techpoint treated as specialist tech press (S2). Audit 2026-12-02: a Starlink letter on nca.gov.ss (search text) says service launched 21 Aug 2024; tier 5 could be considered."
     },
     {
       "id": "SSD-005",
@@ -199,7 +199,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Pole third (Israel), the supplying subsidiary's jurisdiction; its parent was US-listed at the time, so a reviewer may prefer us (intercept unit since spun off as Cognyte, Israel). Tier 5 inferred from interception reportedly operational across operators. The Amnesty report is dated February 2021, not 2019 as the lead said. Both reports relay Amnesty, so effectively one origin. MTN says an Israeli firm installed a box in 2013. Pre-2020; still_current unchecked."
+      "analyst_inference": "Pole third (Israel), the supplying subsidiary's jurisdiction; its parent was US-listed at the time, so a reviewer may prefer us (intercept unit since spun off as Cognyte, Israel). Tier 5 inferred from interception reportedly operational across operators. The Amnesty report is dated February 2021, not 2019 as the lead said. Both reports relay Amnesty, so effectively one origin. MTN says an Israeli firm installed a box in 2013. Pre-2020; still_current unchecked. Audit 2026-12-02: both cited reports relay Amnesty, which is advocacy (S4 under the scheme); reviewer may revisit corroboration."
     },
     {
       "id": "SSD-006",
@@ -218,7 +218,7 @@
       "reversal_reason": "regulatory",
       "date": "2018-03-20",
       "still_current": null,
-      "summary": "The NCA suspended Lebanese-owned operator Vivacell, about 900,000 subscribers, over regulatory non-compliance and a tax dispute; an arbitration award later ordered South Sudan to pay about USD 1bn, which the government said it would appeal.",
+      "summary": "The NCA suspended Lebanese-owned operator Vivacell, about 900,000 subscribers, over regulatory non-compliance and a tax dispute; a final ICC award in May 2025 ordered South Sudan to pay about USD 48m plus interest, far below Vivacell's USD 2.9bn claim.",
       "announced_value_usd": null,
       "verified_value_usd": null,
       "sources": [
@@ -237,11 +237,19 @@
           "date": "2023-01-26",
           "retrieved_at": "2026-10-25T21:19:01Z",
           "opened": true
+        },
+        {
+          "url": "https://www.sudanspost.com/breaking-vivacells-2-9-billion-claim-slashed-to-48-4-million/",
+          "publisher": "Sudans Post",
+          "source_tier": "S3",
+          "date": "2025-05-26",
+          "retrieved_at": "2026-12-02T15:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Reversal of an operator's licence to operate, reason regulatory (tax/compliance). Pole null because the network equipment vendor is not stated; the operator's owner is Lebanese, which under the equipment rule does not set the pole. Tier 5 as the tier of the thing reversed: a nationally operating mobile network serving about 900,000 subscribers. Does not move the map."
+      "analyst_inference": "Reversal of an operator's licence to operate, reason regulatory (tax/compliance). Pole null because the network equipment vendor is not stated; the operator's owner is Lebanese, which under the equipment rule does not set the pole. Tier 5 as the tier of the thing reversed: a nationally operating mobile network serving about 900,000 subscribers. Does not move the map. Audit 2026-12-02: award figure corrected from 'about USD 1bn' to the final ICC award of USD 48,452,035 plus interest (26 May 2025), per the opened Sudans Post article; Zawya reports about USD 74m with interest and costs."
     }
   ],
   "layers_searched": {
@@ -268,7 +276,19 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-12-02",
+      "audit": "AUDIT-2026-12-02.md",
+      "ids": [
+        "SSD-001",
+        "SSD-004",
+        "SSD-005",
+        "SSD-006"
+      ],
+      "note": "Weekly-procedure audit run in a session Brian started; corrections and notes from independent checkers."
+    }
+  ],
   "research_gaps": [
     "Was the Huawei/China Eximbank national fibre backbone (2013 loan, 2015 groundbreaking) completed, abandoned or cancelled? Any formal termination would be a reversal.",
     "Who is the contractor and financier for the 2,400 km national fibre backbone announced in 2025 (USD 67m programme, World Bank no-objection pending, construction slated from December 2025)?",

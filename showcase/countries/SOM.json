@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "SOM",
   "name": "Somalia",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-25T21:19:12Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -39,7 +39,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Pole prc: HMN Tech supplied the system and a PRC firm owns it. Scale subnational because the landing serves Somaliland, a self-declared state the federal government does not control; reviewer may prefer national. Tier 4: landing reported, ready-for-service date in Berbera not stated. Single opened source, so not corroborated."
+      "analyst_inference": "Pole prc: HMN Tech supplied the system and a PRC firm owns it. Scale subnational because the landing serves Somaliland, a self-declared state the federal government does not control; reviewer may prefer national. Tier 4: landing reported, ready-for-service date in Berbera not stated. Single opened source, so not corroborated. Audit 2026-12-02: the opened SubTel Forum article supports the finding; Somalia's NCA lists the PEACE Somali segments as Hormuud-owned and Somcable as unlicensed, which bears on scale and on the federal view of the landing."
     },
     {
       "id": "SOM-002",
@@ -123,7 +123,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Tier 4 as licence issued; scale and uptake of service not verified. Lead brief said 2024; sources date the licence to April 2025. Whether the licence is honoured in Somaliland is not addressed. Both opened reports likely trace to the same NCA announcement."
+      "analyst_inference": "Tier 4 as licence issued; scale and uptake of service not verified. Lead brief said 2024; sources date the licence to April 2025. Whether the licence is honoured in Somaliland is not addressed. Both opened reports likely trace to the same NCA announcement. Audit 2026-12-02: NCA release dates the licence to 13 Apr 2025 (not opened)."
     },
     {
       "id": "SOM-004",
@@ -173,7 +173,7 @@
       ],
       "corroborated": true,
       "confidence": "low",
-      "analyst_inference": "Mechanically corroborated (NCA S1 + Construct Africa), but confidence lowered: an August 2026 Dawan report describes a national data centre as still being planned, so the 2023 groundbreaking may have stalled or the projects differ. Not AI-specific. An August 2024 ministerial visit to a Beijing data centre (MoCT, opened) produced no reported agreement and is not coded."
+      "analyst_inference": "Mechanically corroborated (NCA S1 + Construct Africa), but confidence lowered: an August 2026 Dawan report describes a national data centre as still being planned, so the 2023 groundbreaking may have stalled or the projects differ. Not AI-specific. An August 2024 ministerial visit to a Beijing data centre (MoCT, opened) produced no reported agreement and is not coded. Audit 2026-12-02: MoCT/SONNA (6 May 2025, search text) report the data centre nearing completion; check whether it is now operational."
     },
     {
       "id": "SOM-005",
@@ -234,7 +234,18 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-12-02",
+      "audit": "AUDIT-2026-12-02.md",
+      "ids": [
+        "SOM-001",
+        "SOM-003",
+        "SOM-004"
+      ],
+      "note": "Weekly-procedure audit run in a session Brian started; corrections and notes from independent checkers."
+    }
+  ],
   "research_gaps": [
     "RAN/core vendors for Hormuud (5G launched March 2024), Somtel, Golis and Telesom are not established; Huawei or ZTE suspected but no source found in 2 targeted searches.",
     "Is the DARE1 cable in service with Somali landings at Mogadishu, Berbera and Bosaso, and who is the Somali landing partner?",

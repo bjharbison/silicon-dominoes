@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "GIB",
   "name": "Gibraltar",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T13:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -101,11 +101,19 @@
           "date": null,
           "retrieved_at": "2026-10-26T13:18:00Z",
           "opened": false
+        },
+        {
+          "url": "https://www.gibraltar.gov.gi/press-releases/post-treaty-security-posture-keeping-gibraltar-safe-5862026-12232",
+          "publisher": "HM Government of Gibraltar (press release 586/2026)",
+          "source_tier": "S1",
+          "date": "2026-07-23",
+          "retrieved_at": "2026-12-02T15:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Pole and controller null: neither opened source names the camera, facial-recognition software vendor or the security contractor operating the system, so the stack pole cannot be assigned. Tier 5 because the system was reported operating territory-wide in July 2026. Corroboration covers the deployment, not any vendor."
+      "analyst_inference": "Pole and controller null: neither opened source names the camera, facial-recognition software vendor or the security contractor operating the system, so the stack pole cannot be assigned. Tier 5 because the system was reported operating territory-wide in July 2026. Corroboration covers the deployment, not any vendor. Audit 2026-12-02: checker opened Government press release 586/2026 (23 Jul 2026) on first-week operation, added as S1. Euro Weekly News (16 Oct 2026, search text) reports the system's first flagged arrest on 11 Oct 2026. Vendor still unnamed."
     }
   ],
   "layers_searched": {
@@ -132,7 +140,16 @@
       "null_reason": "only AI-tied power evidence is the planned off-grid LNG/renewable supply inside the Pelagos plan (GIB-001), with no separate owner or instrument"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-12-02",
+      "audit": "AUDIT-2026-12-02.md",
+      "ids": [
+        "GIB-002"
+      ],
+      "note": "Weekly-procedure audit run in a session Brian started; corrections and notes from independent checkers."
+    }
+  ],
   "research_gaps": [
     "Radio and core network equipment vendors for Gibtelecom (2G-5G) and any second mobile operator; whether Gibraltar adopted UK-style high-risk-vendor restrictions.",
     "Pelagos Data Centres' corporate domicile and investors, and whether construction started in 2026 (planned Q1 2026 technical briefing).",

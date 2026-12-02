@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "FLK",
   "name": "Falkland Islands (Malvinas)",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T09:25:20Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -47,7 +47,7 @@
       ],
       "corroborated": true,
       "confidence": "high",
-      "analyst_inference": "Tier 4 as a licence issued; the FIG statement says the regulator will license Starlink and ISPreview reports the licence granted. The £6.167m is a compensation ceiling to Sure, not the value of the Starlink licence, so values null. Not reconfirmed in force at run date, so still_current null."
+      "analyst_inference": "Tier 4 as a licence issued; the FIG statement says the regulator will license Starlink and ISPreview reports the licence granted. The £6.167m is a compensation ceiling to Sure, not the value of the Starlink licence, so values null. Not reconfirmed in force at run date, so still_current null. Audit 2026-12-02: possibly stale — Starlink reported legally sold in the Falklands from 3 Nov 2025 (ISPreview, search result only, not opened)."
     },
     {
       "id": "FLK-002",
@@ -88,8 +88,8 @@
         }
       ],
       "corroborated": false,
-      "confidence": "medium",
-      "analyst_inference": "Satellite backhaul is the territory's sole external link, so the managed-service operator is treated as controller. Intelsat was US-headquartered at signing but Luxembourg-domiciled and has since been absorbed into SES (Luxembourg); OneWeb is Eutelsat (France/UK). Pole third is a judgement a reviewer may revisit. Date taken from the release ID. Both sources are Intelsat's own, so not independent."
+      "confidence": "low",
+      "analyst_inference": "Satellite backhaul is the territory's sole external link, so the managed-service operator is treated as controller. Intelsat was US-headquartered at signing but Luxembourg-domiciled and has since been absorbed into SES (Luxembourg); OneWeb is Eutelsat (France/UK). Pole third is a judgement a reviewer may revisit. Date taken from the release ID. Both sources are Intelsat's own, so not independent. Audit 2026-12-02: confidence medium -> low under SPEC §3: tier 3, not corroborated, and its opened sources are not a single S1 (an S4 Intelsat case study was also opened). See rule problem in the report."
     },
     {
       "id": "FLK-003",
@@ -150,7 +150,17 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-12-02",
+      "audit": "AUDIT-2026-12-02.md",
+      "ids": [
+        "FLK-001",
+        "FLK-002"
+      ],
+      "note": "Weekly-procedure audit run in a session Brian started; corrections and notes from independent checkers."
+    }
+  ],
   "research_gaps": [
     "Radio and core vendor of Sure's Falklands 2G/4G network: a local blog (openfalklands, S5, not cited) attributes it to Star Solutions (Canada), installed 2018; needs an S1/S2 source. Batelco's 2015 Star Solutions release covers only St Helena and Ascension.",
     "Which AI provider or model FIDC's Project T-1000 pilots use, and the September 2026 first-phase report findings.",

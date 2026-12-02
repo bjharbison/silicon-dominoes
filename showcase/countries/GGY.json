@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "GGY",
   "name": "Guernsey",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T09:19:47Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -47,7 +47,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Tier 5 because the Huawei kit was in Sure's live 4G network; the scale of Huawei's share is not stated. The 2021 article says Sure was working to remove Huawei equipment with no completion date, so still_current null. Both sources from one outlet, no S1/S2, so not corroborated."
+      "analyst_inference": "Tier 5 because the Huawei kit was in Sure's live 4G network; the scale of Huawei's share is not stated. The 2021 article says Sure was working to remove Huawei equipment with no completion date, so still_current null. Both sources from one outlet, no S1/S2, so not corroborated. Audit 2026-12-02: possibly stale — Sure picked Ericsson for a £48m full network replacement (GGY-004) and first Sure 5G sites went live in Aug 2026 (search text); Huawei 4G likely being retired."
     },
     {
       "id": "GGY-002",
@@ -106,14 +106,14 @@
           "url": "https://gsy.bailiwickexpress.com/gsy/news/guernsey-set-match-uks-stance-huawei",
           "publisher": "Bailiwick Express",
           "source_tier": "S3",
-          "date": null,
+          "date": "2020-07-16",
           "retrieved_at": "2026-10-26T09:19:47Z",
           "opened": false
         }
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Enactment by the States Assembly was not confirmed in opened sources; the Bailiwick Express item (search snippet dated 26 April 2024, not opened because it redirected off the search-result URL) may cover later steps. In 2021 JT said it would remove HRV kit from 2G-5G by 2027, Sure was removing Huawei, and Airtel-Vodafone reported no HRV kit. Crown Dependencies agreed a joint HRV framework (Dec 2020). Medium because the decision was a proposal."
+      "analyst_inference": "Enactment by the States Assembly was not confirmed in opened sources; the Bailiwick Express item (not opened) is dated 16 July 2020; the 26 April 2024 date seen earlier was a page-header date. In 2021 JT said it would remove HRV kit from 2G-5G by 2027, Sure was removing Huawei, and Airtel-Vodafone reported no HRV kit. Crown Dependencies agreed a joint HRV framework (Dec 2020). Medium because the decision was a proposal. Audit 2026-12-02: Bailiwick Express (19 Sep 2021, search text) reports Home Affairs concluding HRV kit must leave active core networks by July 2025 and all core kit by 2027; Assembly enactment still unconfirmed."
     },
     {
       "id": "GGY-003",
@@ -155,7 +155,7 @@
       ],
       "corroborated": true,
       "confidence": "high",
-      "analyst_inference": "Ericsson (Sweden) as equipment vendor sets pole third. Tier 4 because rollout had started but island-wide operation was not confirmed in opened sources; completion would be tier 5."
+      "analyst_inference": "Ericsson (Sweden) as equipment vendor sets pole third. Tier 4 because rollout had started but island-wide operation was not confirmed in opened sources; completion would be tier 5. Audit 2026-12-02: the roughly four-month rollout was due to finish around Oct 2026; completion not checked."
     },
     {
       "id": "GGY-004",
@@ -225,7 +225,18 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-12-02",
+      "audit": "AUDIT-2026-12-02.md",
+      "ids": [
+        "GGY-001",
+        "GGY-002",
+        "GGY-003"
+      ],
+      "note": "Weekly-procedure audit run in a session Brian started; corrections and notes from independent checkers."
+    }
+  ],
   "research_gaps": [
     "Whether the States Assembly enacted the 2020 high-risk-vendor exclusion (telecoms strategy policy letter / telecoms security legislation) and its final terms; the April 2024 Bailiwick Express item 'Guernsey set to match UK's stance on Huawei' was not opened.",
     "Whether Sure has completed removal of Huawei 4G/5G equipment from its Guernsey network, and whether the Ericsson rebuild (GGY-004) replaces it.",

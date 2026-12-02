@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "FRO",
   "name": "Faroe Islands",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T09:20:17Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -39,7 +39,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Equipment vendor rule: Huawei-built RAN, so pole prc. Tier 5 because the networks were operational, but deployment date unknown (date null) and only one opened source. Ericsson's 2021 deal to fully modernise Føroya Tele's 4G suggests its Huawei 4G kit was replaced by ~2023; Nema's 4G status after 2022 not confirmed, so still_current null."
+      "analyst_inference": "Equipment vendor rule: Huawei-built RAN, so pole prc. Tier 5 because the networks were operational, but deployment date unknown (date null) and only one opened source. Ericsson's 2021 deal to fully modernise Føroya Tele's 4G suggests its Huawei 4G kit was replaced by ~2023; Nema's 4G status after 2022 not confirmed, so still_current null. Audit 2026-12-02: checker saw 2023 KVF reporting (search text, not opened) of Føroya Tele's transition from Huawei to Ericsson; the Huawei 4G incumbency is probably no longer current; still_current left null."
     },
     {
       "id": "FRO-002",
@@ -97,7 +97,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Reason coded commercial because the operator's only stated reason is commercial/practical. Context points to geopolitics: in 2019 China's ambassador reportedly tied a Faroese free-trade deal to Huawei winning 5G (Silicon Republic, opened), and the US ambassador lobbied against Huawei (KVF 2020). Reviewer should decide whether geopolitical is warranted. Tier 5 because the reversed thing is the operational Huawei 4G incumbency, which Ericsson was to modernise. Not corroborated: Ericsson release omits Huawei; Telecoms.com only says Ericsson 'seems' to have replaced Huawei; both KVF items are one outlet."
+      "analyst_inference": "Reason coded commercial because the operator's only stated reason is commercial/practical. Context points to geopolitics: in 2019 China's ambassador reportedly tied a Faroese free-trade deal to Huawei winning 5G (Silicon Republic, opened), and the US ambassador lobbied against Huawei (KVF 2020). Reviewer should decide whether geopolitical is warranted. Tier 5 because the reversed thing is the operational Huawei 4G incumbency, which Ericsson was to modernise. Not corroborated: Ericsson release omits Huawei; Telecoms.com only says Ericsson 'seems' to have replaced Huawei; both KVF items are one outlet. Audit 2026-12-02: checker reports KVF said in July 2020 that Føroya Tele had already decided against Huawei; the 2021-08-19 date is the public announcement. Reviewer to choose the event date."
     },
     {
       "id": "FRO-003",
@@ -250,7 +250,17 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-12-02",
+      "audit": "AUDIT-2026-12-02.md",
+      "ids": [
+        "FRO-001",
+        "FRO-002"
+      ],
+      "note": "Weekly-procedure audit run in a session Brian started; corrections and notes from independent checkers."
+    }
+  ],
   "research_gaps": [
     "Primary confirmation (operator or Ericsson) that Huawei 4G RAN/core at Føroya Tele was physically swapped out, and when.",
     "Whether Nema retired its Huawei 4G network and formally abandoned Huawei 5G; whether the Competition Authority approved the 2022 shared-network deal.",

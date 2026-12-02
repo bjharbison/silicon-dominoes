@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "MTQ",
   "name": "Martinique",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T17:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -47,7 +47,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Pole null because the opened source names no cable or optical-equipment vendor; under the equipment rule the vendor, not owner Orange (France), sets the pole. GLP-001 (prior run) attributes the Martinique-Guadeloupe optical platform to Infinera; not re-verified here. Article undated; 2019 inferred from its context (late-2018 announcement described as past). Pre-2020, still_current not confirmed. EUR value not converted."
+      "analyst_inference": "Pole null because the opened source names no cable or optical-equipment vendor; under the equipment rule the vendor, not owner Orange (France), sets the pole. GLP-001 (prior run) attributes the Martinique-Guadeloupe optical platform to Infinera; not re-verified here. Article undated; 2019 inferred from its context (late-2018 announcement described as past). Pre-2020, still_current not confirmed. EUR value not converted. Audit 2026-12-02: checker reports (search text, not opened) inauguration on 16 Jan 2019 in Kourou, the Martinique landing at Schoelcher with interconnection to Americas II at Le Lamentin, and Infinera XTS 3600 named by Lightwave on the Martinique-Guadeloupe segment. Not applied: no opened page; reviewer to confirm."
     },
     {
       "id": "MTQ-002",
@@ -89,7 +89,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Controller taken as Eutelsat, which runs the OneWeb constellation the gateway serves and on whose behalf Orange operates the site; both are French, so pole third under the French-controller treatment used for GLP and BLM. Antenna and ground-equipment vendors not named. Two opened S3 sources but no S1/S2, so not corroborated."
+      "analyst_inference": "Controller taken as Eutelsat, which runs the OneWeb constellation the gateway serves and on whose behalf Orange operates the site; both are French, so pole third under the French-controller treatment used for GLP and BLM. Antenna and ground-equipment vendors not named. Two opened S3 sources but no S1/S2, so not corroborated. Audit 2026-12-02: RCI dates the inauguration 5 Nov, company material 6 Nov; RCI said retail service would open later — commercial launch unconfirmed."
     }
   ],
   "layers_searched": {
@@ -117,7 +117,17 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-12-02",
+      "audit": "AUDIT-2026-12-02.md",
+      "ids": [
+        "MTQ-001",
+        "MTQ-002"
+      ],
+      "note": "Weekly-procedure audit run in a session Brian started; corrections and notes from independent checkers."
+    }
+  ],
   "research_gaps": [
     "Radio/core equipment vendors for Orange, SFR Caraibe, Digicel AFG and Free Caraibe in Martinique, including 5G launched 18 February 2025 (opened RCI report names none); any application of the French 2019 L34-11 Huawei authorisation regime in Martinique.",
     "Cable and optical-equipment vendors for Kanawa's Martinique landing (MTQ-001) and for the CaribbeanConnect cable reported in GLP-003 to land in Martinique.",

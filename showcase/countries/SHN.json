@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "SHN",
   "name": "Saint Helena, Ascension and Tristan da Cunha",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-26T17:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -55,7 +55,7 @@
       ],
       "corroborated": true,
       "confidence": "high",
-      "analyst_inference": "SHG owns the branch, but the trunk system and its operation are Google's and no line-terminal equipment vendor was named in any opened source, so Google is treated as controller (pole us); a reviewer may prefer pole null pending the SLTE vendor. The EUR 21.5m EDF allocation funded the wider digital programme, not only the cable, so no value is recorded. Not reconfirmed in service at run date, so still_current null."
+      "analyst_inference": "SHG owns the branch, but the trunk system and its operation are Google's and no line-terminal equipment vendor was named in any opened source, so Google is treated as controller (pole us); a reviewer may prefer pole null pending the SLTE vendor. The EUR 21.5m EDF allocation funded the wider digital programme, not only the cable, so no value is recorded. Not reconfirmed in service at run date, so still_current null. Audit 2026-12-02: SHG pages give the landing as both 26 and 29 Aug 2021; ASN signed the commissioning document."
     },
     {
       "id": "SHN-002",
@@ -131,7 +131,7 @@
       ],
       "corroborated": false,
       "confidence": "medium",
-      "analyst_inference": "Pre-2020 finding; whether Star Solutions equipment still runs Sure's St Helena network was not confirmed, so still_current null. The release does not separate radio and core. Ascension service by Sure was reported ending in February 2026 (see SHN-006)."
+      "analyst_inference": "Pre-2020 finding; whether Star Solutions equipment still runs Sure's St Helena network was not confirmed, so still_current null. The release does not separate radio and core. Ascension service by Sure was reported ending in February 2026 (see SHN-006). Audit 2026-12-02: Sure's exclusive St Helena licence expired 31 Dec 2025 and runs on transitional terms (search text)."
     },
     {
       "id": "SHN-004",
@@ -165,7 +165,7 @@
       ],
       "corroborated": false,
       "confidence": "medium",
-      "analyst_inference": "Reviewer call: coded as a regulatory exclusion of US LEO broadband driven by licence exclusivity, not alignment, so it should not move the map. Instrument_tier 1 is a placeholder because the reversed use had no formal instrument. A March 2025 Communications Bill consultation (SHG, opened) proposes an independent regulator but does not mention Starlink; current legal status of Starlink on St Helena unknown."
+      "analyst_inference": "Reviewer call: coded as a regulatory exclusion of US LEO broadband driven by licence exclusivity, not alignment, so it should not move the map. Instrument_tier 1 is a placeholder because the reversed use had no formal instrument. A March 2025 Communications Bill consultation (SHG, opened) proposes an independent regulator but does not mention Starlink; current legal status of Starlink on St Helena unknown. Audit 2026-12-02: an earlier SHG notice set 1 Nov 2023 for enforcement; Sure's exclusive licence expired end-2025, so this restriction may have lapsed (not verified)."
     },
     {
       "id": "SHN-005",
@@ -218,7 +218,7 @@
       "reversal_reason": "commercial",
       "date": "2026-02-28",
       "still_current": null,
-      "summary": "Sure South Atlantic said it would cease all telecoms services on Ascension on 28 February 2026, citing an unsustainable market after the island government licensed a second provider and allowed Starlink.",
+      "summary": "Sure South Atlantic said it would cease all telecoms services on Ascension on 28 February 2026, citing economic challenges made worse by the island government licensing a second provider.",
       "announced_value_usd": null,
       "verified_value_usd": null,
       "sources": [
@@ -233,7 +233,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Date is the announced cessation date; the run did not confirm the exit actually took effect. Commercial reason as stated by Sure, so it should not move the map. Scale subnational as Ascension is one constituent island of the territory."
+      "analyst_inference": "Date is the announced cessation date; the run did not confirm the exit actually took effect. Commercial reason as stated by Sure, so it should not move the map. Scale subnational as Ascension is one constituent island of the territory. Audit 2026-12-02: summary corrected per the opened ISPreview article: the Starlink permission is ISPreview's context, not Sure's stated reason. Sure first gave conditional notice in Aug 2025; checker reports the exit took effect on 28 Feb 2026 and Ascension Island Mobile launched 1 Mar 2026."
     },
     {
       "id": "SHN-007",
@@ -309,7 +309,7 @@
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Date is the report date, not the authorisation date, which was not found. Tier 4 treats government permission as a licence; the July 2026 go-live article could not be fetched, so only its headline is relied on. Both sources are the same publisher."
+      "analyst_inference": "Date is the report date, not the authorisation date, which was not found. Tier 4 treats government permission as a licence; the July 2026 go-live article could not be fetched, so only its headline is relied on. Both sources are the same publisher. Audit 2026-12-02: the permission is undated in the opened article; an ISPreview headline dated 25 Jul 2026 (search text) says Starlink is live on Ascension, which would fit tier 5."
     }
   ],
   "layers_searched": {
@@ -337,7 +337,20 @@
       "null_reason": "no AI-specific power evidence surfaced"
     }
   },
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-12-02",
+      "audit": "AUDIT-2026-12-02.md",
+      "ids": [
+        "SHN-001",
+        "SHN-003",
+        "SHN-004",
+        "SHN-006",
+        "SHN-008"
+      ],
+      "note": "Weekly-procedure audit run in a session Brian started; corrections and notes from independent checkers."
+    }
+  ],
   "research_gaps": [
     "Submarine line-terminal equipment vendor for the St Helena Equiano branch and landing station.",
     "Which operator won the SHG Lot 3 telecoms services licence from 1 January 2024, and whether Sure's St Helena licence lapsed (an openfalklands S5 lead, not cited, says it expired); equipment vendor of the Maestro-built fibre network.",

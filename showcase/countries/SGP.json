@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "SGP",
   "name": "Singapore",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-21T09:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -485,7 +485,7 @@
       ],
       "corroborated": true,
       "confidence": "medium",
-      "analyst_inference": "Pole null under SPEC 'Enforcement is not adoption': this is an export-control compliance pause by the vendor, not the country moving off the US stack, so it does not move the map. FT and WSJ reported independently; Nvidia has not confirmed. Unclear whether US-headquartered buyers covered by the rule's carve-out are paused. Added 2026-12-02 in a build session Brian approved; not yet audited."
+      "analyst_inference": "Pole null under SPEC 'Enforcement is not adoption': this is an export-control compliance pause by the vendor, not the country moving off the US stack, so it does not move the map. FT and WSJ reported independently; Nvidia has not confirmed. Unclear whether US-headquartered buyers covered by the rule's carve-out are paused. Added 2026-12-02 in a build session Brian approved; not yet audited. Audit 2026-12-02: first checker could not surface the cited pages; a second independent checker opened TechCrunch (WSJ) and found FT, WSJ and NYT coverage plus Singapore DPM Gan's 27 Nov remark that the halt was not yet confirmed. Supported; still no Nvidia confirmation."
     },
     {
       "id": "SGP-013",
@@ -523,11 +523,19 @@
           "date": null,
           "retrieved_at": "2026-12-02T12:45:00Z",
           "opened": false
+        },
+        {
+          "url": "https://www.techtimes.com/articles/331401/20261123/us-adds-nvidia-customer-megaspeed-entity-list-exports-seven-firms-now-need-licenses.htm",
+          "publisher": "Tech Times",
+          "source_tier": "S3",
+          "date": "2026-11-23",
+          "retrieved_at": "2026-12-02T15:00:00Z",
+          "opened": true
         }
       ],
       "corroborated": false,
       "confidence": "low",
-      "analyst_inference": "Pole null under 'Enforcement is not adoption': a US enforcement action against an in-country firm, not a deployment. Date and the six affiliates' names come from the unopened Lexology alert and search results; Federal Register text not fetched. Added 2026-12-02 in a build session Brian approved; not yet audited."
+      "analyst_inference": "Pole null under 'Enforcement is not adoption': a US enforcement action against an in-country firm, not a deployment. Date and the six affiliates' names come from the unopened Lexology alert and search results; Federal Register text not fetched. Added 2026-12-02 in a build session Brian approved; not yet audited. Audit 2026-12-02: first checker found no listing and cited the FT's ~10 Nov report that Megaspeed was left off; a second checker opened Tech Times (23 Nov) and found several outlets confirming the 23 Nov listing, which supersedes the 10 Nov report. Entities reported: Megaspeed International Pte (alias 7Road International), Apex Enterprise Solutions (Alibaba Singapore unit) and Swiftdata (Singapore); MSFusion, Speedmatrix and PT Megaspeed International (listed under Malaysia, though 'PT' is an Indonesian corporate form); Megaspeed (Thailand). 30-day savings clause to 23 Dec. FR Doc 2026-23999 inferred, not verified. Two opened S3 sources, no S1/S2: still not corroborated, confidence low."
     }
   ],
   "layers_searched": {
@@ -568,6 +576,15 @@
         "SGP-013"
       ],
       "note": "Build session, Brian approved in chat: appended November 2026 findings from the BIS remote-access rule fallout (SPEC §1 add-only rule waived for this pass). Record set back to unreviewed because it now holds unaudited findings."
+    },
+    {
+      "date": "2026-12-02",
+      "audit": "AUDIT-2026-12-02.md",
+      "ids": [
+        "SGP-012",
+        "SGP-013"
+      ],
+      "note": "Weekly-procedure audit run in a session Brian started; corrections and notes from independent checkers."
     }
   ],
   "research_gaps": [
