@@ -1092,6 +1092,7 @@
   "The Reuters factbox (finance.yahoo.com, 2026-01-06) is used as a cross-country S3 corroborator; it is one source, not independent per row.",
   "S1 notices located and fetched: ITA (Garante), DEU (Berlin DPA), AUS (PSPF), TWN (MODA), CZE (NUKIB). S1 missing: KOR, NLD, IND, CAN, BEL, LTU, all USA rows (congress.gov and Federal Register URLs not surfaced by search).",
   "Subnational US rows rely mainly on StateTech (S2) and GovTech (S2) roundups; governor press releases not fetched. Sustainabletechpartner is treated as S5 (lead only).",
-  "Date convention: where a source gives only a weekday, the date is inferred and flagged in notes."
+  "Date convention: where a source gives only a weekday, the date is inferred and flagged in notes.",
+  "Recheck 2026-12-28 (build session): one search for new national bans on DeepSeek, Qwen or Kimi found none; US measures still name only DeepSeek and cover government use. Not an exhaustive country-by-country check."
  ]
 }

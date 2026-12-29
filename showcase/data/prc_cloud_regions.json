@@ -830,6 +830,7 @@
   "Capacity Media Alibaba articles (Singapore/US/Dubai/Frankfurt/Japan; Philippines) carry no visible publication date; date recorded as null.",
   "Some sources (aap.com.au cision releases) are wire copies of provider press releases -> S4; used only alongside S2 reporting.",
   "SCMP (Alibaba-owned) appeared in search results but was not used as a source.",
-  "Recheck 2026-11-30 (build session): only NLD changed. BRA (Aug 2026) already live; TUR and FIN still announced (no launch found). Provider press room seen in search results but not fetched, per the secondary-sources rule."
+  "Recheck 2026-11-30 (build session): only NLD changed. BRA (Aug 2026) already live; TUR and FIN still announced (no launch found). Provider press room seen in search results but not fetched, per the secondary-sources rule.",
+  "Recheck 2026-12-28 (build session): no status change found. TrendForce (27 Nov 2026) reports a third Alibaba data centre in Johor and four Tencent regions in Southeast Asia, all in countries already live; TUR and FIN still announced (no launch found)."
  ]
 }

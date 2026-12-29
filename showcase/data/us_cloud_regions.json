@@ -4,7 +4,7 @@
  "version": "0.1.0-draft",
  "review_status": "unreviewed",
  "generated": "2026-10-20T11:30:00Z",
- "as_of": "2026-10-20",
+ "as_of": "2026-12-28",
  "rule": "ga = generally available public region physically in-country; announced = country publicly named, not live; partner_operated = run by a local partner (China). Edge/Local Zones, Outposts, government-only clouds excluded. confidence low = status rests on an S5 aggregator or an old announcement not on any current official list.",
  "sources_index": {
   "aws": "https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-availability-zones.md",
@@ -268,9 +268,9 @@
   },
   "CHL": {
    "aws": {
-    "status": "announced",
+    "status": "ga",
     "regions": [
-     "South America (Chile) - expected by end-2026"
+     "sa-west-1 Chile"
     ]
    },
    "azure": {
@@ -303,6 +303,12 @@
     {
      "url": "https://docs.cloud.google.com/memorystore/docs/redis/regions",
      "source_tier": "S1"
+    },
+    {
+     "url": "https://www.bnamericas.com/en/news/a-month-after-inauguration-aws-opens-chile-cloud-region-to-clients",
+     "source_tier": "S2",
+     "date": "2026-12-14",
+     "note": "AWS Chile region (sa-west-1) made generally available; seen in search results, not fetched"
     }
    ]
   },
@@ -1251,7 +1257,7 @@
      "note": "Dammam described as open, 2023-09-19"
     }
    ],
-   "note": "Both AWS and Azure Saudi regions are due in 2026 and may flip to GA within weeks; re-verify each run."
+   "note": "Rechecked 28 Dec 2026: no launch announcement found for either the Azure region (due Nov 2026) or the AWS region (due Dec 2026). One blog says AWS has begun listing services there. Both stay announced."
   },
   "SGP": {
    "aws": {
@@ -1388,9 +1394,9 @@
     ]
    },
    "azure": {
-    "status": "announced",
+    "status": "ga",
     "regions": [
-     "Taiwan North (preview / coming soon)"
+     "Taiwan North"
     ],
     "confidence": "low"
    },
@@ -1425,9 +1431,15 @@
      "url": "https://www.azurespeed.com/Information/AzureUpcomingRegions",
      "source_tier": "S5",
      "note": "Taiwan North listed as upcoming"
+    },
+    {
+     "url": "https://ihacloud.co/blog/aws-azure-updates-7-9-december-2026",
+     "source_tier": "S5",
+     "date": "2026-12-09",
+     "note": "Microsoft opened its Taiwan region, reported generally available 8 Dec 2026; seen in search results, not fetched; Microsoft's own list not re-read"
     }
    ],
-   "note": "Azure Taiwan North shown on regions-list with preview/coming-soon icon; not counted as GA. Azure also lists restricted pair Taiwan Northwest."
+   "note": "Azure Taiwan North reported generally available 8 Dec 2026 (low confidence until Microsoft's list is re-read). Azure also lists restricted pair Taiwan Northwest."
   },
   "USA": {
    "aws": {
@@ -1531,10 +1543,10 @@
   }
  },
  "notes": [
-  "AWS: 34 commercial regions in the standard partition (docs AZ table) + eusc-de-east-1 (European Sovereign Cloud, GA 2026-01-14) + 2 GovCloud (excluded) + 2 China (partner_operated) = 39, matching the '39 Geographic Regions' on aws.amazon.com regions_az. Announced: Saudi Arabia, Chile.",
+  "AWS: 34 commercial regions in the standard partition (docs AZ table) + eusc-de-east-1 (European Sovereign Cloud, GA 2026-01-14) + 2 GovCloud (excluded) + 2 China (partner_operated) = 39, matching the '39 Geographic Regions' on aws.amazon.com regions_az. Announced: Saudi Arabia (Chile generally available since 14 Dec 2026).",
   "AWS us-east-1 is gaining a Maryland AZ ('Coming in 2026'); same country, no effect.",
   "Azure restricted-access regions (australiacentral2, brazilsoutheast, francesouth, germanynorth, norwaywest, southafricawest, switzerlandwest, uaecentral) are listed but only matter where a GA region already exists, so no country status depends on them.",
-  "Azure Taiwan North carries a preview/coming-soon marker on the regions list; coded announced, not ga.",
+  "Azure Taiwan North carries a preview/coming-soon marker on the regions list; coded announced at the 2026-10-20 build; reported GA 8 Dec 2026.",
   "Azure Government, US Sec, and legacy Germany sovereign regions excluded. Azure Extended Zones, AWS Local Zones/Outposts/Wavelength, and CDN PoPs excluded.",
   "GCP: 43 regions per cloud.google.com/about/locations (page updated 2026-10-05); the Memorystore regions page lists exactly 43, used as the per-region list. The full compute regions-zones page was too long to read in one fetch. Countries are inferred from city names on that page.",
   "GCP announced regions still not live as of this check: Austria, Greece, Norway (all announced 2022), Malaysia and New Zealand (2022/2023), Kuwait (2023). The current GCP locations page does not show 'upcoming' text in fetched form, so announced status rests on older announcements plus their absence from the live list; any of them may have been cancelled quietly.",
@@ -1542,6 +1554,7 @@
   "Azure Kenya (with G42, 2024) and Kuwait (2025) are announced by Microsoft (S1 press release) but appear on no current Microsoft region list; status low-confidence.",
   "datacenters.microsoft.com globe was not fetched (it came only as a redirect, not a search result).",
   "GCP me-central2 Dammam is GA but access is governed by separate terms (footnote 6 on the locations page).",
-  "The AWS regions page in Japanese (ja_jp) was the only regions table fetched; the English AZ markdown table corroborates all 34 codes plus geography."
+  "The AWS regions page in Japanese (ja_jp) was the only regions table fetched; the English AZ markdown table corroborates all 34 codes plus geography.",
+  "Recheck 2026-12-28 (build session): CHL AWS and TWN Azure moved announced -> ga; SAU unchanged. Both countries already had another live US region, so the lean is unaffected. Provider region tables were not re-read."
  ]
 }

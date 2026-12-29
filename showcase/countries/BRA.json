@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "BRA",
   "name": "Brazil",
-  "review_status": "audited",
+  "review_status": "unreviewed",
   "coded_at": "2026-10-22T10:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -370,6 +370,40 @@
       "corroborated": false,
       "confidence": "low",
       "analyst_inference": "Purchase date not stated; operational as of April 2025. Whether footage or analytics depend on Hikvision cloud/update channels is not known."
+    },
+    {
+      "id": "BRA-010",
+      "layer": "cloud",
+      "pole": null,
+      "controller": "Novagate Cloud Brazil LTDA",
+      "local_actor": null,
+      "builder": null,
+      "financier": null,
+      "base_model": null,
+      "base_model_pole": null,
+      "scale": "national",
+      "instrument_tier": 4,
+      "reversal": false,
+      "reversal_of": null,
+      "reversal_reason": null,
+      "date": "2026-12-18",
+      "still_current": true,
+      "summary": "Commerce added Novagate Cloud's Brazilian company to the Entity List, citing a significant risk that the group diverts advanced computing items to end uses or users of concern.",
+      "announced_value_usd": null,
+      "verified_value_usd": null,
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26009.htm",
+          "publisher": "Federal Register (BIS), 91 FR 84485",
+          "source_tier": "S1",
+          "date": "2026-12-22",
+          "retrieved_at": "2026-12-29T02:40:00Z",
+          "opened": true
+        }
+      ],
+      "corroborated": false,
+      "confidence": "medium",
+      "analyst_inference": "Pole null under 'Enforcement is not adoption': a US action against in-country firms, not the country's own choice, so it does not move the map. The controller field names the listed parties. Added 2026-12-28 in a build session; not yet audited."
     }
   ],
   "layers_searched": {
@@ -401,6 +435,14 @@
         "BRA-006"
       ],
       "note": "Migrated to spec v0.2 (scale, reversal_reason, still_current, builder/financier, base model, opened flags; corroboration recomputed on opened sources) and audit corrections applied."
+    },
+    {
+      "date": "2026-12-28",
+      "audit": "RUNLOG.md 2026-12-28 (build session)",
+      "ids": [
+        "BRA-010"
+      ],
+      "note": "Build session Brian requested ('update it if needed'): appended the 18 Dec 2026 Entity List additions (SPEC §1 add-only rule waived for this pass, as on 2026-12-02). Record set back to unreviewed because it holds an unaudited finding."
     }
   ],
   "research_gaps": [

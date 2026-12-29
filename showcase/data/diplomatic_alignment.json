@@ -1,7 +1,7 @@
 {
  "layer": "diplomatic_alignment",
  "schema": "sd-layer/0.1",
- "version": "0.2.0-draft",
+ "version": "0.3.0-draft",
  "review_status": "unreviewed",
  "generated": "2026-10-19T00:00:00Z",
  "instrument_tier": 1,
@@ -12,18 +12,19 @@
  "blocs": {
   "pax_silica": {
    "launched": "2025-12-12",
-   "signatories_excluding_us": 24,
+   "signatories_excluding_us": 25,
    "non_signatory_participants": [
     "TWN"
    ],
    "source": "https://www.state.gov/pax-silica",
    "source_tier": "S1",
    "page_modified": "2026-08-27",
-   "recheck_2026-10-19": "No new signatory found. Portugal and Estonia signed only the separate Joint Statement on AI Opportunity (35 signers), not the Pax Silica Declaration (BHFS). state.gov page could not be fetched on 2026-10-19; list carried from the 2026-09-23 fetch."
+   "recheck_2026-10-19": "No new signatory found. Portugal and Estonia signed only the separate Joint Statement on AI Opportunity (35 signers), not the Pax Silica Declaration (BHFS). state.gov page could not be fetched on 2026-10-19; list carried from the 2026-09-23 fetch.",
+   "recheck_2026-12-28": "Paraguay signed 23 Oct 2026 (26th signatory including the US); added. No later signatory or withdrawal found. Under Secretary Helberg, who leads the initiative, is reported to step down 5 Jan 2027 (search result only)."
   },
   "waico": {
    "founded": "2026-07-16",
-   "signatories": 37,
+   "signatories": 38,
    "observers": [
     "BGD"
    ],
@@ -31,15 +32,17 @@
    "roster_source_tier": "S5",
    "accessions_source": "https://southwardtech.com/waico-signatories-37-countries/",
    "recheck_2026-10-19": "No accession after 31 July 2026 found (searches 2026-10-02 and 2026-10-19).",
-   "founding_date_note": "16 July 2026; Jamestown China Brief 26:17 gives 17 July (the WAIC opening) - flagged, treated as an error."
+   "founding_date_note": "16 July 2026; Jamestown China Brief 26:17 gives 17 July (the WAIC opening) - flagged, treated as an error.",
+   "recheck_2026-12-28": "Madagascar added: 38 members as of the first Council plenary, Shanghai, 19 Dec 2026 (ANTARA). All 29 founders and nine later joiners now named in one report."
   }
  },
  "open_items": [
-  "No official WAICO member list is published; 18 of the 29 founders rest only on an S5 roster (marked confidence low). Recruit an S1 list and re-verify.",
-  "COG vs COD: rosters disagree on which Congo signed. Coded COG pending S1.",
-  "MWI: one Mozambican outlet only; coded unconfirmed, renders insufficient.",
-  "Signing is not ratification; no ratification field yet.",
-  "Pax Silica signing dates missing for FIN, NOR, SWE, ARE (leads: Apr, May, Mar, Jan 2026) - need S1 releases.",
+  "No official WAICO member list has been opened; the 38-name roster rests on ANTARA (S4, 22 Dec 2026) plus the earlier S5 roster. Recruit an S1 list.",
+  "COG vs COD: settled as the Republic of the Congo (COG) by ANTARA, 22 Dec 2026; S1 still wanted.",
+  "MWI: one Mozambican outlet only and absent from the 38 named on 19 Dec 2026; renders insufficient.",
+  "MDG: WAICO accession date not found.",
+  "Signing is not ratification; no ratification field yet (Oman ratified, Madagascar's assembly voted, both from search results).",
+  "PRY, ARE, FIN, NOR, SWE Pax Silica dates: government releases listed but not opened.",
   "SGP 'considering' WAICO invitation: original 9 Sep 2026 report not located.",
   "BGD Pax Silica invitation (1 Aug 2026) is lead-only."
  ],
@@ -48,7 +51,7 @@
    "name": "United Arab Emirates",
    "pax_silica": {
     "status": "signatory",
-    "date": null,
+    "date": "2026-01-15",
     "instrument_tier": 1,
     "sources": [
      {
@@ -56,6 +59,12 @@
       "source_tier": "S1",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "state.gov signatory list, page modified 2026-08-27"
+     },
+     {
+      "url": "https://gulfnews.com/technology/pax-silica-what-the-new-ai-bloc-means-for-the-uae-global-economy-1.500412773",
+      "source_tier": "S3",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "signing date as listed, with this citation, by corridorintelligence.net (opened); this page itself not fetched"
      }
     ]
    },
@@ -152,10 +161,17 @@
       "source_tier": "S5",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "full 29-name roster; traces to a social-media post; lead only"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ],
-    "confidence": "low",
-    "note": "Membership rests on the uncorroborated 29-name roster; no named S1-S3 confirmation for this state yet."
+    "confidence": "medium",
+    "note": "Named among the 29 founders in ANTARA's 22 Dec 2026 report of the WAICO Council session, matching the earlier S5 roster. No official WAICO member list has been opened."
    },
    "cell": "prc"
   },
@@ -178,10 +194,17 @@
       "source_tier": "S5",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "full 29-name roster; traces to a social-media post; lead only"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ],
-    "confidence": "low",
-    "note": "Membership rests on the uncorroborated 29-name roster; no named S1-S3 confirmation for this state yet."
+    "confidence": "medium",
+    "note": "Named among the 29 founders in ANTARA's 22 Dec 2026 report of the WAICO Council session, matching the earlier S5 roster. No official WAICO member list has been opened."
    },
    "cell": "prc"
   },
@@ -198,6 +221,13 @@
       "source_tier": "S2",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "relays PRC foreign-ministry readouts of 30-31 July 2026"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ]
    },
@@ -246,6 +276,13 @@
       "source_tier": "S5",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "full 29-name roster; traces to a social-media post; lead only"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ]
    },
@@ -270,10 +307,17 @@
       "source_tier": "S5",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "full 29-name roster; traces to a social-media post; lead only"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ],
-    "confidence": "low",
-    "note": "Membership rests on the uncorroborated 29-name roster; no named S1-S3 confirmation for this state yet."
+    "confidence": "medium",
+    "note": "Named among the 29 founders in ANTARA's 22 Dec 2026 report of the WAICO Council session, matching the earlier S5 roster. No official WAICO member list has been opened."
    },
    "cell": "prc"
   },
@@ -296,10 +340,17 @@
       "source_tier": "S5",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "full 29-name roster; traces to a social-media post; lead only"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ],
-    "confidence": "low",
-    "note": "Membership rests on the uncorroborated 29-name roster; no named S1-S3 confirmation for this state yet."
+    "confidence": "medium",
+    "note": "Named among the 29 founders in ANTARA's 22 Dec 2026 report of the WAICO Council session, matching the earlier S5 roster. No official WAICO member list has been opened."
    },
    "cell": "prc"
   },
@@ -346,10 +397,17 @@
       "source_tier": "S5",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "full 29-name roster; traces to a social-media post; lead only"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ],
-    "confidence": "low",
-    "note": "Membership rests on the uncorroborated 29-name roster; no named S1-S3 confirmation for this state yet."
+    "confidence": "medium",
+    "note": "Named among the 29 founders in ANTARA's 22 Dec 2026 report of the WAICO Council session, matching the earlier S5 roster. No official WAICO member list has been opened."
    },
    "cell": "prc"
   },
@@ -390,6 +448,13 @@
       "source_tier": "S2",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "relays PRC foreign-ministry readouts of 30-31 July 2026"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ]
    },
@@ -414,10 +479,17 @@
       "source_tier": "S5",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "full 29-name roster; traces to a social-media post; lead only"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ],
-    "confidence": "low",
-    "note": "Membership rests on the uncorroborated 29-name roster; no named S1-S3 confirmation for this state yet."
+    "confidence": "medium",
+    "note": "Named among the 29 founders in ANTARA's 22 Dec 2026 report of the WAICO Council session, matching the earlier S5 roster. No official WAICO member list has been opened."
    },
    "cell": "prc"
   },
@@ -440,10 +512,17 @@
       "source_tier": "S5",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "full 29-name roster; traces to a social-media post; lead only"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ],
-    "confidence": "low",
-    "note": "Membership rests on the uncorroborated 29-name roster; no named S1-S3 confirmation for this state yet."
+    "confidence": "medium",
+    "note": "Named among the 29 founders in ANTARA's 22 Dec 2026 report of the WAICO Council session, matching the earlier S5 roster. No official WAICO member list has been opened."
    },
    "cell": "prc"
   },
@@ -475,7 +554,7 @@
    "name": "Finland",
    "pax_silica": {
     "status": "signatory",
-    "date": null,
+    "date": "2026-04-16",
     "instrument_tier": 1,
     "sources": [
      {
@@ -483,6 +562,12 @@
       "source_tier": "S1",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "state.gov signatory list, page modified 2026-08-27"
+     },
+     {
+      "url": "https://valtioneuvosto.fi/en/-/1410877/finland-participated-in-pax-silica-summit-on-ai-and-reliable-technology-supply-chains",
+      "source_tier": "S1",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "signing date as listed, with this citation, by corridorintelligence.net (opened); this page itself not fetched"
      }
     ]
    },
@@ -520,6 +605,13 @@
       "source_tier": "S2",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "relays PRC foreign-ministry readouts of 30-31 July 2026"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ]
    },
@@ -573,6 +665,13 @@
       "source_tier": "S5",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "full 29-name roster; traces to a social-media post; lead only"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ]
    },
@@ -620,6 +719,13 @@
       "source_tier": "S2",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "relays PRC foreign-ministry readouts of 30-31 July 2026"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ]
    },
@@ -717,10 +823,17 @@
       "source_tier": "S5",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "full 29-name roster; traces to a social-media post; lead only"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ],
-    "confidence": "low",
-    "note": "Membership rests on the uncorroborated 29-name roster; no named S1-S3 confirmation for this state yet."
+    "confidence": "medium",
+    "note": "Named among the 29 founders in ANTARA's 22 Dec 2026 report of the WAICO Council session, matching the earlier S5 roster. No official WAICO member list has been opened."
    },
    "cell": "hedge"
   },
@@ -743,10 +856,17 @@
       "source_tier": "S5",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "full 29-name roster; traces to a social-media post; lead only"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ],
-    "confidence": "low",
-    "note": "Membership rests on the uncorroborated 29-name roster; no named S1-S3 confirmation for this state yet."
+    "confidence": "medium",
+    "note": "Named among the 29 founders in ANTARA's 22 Dec 2026 report of the WAICO Council session, matching the earlier S5 roster. No official WAICO member list has been opened."
    },
    "cell": "prc"
   },
@@ -769,10 +889,17 @@
       "source_tier": "S5",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "full 29-name roster; traces to a social-media post; lead only"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ],
-    "confidence": "low",
-    "note": "Membership rests on the uncorroborated 29-name roster; no named S1-S3 confirmation for this state yet."
+    "confidence": "medium",
+    "note": "Named among the 29 founders in ANTARA's 22 Dec 2026 report of the WAICO Council session, matching the earlier S5 roster. No official WAICO member list has been opened."
    },
    "cell": "prc"
   },
@@ -801,6 +928,13 @@
       "source_tier": "S5",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "full 29-name roster; traces to a social-media post; lead only"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ]
    },
@@ -849,6 +983,13 @@
       "source_tier": "S5",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "full 29-name roster; traces to a social-media post; lead only"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ]
    },
@@ -878,6 +1019,13 @@
       "source_tier": "S5",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "full 29-name roster; traces to a social-media post; lead only"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ]
    },
@@ -908,6 +1056,13 @@
       "source_tier": "S5",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "full 29-name roster; traces to a social-media post; lead only"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ]
    },
@@ -937,6 +1092,13 @@
       "source_tier": "S5",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "full 29-name roster; traces to a social-media post; lead only"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ]
    },
@@ -956,7 +1118,8 @@
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "lists Malawi among signatories; absent from every other roster"
      }
-    ]
+    ],
+    "note": "Not among the 38 members ANTARA named as of 19 Dec 2026; stays unconfirmed and does not count."
    },
    "cell": "insufficient"
   },
@@ -985,6 +1148,13 @@
       "source_tier": "S5",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "full 29-name roster; traces to a social-media post; lead only"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ]
    },
@@ -1009,10 +1179,17 @@
       "source_tier": "S5",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "full 29-name roster; traces to a social-media post; lead only"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ],
-    "confidence": "low",
-    "note": "Membership rests on the uncorroborated 29-name roster; no named S1-S3 confirmation for this state yet."
+    "confidence": "medium",
+    "note": "Named among the 29 founders in ANTARA's 22 Dec 2026 report of the WAICO Council session, matching the earlier S5 roster. No official WAICO member list has been opened."
    },
    "cell": "prc"
   },
@@ -1044,7 +1221,7 @@
    "name": "Norway",
    "pax_silica": {
     "status": "signatory",
-    "date": null,
+    "date": "2026-05-06",
     "instrument_tier": 1,
     "sources": [
      {
@@ -1052,6 +1229,12 @@
       "source_tier": "S1",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "state.gov signatory list, page modified 2026-08-27"
+     },
+     {
+      "url": "https://www.regjeringen.no/en/whats-new/norge-slutter-seg-til-pax-silica-initiativet/id3158545/",
+      "source_tier": "S1",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "signing date as listed, with this citation, by corridorintelligence.net (opened); this page itself not fetched"
      }
     ]
    },
@@ -1077,10 +1260,17 @@
       "source_tier": "S5",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "full 29-name roster; traces to a social-media post; lead only"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ],
-    "confidence": "low",
-    "note": "Membership rests on the uncorroborated 29-name roster; no named S1-S3 confirmation for this state yet."
+    "confidence": "medium",
+    "note": "Named among the 29 founders in ANTARA's 22 Dec 2026 report of the WAICO Council session, matching the earlier S5 roster. No official WAICO member list has been opened. Ratified by Royal Decree 123/2026 (Telecom Review, 24 Dec 2026; seen in search results, not fetched)."
    },
    "cell": "prc"
   },
@@ -1109,6 +1299,13 @@
       "source_tier": "S5",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "full 29-name roster; traces to a social-media post; lead only"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ]
    },
@@ -1203,10 +1400,17 @@
       "source_tier": "S5",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "full 29-name roster; traces to a social-media post; lead only"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ],
-    "confidence": "low",
-    "note": "Membership rests on the uncorroborated 29-name roster; no named S1-S3 confirmation for this state yet."
+    "confidence": "medium",
+    "note": "Named among the 29 founders in ANTARA's 22 Dec 2026 report of the WAICO Council session, matching the earlier S5 roster. No official WAICO member list has been opened."
    },
    "cell": "prc"
   },
@@ -1229,6 +1433,13 @@
       "source_tier": "S2",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "relays PRC foreign-ministry readouts of 30-31 July 2026"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ]
    },
@@ -1253,10 +1464,17 @@
       "source_tier": "S5",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "full 29-name roster; traces to a social-media post; lead only"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ],
-    "confidence": "low",
-    "note": "Membership rests on the uncorroborated 29-name roster; no named S1-S3 confirmation for this state yet."
+    "confidence": "medium",
+    "note": "Named among the 29 founders in ANTARA's 22 Dec 2026 report of the WAICO Council session, matching the earlier S5 roster. No official WAICO member list has been opened."
    },
    "cell": "prc"
   },
@@ -1333,10 +1551,17 @@
       "source_tier": "S5",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "full 29-name roster; traces to a social-media post; lead only"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ],
-    "confidence": "low",
-    "note": "Membership rests on the uncorroborated 29-name roster; no named S1-S3 confirmation for this state yet."
+    "confidence": "medium",
+    "note": "Named among the 29 founders in ANTARA's 22 Dec 2026 report of the WAICO Council session, matching the earlier S5 roster. No official WAICO member list has been opened."
    },
    "cell": "prc"
   },
@@ -1344,7 +1569,7 @@
    "name": "Sweden",
    "pax_silica": {
     "status": "signatory",
-    "date": null,
+    "date": "2026-03-17",
     "instrument_tier": 1,
     "sources": [
      {
@@ -1352,6 +1577,12 @@
       "source_tier": "S1",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "state.gov signatory list, page modified 2026-08-27"
+     },
+     {
+      "url": "https://government.se/press-releases/2026/03/sweden-joins-pax-silica-initiative/",
+      "source_tier": "S1",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "signing date as listed, with this citation, by corridorintelligence.net (opened); this page itself not fetched"
      }
     ]
    },
@@ -1371,6 +1602,13 @@
       "source_tier": "S2",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "relays PRC foreign-ministry readouts of 30-31 July 2026"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ]
    },
@@ -1401,10 +1639,17 @@
       "source_tier": "S5",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "full 29-name roster; traces to a social-media post; lead only"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ],
-    "confidence": "low",
-    "note": "Membership rests on the uncorroborated 29-name roster; no named S1-S3 confirmation for this state yet."
+    "confidence": "medium",
+    "note": "Named among the 29 founders in ANTARA's 22 Dec 2026 report of the WAICO Council session, matching the earlier S5 roster. No official WAICO member list has been opened."
    },
    "cell": "prc"
   },
@@ -1443,6 +1688,13 @@
       "source_tier": "S2",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "relays PRC foreign-ministry readouts of 30-31 July 2026"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ]
    },
@@ -1484,10 +1736,17 @@
       "source_tier": "S5",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "full 29-name roster; traces to a social-media post; lead only"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ],
-    "confidence": "low",
-    "note": "Membership rests on the uncorroborated 29-name roster; no named S1-S3 confirmation for this state yet."
+    "confidence": "medium",
+    "note": "Named among the 29 founders in ANTARA's 22 Dec 2026 report of the WAICO Council session, matching the earlier S5 roster. No official WAICO member list has been opened."
    },
    "cell": "prc"
   },
@@ -1510,10 +1769,17 @@
       "source_tier": "S5",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "full 29-name roster; traces to a social-media post; lead only"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ],
-    "confidence": "low",
-    "note": "Membership rests on the uncorroborated 29-name roster; no named S1-S3 confirmation for this state yet."
+    "confidence": "medium",
+    "note": "Named among the 29 founders in ANTARA's 22 Dec 2026 report of the WAICO Council session, matching the earlier S5 roster. No official WAICO member list has been opened."
    },
    "cell": "prc"
   },
@@ -1530,6 +1796,13 @@
       "source_tier": "S2",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "relays PRC foreign-ministry readouts of 30-31 July 2026"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ]
    },
@@ -1554,10 +1827,17 @@
       "source_tier": "S5",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "full 29-name roster; traces to a social-media post; lead only"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ],
-    "confidence": "low",
-    "note": "Membership rests on the uncorroborated 29-name roster; no named S1-S3 confirmation for this state yet."
+    "confidence": "medium",
+    "note": "Named among the 29 founders in ANTARA's 22 Dec 2026 report of the WAICO Council session, matching the earlier S5 roster. No official WAICO member list has been opened."
    },
    "cell": "prc"
   },
@@ -1580,12 +1860,67 @@
       "source_tier": "S5",
       "retrieved_at": "2026-09-23T00:00:00Z",
       "note": "full 29-name roster; traces to a social-media post; lead only"
+     },
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
      }
     ],
-    "confidence": "low",
-    "note": "Membership rests on the uncorroborated 29-name roster; no named S1-S3 confirmation for this state yet."
+    "confidence": "medium",
+    "note": "Named among the 29 founders in ANTARA's 22 Dec 2026 report of the WAICO Council session, matching the earlier S5 roster. No official WAICO member list has been opened."
    },
    "cell": "prc"
+  },
+  "MDG": {
+   "name": "Madagascar",
+   "pax_silica": null,
+   "waico": {
+    "status": "acceded",
+    "date": null,
+    "instrument_tier": 1,
+    "sources": [
+     {
+      "url": "https://en.antaranews.com/amp/news/451067/indonesia-champions-developing-nations-at-waico-session-in-china",
+      "source_tier": "S4",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "Indonesian state news agency reporting the 17-19 Dec 2026 WAICO Council session; names all 38 members as of 19 Dec 2026"
+     },
+     {
+      "url": "https://www.irrawaddy.com/news/china-briefing/another-chinese-platform-for-myanmars-dictator-joining-beijings-ai-initiative-and-more.html",
+      "source_tier": "S3",
+      "date": "2026-12-26",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "seen in search results, not fetched: 38 countries at the 19 Dec plenary, nine joined since the 29 founders"
+     }
+    ],
+    "note": "Joined between 31 July and 19 Dec 2026; exact date not found. A National Assembly vote authorising ratification on 8 Dec 2026 is reported in search results only."
+   },
+   "cell": "prc"
+  },
+  "PRY": {
+   "name": "Paraguay",
+   "pax_silica": {
+    "status": "signatory",
+    "date": "2026-10-23",
+    "instrument_tier": 1,
+    "sources": [
+     {
+      "url": "https://menafn.com/1111857974/Paraguay-Joins-US-Led-AI-Infrastructure-Pact",
+      "source_tier": "S3",
+      "date": "2026-10-23",
+      "retrieved_at": "2026-12-29T02:40:00Z",
+      "note": "IANS via MENAFN, quoting the State Department: 26th signatory; signed by Foreign Minister Ramirez and Under Secretary Helberg"
+     }
+    ],
+    "note": "Missed by the 30 Nov 2026 recheck. State Department media note not opened."
+   },
+   "waico": null,
+   "cell": "us"
   }
- }
+ },
+ "as_of": "2026-12-28"
 }
