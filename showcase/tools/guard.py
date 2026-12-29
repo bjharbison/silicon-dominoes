@@ -24,8 +24,12 @@ Checks
      and adds one, is marked "audited", and was not already "reviewed" by Brian.
      The global layer files, the spec, the map and these tools can only change in a
      session Brian is watching (--mode build).
+  7. --mode refresh (scheduled second pass, REFRESH_PROCEDURE.md): may change only
+     refresh-queue.json, RUNLOG.md (append) and at most MAX_REFRESH_RECORDS existing country
+     records. Existing findings may only gain sources, appended analyst_inference text and a
+     still_current value; new findings may be added; one corrections entry is added.
 
-Usage:  python3 showcase/tools/guard.py --mode daily|audit|build
+Usage:  python3 showcase/tools/guard.py --mode daily|audit|refresh|build
 """
 import argparse
 import json
@@ -57,6 +61,58 @@ def changes(base):
 
 AUDIT_REPORT_RE = re.compile(r"^showcase/AUDIT-\d{4}-\d{2}-\d{2}\.md$")
 MAX_AUDIT_RECORDS = 120
+MAX_REFRESH_RECORDS = 10
+REFRESH_QUEUE = "showcase/refresh-queue.json"
+
+
+def refresh_check(status, path):
+    """--mode refresh: append-only changes to existing records. See REFRESH_PROCEDURE.md."""
+    p = []
+    m = COUNTRY_RE.match(path)
+    if status != "M" or not (m or path in (REFRESH_QUEUE, "showcase/RUNLOG.md")):
+        return [f"refresh runs may not {'add' if status == 'A' else 'change'} {path}"]
+    old_txt, new_txt = git("show", f"origin/showcase:{path}"), git("show", f"HEAD:{path}")
+    if path.endswith("RUNLOG.md"):
+        return [] if new_txt.startswith(old_txt.rstrip("\n")) else ["RUNLOG.md may only be appended to"]
+    try:
+        old, new = json.loads(old_txt), json.loads(new_txt)
+    except json.JSONDecodeError as e:
+        return [f"{path} is not valid JSON: {e}"]
+    if path == REFRESH_QUEUE:
+        o, n = old["pending"] + old["done"], new.get("pending", []) + new.get("done", [])
+        if sorted(o) != sorted(n) or not set(old["done"]) <= set(new.get("done", [])):
+            p.append("refresh-queue.json: codes may only move from pending to done")
+        return p
+    if old.get("review_status") == "reviewed":
+        p.append(f"{path}: Brian has reviewed this record; refresh runs may not change it")
+    for k in ("schema", "spec_version", "iso3", "name", "coded_at", "coded_by"):
+        if old.get(k) != new.get(k):
+            p.append(f"{path}: {k} must not change")
+    of, nf = old.get("findings") or [], new.get("findings") or []
+    touched = len(nf) > len(of)
+    if [f.get("id") for f in nf[:len(of)]] != [f.get("id") for f in of]:
+        p.append(f"{path}: existing findings must all stay, in order; add new ones at the end")
+    else:
+        for a, b in zip(of, nf):
+            if a == b:
+                continue
+            touched = True
+            for k in set(a) | set(b):
+                if k == "still_current" or a.get(k) == b.get(k):
+                    continue
+                if k == "sources" and (b.get(k) or [])[:len(a.get(k) or [])] == (a.get(k) or []):
+                    continue
+                if k == "analyst_inference" and str(b.get(k) or "").startswith(a.get(k) or ""):
+                    continue
+                p.append(f"{path}: {a.get('id')} changes {k}; refresh runs may not rewrite findings")
+    oc, nc = old.get("corrections") or [], new.get("corrections") or []
+    if nc[:len(oc)] != oc or len(nc) != len(oc) + 1:
+        p.append(f"{path}: corrections must keep earlier entries and add exactly one")
+    want = "unreviewed" if touched else old.get("review_status")
+    if new.get("review_status") != want:
+        p.append(f"{path}: review_status must be {want!r}")
+    return p
+
 
 
 def audit_check(status, path):
@@ -97,7 +153,7 @@ def audit_check(status, path):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", choices=["daily", "audit", "build"], required=True)
+    ap.add_argument("--mode", choices=["daily", "audit", "refresh", "build"], required=True)
     mode = ap.parse_args().mode
     problems = []
 
@@ -135,6 +191,9 @@ def main():
             if mode == "audit":
                 problems.extend(audit_check(status, path))
                 continue
+            if mode == "refresh":
+                problems.extend(refresh_check(status, path))
+                continue
             if mode != "daily":
                 continue
             m = COUNTRY_RE.match(path)
@@ -155,10 +214,11 @@ def main():
                 problems.append(f"MODIFIES existing country record {path}; daily runs may only add new ones")
             else:
                 problems.append(f"daily runs may not {('add' if status == 'A' else 'change')} {path}")
-        if mode == "audit":
+        if mode in ("audit", "refresh"):
             n = sum(1 for st, pth in changes("origin/showcase") if st == "M" and COUNTRY_RE.match(pth))
-            if n > MAX_AUDIT_RECORDS:
-                problems.append(f"{n} records corrected in one push (limit {MAX_AUDIT_RECORDS})")
+            limit = MAX_AUDIT_RECORDS if mode == "audit" else MAX_REFRESH_RECORDS
+            if n > limit:
+                problems.append(f"{n} records changed in one push (limit {limit})")
             bad = subprocess.run(["python3", "showcase/tools/check_country.py"] + [pth for st, pth in changes("origin/showcase") if COUNTRY_RE.match(pth)], capture_output=True, text=True)
             if bad.returncode != 0:
                 problems.append("check_country.py fails on a corrected record:\n" + bad.stdout)

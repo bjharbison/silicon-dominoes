@@ -59,6 +59,9 @@ others, the remaining states alphabetically, dependent territories last. Twelve 
 or disputed territories are excluded (listed in `queue.json`). The map's side panel shows the
 live count; `RUNLOG.md` has one entry per run.
 
+A second pass over every country started in late December 2026 (`REFRESH_PROCEDURE.md`,
+progress in `refresh-queue.json`): seven countries a run, two runs a day, about 17 days.
+
 A weekly audit (Sundays) re-opens cited sources for a sample of records, applies corrections
 under a restricted guard, and writes a dated report (`AUDIT-YYYY-MM-DD.md`). Audited records
 are marked on the map. Rule changes the audit proposes are decisions for Brian, never applied
@@ -102,6 +105,8 @@ data file and document inlined. Rebuild it whenever the data changes; it is not 
 |---|---|---|
 | `index.html` | the single-file dashboard (d3, no build step) | build session |
 | `SPEC.md` | coding rules every desk-pass run follows (v0.2) | Brian (Claude drafts) |
+| `REFRESH_PROCEDURE.md` | what the second-pass runs may check and append | Brian (Claude drafts) |
+| `refresh-queue.json` | which countries the second pass still has to do | refresh runs |
 | `AUDIT_PROCEDURE.md` | what the weekly audit may check and change | Brian (Claude drafts) |
 | `AUDIT-YYYY-MM-DD.md` | one report per audit | weekly audit (add-only) |
 | `data/diplomatic_alignment.json` | WAICO / Pax Silica membership | build session |
@@ -130,6 +135,7 @@ only — no `--force`, no tags, no deletes.
 |---|---|---|
 | `daily` | the desk-pass run | new `countries/<ISO3>.json` files (≤ 15, each `unreviewed`), `queue.json`, `RUNLOG.md` |
 | `audit` | the weekly audit | one new `AUDIT-YYYY-MM-DD.md`, `RUNLOG.md`, corrections to existing records that keep every finding id and add one `corrections` entry |
+| `refresh` | the second pass over all countries (from Dec 2026) | up to 10 existing records, by appending only; `refresh-queue.json`; `RUNLOG.md` |
 | `build` | a session Brian is watching | anything under `showcase/` |
 
 In every mode the guard refuses a push that would delete or rename any file, touch a path

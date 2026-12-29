@@ -464,3 +464,7 @@ Audit in a session Brian started. Scope: the nine records reopened earlier today
 ## 2026-12-28 — global-layer corrections after the audit (build session)
 
 From the same independent checker: UAE Pax Silica date 15 → 14 Jan 2026 (conflict noted); Finland's date marked unverified; Madagascar's WAICO note now says its accession may predate December; official AWS and Microsoft pages added for Chile and Taiwan, and Azure Taiwan's low-confidence flag removed; the 27 Dec statement on the Export Controls Modernization Act confirmed on an opened page. No status, code or map cell changed. Pushed with `safe_push.sh build`.
+
+## 2026-12-28 — second pass over all countries set up (build session, Brian requested)
+
+Added `REFRESH_PROCEDURE.md`, `refresh-queue.json` (237 pending) and a `refresh` mode in the push guard. Two scheduled runs a day, seven countries each, about 17 days. Runs append only; anything they add is `unreviewed` until audited. Pushed with `safe_push.sh build`.
