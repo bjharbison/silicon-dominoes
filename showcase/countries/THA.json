@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "THA",
   "name": "Thailand",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-21T09:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -663,7 +663,7 @@
       ],
       "corroborated": false,
       "confidence": "medium",
-      "analyst_inference": "Pole null under 'Enforcement is not adoption': a US action against in-country firms, not the country's own choice, so it does not move the map. The controller field names the listed parties. Added 2026-12-28 in a build session; not yet audited."
+      "analyst_inference": "Pole null under 'Enforcement is not adoption': a US action against in-country firms, not the country's own choice, so it does not move the map. The controller field names the listed parties. Added 2026-12-28 in a build session. Audit 2026-12-28: supported; checker read the rule text."
     }
   ],
   "layers_searched": {
@@ -721,6 +721,12 @@
         "THA-017"
       ],
       "note": "Build session Brian requested ('update it if needed'): appended the 18 Dec 2026 Entity List additions (SPEC §1 add-only rule waived for this pass, as on 2026-12-02). Record set back to unreviewed because it holds an unaudited finding."
+    },
+    {
+      "date": "2026-12-28",
+      "audit": "AUDIT-2026-12-28.md",
+      "ids": [],
+      "note": "Audit of the 2026-12-28 build-session findings by an independent checker. Finding supported; no correction needed."
     }
   ],
   "research_gaps": [

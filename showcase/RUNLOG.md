@@ -456,3 +456,7 @@ All five global layers rechecked for news since 2 December (since 30 November fo
 **Left out, logged as research gaps:** reported construction pauses by ZData and DAMAC in Malaysia and by DAMAC and others in Thailand (one aggregator relaying SCMP), DAMAC's Kota Tinggi land exit, and a delayed Bridge Data Centres loan.
 
 **Map effect:** no lean cell changes in any country. On the bloc view, Paraguay turns US and Madagascar PRC. **Next check:** the Act's status and any BIS rules under it, the 17 Feb 2027 end of the 90-day window, the Saudi regions. Pushed with `safe_push.sh build`.
+
+## 2026-12-28 — audit (AUDIT-2026-12-28.md)
+
+Audit in a session Brian started. Scope: the nine records reopened earlier today, only the nine new findings plus SGP-013. One independent checker read both Federal Register rules: 5 supported, 5 partly supported, 0 not supported. Corrected KOR-008 and TWN-008 ("SI" is super intelligence, not semiconductor), MYS-016 and SGP-014 (risk, and evasive conduct in end-use checks), SGP-013 (November rule read and added). All nine set `audited`; no unreviewed records remain. No map cell changed. Pushed with `safe_push.sh audit`.

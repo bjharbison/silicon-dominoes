@@ -3,7 +3,7 @@
   "spec_version": "0.2",
   "iso3": "MYS",
   "name": "Malaysia",
-  "review_status": "unreviewed",
+  "review_status": "audited",
   "coded_at": "2026-10-21T09:20:00Z",
   "coded_by": "claude scheduled desk pass",
   "findings": [
@@ -670,7 +670,7 @@
       "reversal_reason": null,
       "date": "2026-12-18",
       "still_current": true,
-      "summary": "Commerce added nine Malaysian entries to the Entity List over diversion of advanced computing items, including Aolani Cloud, ZData Computility and Novagate Cloud; licences are presumed denied.",
+      "summary": "Commerce added nine Malaysian entries, including Aolani Cloud, ZData Computility and Novagate Cloud, to the Entity List over the risk of diverting advanced computing items; six were also cited for evasive conduct in end-use checks.",
       "announced_value_usd": null,
       "verified_value_usd": null,
       "sources": [
@@ -685,7 +685,7 @@
       ],
       "corroborated": false,
       "confidence": "medium",
-      "analyst_inference": "Pole null under 'Enforcement is not adoption': a US action against in-country firms, not the country's own choice, so it does not move the map. The controller field names the listed parties. Other entries: CHK Trading, Cosmos International Consultancy, Fusion Digital, Gamma Ilham, Greaterheat, Titan AI Tech. Aolani is the borrower in MYS-014. Added 2026-12-28 in a build session; not yet audited."
+      "analyst_inference": "Pole null under 'Enforcement is not adoption': a US action against in-country firms, not the country's own choice, so it does not move the map. The controller field names the listed parties. Other entries: CHK Trading, Cosmos International Consultancy, Fusion Digital, Gamma Ilham, Greaterheat, Titan AI Tech. Aolani is the borrower in MYS-014. Added 2026-12-28 in a build session. Audit 2026-12-28: summary corrected: the rule cites risk of diversion, and the six trading and technology firms also for China's super-intelligence research and evasive conduct in end-use checks."
     }
   ],
   "layers_searched": {
@@ -744,6 +744,14 @@
         "MYS-016"
       ],
       "note": "Build session Brian requested ('update it if needed'): appended the 18 Dec 2026 Entity List additions (SPEC §1 add-only rule waived for this pass, as on 2026-12-02). Record set back to unreviewed because it holds an unaudited finding."
+    },
+    {
+      "date": "2026-12-28",
+      "audit": "AUDIT-2026-12-28.md",
+      "ids": [
+        "MYS-016"
+      ],
+      "note": "Audit of the 2026-12-28 build-session findings by an independent checker."
     }
   ],
   "research_gaps": [
