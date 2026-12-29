@@ -460,3 +460,7 @@ All five global layers rechecked for news since 2 December (since 30 November fo
 ## 2026-12-28 — audit (AUDIT-2026-12-28.md)
 
 Audit in a session Brian started. Scope: the nine records reopened earlier today, only the nine new findings plus SGP-013. One independent checker read both Federal Register rules: 5 supported, 5 partly supported, 0 not supported. Corrected KOR-008 and TWN-008 ("SI" is super intelligence, not semiconductor), MYS-016 and SGP-014 (risk, and evasive conduct in end-use checks), SGP-013 (November rule read and added). All nine set `audited`; no unreviewed records remain. No map cell changed. Pushed with `safe_push.sh audit`.
+
+## 2026-12-28 — global-layer corrections after the audit (build session)
+
+From the same independent checker: UAE Pax Silica date 15 → 14 Jan 2026 (conflict noted); Finland's date marked unverified; Madagascar's WAICO note now says its accession may predate December; official AWS and Microsoft pages added for Chile and Taiwan, and Azure Taiwan's low-confidence flag removed; the 27 Dec statement on the Export Controls Modernization Act confirmed on an opened page. No status, code or map cell changed. Pushed with `safe_push.sh build`.

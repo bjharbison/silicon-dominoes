@@ -309,6 +309,11 @@
      "source_tier": "S2",
      "date": "2026-12-14",
      "note": "AWS Chile region (sa-west-1) made generally available; seen in search results, not fetched"
+    },
+    {
+     "url": "https://aws.amazon.com/blogs/infrastructure-sustainability/now-open-aws-south-america-chile-region/",
+     "source_tier": "S1",
+     "note": "AWS: Chile region now open, three zones; seen in search results, not fetched"
     }
    ]
   },
@@ -1397,8 +1402,7 @@
     "status": "ga",
     "regions": [
      "Taiwan North"
-    ],
-    "confidence": "low"
+    ]
    },
    "gcp": {
     "status": "ga",
@@ -1437,9 +1441,19 @@
      "source_tier": "S5",
      "date": "2026-12-09",
      "note": "Microsoft opened its Taiwan region, reported generally available 8 Dec 2026; seen in search results, not fetched; Microsoft's own list not re-read"
+    },
+    {
+     "url": "https://cloudinsight.cc/zh/blog/azure-taiwan-north-region",
+     "source_tier": "S5",
+     "note": "cites Microsoft's Azure Updates general-availability notice of 8 Dec 2026; seen in search results, not fetched"
+    },
+    {
+     "url": "https://azure.microsoft.com/global-infrastructure/geographies?ocid=AID3020565",
+     "source_tier": "S1",
+     "note": "Microsoft geographies page announces the Taiwan region's opening; seen in search results, not fetched"
     }
    ],
-   "note": "Azure Taiwan North reported generally available 8 Dec 2026 (low confidence until Microsoft's list is re-read). Azure also lists restricted pair Taiwan Northwest."
+   "note": "Azure Taiwan North generally available since 8 Dec 2026. Azure also lists restricted pair Taiwan Northwest."
   },
   "USA": {
    "aws": {

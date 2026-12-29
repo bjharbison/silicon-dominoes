@@ -99,7 +99,7 @@
    "source_tier": "S3",
    "date": "2026-12-27",
    "retrieved_at": "2026-12-29T02:40:00Z",
-   "note": "Trump will let the Export Controls Modernization Act of 2026 become law without signature; seen in search results, not fetched"
+   "note": "opened: on 27 Dec 2026 Trump said he would not sign the Act but would let it become law. It bars licences for restricted chips to companies in China, allows covered chips with notice to Congress, and limits remote access"
   },
   {
    "url": "https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/",
@@ -2188,6 +2188,7 @@
   "The country-group memberships come from bis.gov node/9171 and Cornell LII, both fetched 2026-10-20 and consistent with each other (UAE in A:5 and out of D:4; Cambodia out of D:5). Neither page shows its last-amended date.",
   "Sources marked 'seen in search results, not fetched' (FR public-inspection PDF 2026-00789, Bloomberg Government on G42/HUMAIN, MoFo on Syria) are corroborating references only. Their content was not read.",
   "Recheck 2026-11-30 (build session, Brian present): IDN, MYS, SGP, THA, BRA moved from default to license_required under the 19 Nov 2026 IFR, from an opened law-firm alert (S2); the Federal Register text was not fetched. The IFR's remote-access/data-centre end-use control is not a destination posture and is not coded. Other rows not re-verified against the IFR; the D:1/D:4/D:5 coding is assumed retained, as the alert describes the rule as retaining targeted controls.",
-  "Recheck 2026-12-28 (build session): codes unchanged. Reuters (via CNBC, 15 Dec 2026, search result) reports Nvidia suspended shipments to China of several chips that US rules allow; that is a vendor decision, so CHN and MAC keep their codes. RE-VERIFY once the Export Controls Modernization Act takes effect and BIS issues rules under it."
+  "Recheck 2026-12-28 (build session): codes unchanged. Reuters (via CNBC, 15 Dec 2026, search result) reports Nvidia suspended shipments to China of several chips that US rules allow; that is a vendor decision, so CHN and MAC keep their codes. RE-VERIFY once the Export Controls Modernization Act takes effect and BIS issues rules under it.",
+  "Audit 2026-12-28: a New York Times story reposted by another site (search result) gives 2 Jan 2027 as the day the Act becomes law if unsigned. Check then."
  ]
 }

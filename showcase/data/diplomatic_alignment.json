@@ -33,7 +33,7 @@
    "accessions_source": "https://southwardtech.com/waico-signatories-37-countries/",
    "recheck_2026-10-19": "No accession after 31 July 2026 found (searches 2026-10-02 and 2026-10-19).",
    "founding_date_note": "16 July 2026; Jamestown China Brief 26:17 gives 17 July (the WAIC opening) - flagged, treated as an error.",
-   "recheck_2026-12-28": "Madagascar added: 38 members as of the first Council plenary, Shanghai, 19 Dec 2026 (ANTARA). All 29 founders and nine later joiners now named in one report."
+   "recheck_2026-12-28": "Madagascar added: 38 members as of the first Council plenary, Shanghai, 19 Dec 2026 (ANTARA). All 29 founders and nine later joiners now named in one report. The count of 38 is as reported in December, not evidence of a December accession (see MDG)."
   }
  },
  "open_items": [
@@ -51,7 +51,7 @@
    "name": "United Arab Emirates",
    "pax_silica": {
     "status": "signatory",
-    "date": "2026-01-15",
+    "date": "2026-01-14",
     "instrument_tier": 1,
     "sources": [
      {
@@ -65,8 +65,16 @@
       "source_tier": "S3",
       "retrieved_at": "2026-12-29T02:40:00Z",
       "note": "signing date as listed, with this citation, by corridorintelligence.net (opened); this page itself not fetched"
+     },
+     {
+      "url": "https://www.thenationalnews.com/future/technology/2026/01/14/uae-ai-pax-silica-us/",
+      "source_tier": "S3",
+      "date": "2026-01-14",
+      "retrieved_at": "2026-12-29T03:00:00Z",
+      "note": "signing story dated 14 Jan; seen in search results, not fetched"
      }
-    ]
+    ],
+    "note": "Date conflict: The National and Aletihad point to Wednesday 14 Jan 2026, Gulf News says 15 Jan."
    },
    "waico": null,
    "cell": "us"
@@ -569,7 +577,8 @@
       "retrieved_at": "2026-12-29T02:40:00Z",
       "note": "signing date as listed, with this citation, by corridorintelligence.net (opened); this page itself not fetched"
      }
-    ]
+    ],
+    "note": "16 Apr 2026 not independently verified in the 2026-12-28 audit."
    },
    "waico": null,
    "cell": "us"
@@ -1895,9 +1904,16 @@
       "date": "2026-12-26",
       "retrieved_at": "2026-12-29T02:40:00Z",
       "note": "seen in search results, not fetched: 38 countries at the 19 Dec plenary, nine joined since the 29 founders"
+     },
+     {
+      "url": "https://newsmada.com/2026/12/22/intelligence-artificielle-ia-madagascar-veut-participer-pas-seulement-consommer/",
+      "source_tier": "S3",
+      "date": "2026-12-22",
+      "retrieved_at": "2026-12-29T03:00:00Z",
+      "note": "opened by the audit checker: Madagascar's minister spoke at the December WAICO Council; no accession date"
      }
     ],
-    "note": "Joined between 31 July and 19 Dec 2026; exact date not found. A National Assembly vote authorising ratification on 8 Dec 2026 is reported in search results only."
+    "note": "Accession date not found. A count of 38 was already reported in August 2026, while ITIF (23 Nov) counted 37 signatories plus observer Bangladesh, so Madagascar may have joined at any point after 31 July. Its minister spoke at the December Council (newsmada, 22 Dec 2026)."
    },
    "cell": "prc"
   },
